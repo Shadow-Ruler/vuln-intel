@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2023-5349",
+ "first_seen": "2026-11-29T10:45:37Z",
+ "id": "GHSA-frgf-8jr5-j2jv",
+ "packages": [
+  {
+   "ecosystem": "rubygems",
+   "name": "rmagick",
+   "patched": "5.3.0",
+   "range": "< 5.3.0"
+  }
+ ],
+ "published": "2023-10-30T21:33:39Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-11-29T10:44:25Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "c0b6c14bb8fb606573d9bd7866ba90098f0e4a6815c770d2f2422d0e7239f17e",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "memory leak flaw was found in ruby-magick",
+ "type": "ghsa",
+ "updated": "2026-11-29T03:31:09Z",
+ "withdrawn": false
+}
