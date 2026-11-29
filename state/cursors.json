@@ -4,15 +4,15 @@
   "sha256": "c22a7c6b42130b9a0a8b1b1dfc8eb7a886a921ad6c6c9572e572d8249820b2e9"
  },
  "amazon-linux": {
-  "etag": "\"10c4f1a5699ae297d0419bf511158e2c\"",
-  "sha256": "63a85b69c68a6ab3e0d1ae642a31c585fd47cadd8a260e2f69cff47b38f8eeb4"
+  "etag": "\"a867f2445a7669964ada1978eb311652\"",
+  "sha256": "6b38dbdb75e941a76f0d1bc2feec4e14f172bf2ab7bd11590fb57aa3a6c688d9"
  },
  "archlinux": {
-  "sha256": "026d78812a4605d8dac819521662a760a2f64ec7c10e66afdf414b878ab89142"
+  "sha256": "3dc48869b7a1632b987799d25c291fbcbf41a34efa019322e3b21c56f9fdff98"
  },
  "bleepingcomputer": {
-  "etag": "10963c4195c666ca2758047039c4437f",
-  "sha256": "64594f355ba477db5ad7edb42f1be24f3cf35a04e636689cb02e06f3e7b004bf"
+  "etag": "e86d962a351414fb3afddcbe323e40e7",
+  "sha256": "bb12e5e7e2be081622605271bf21475755b5729ef5d7d1fc1da00f125391adf4"
  },
  "cert-fr": {
   "etag": "\"273f718d6f30c30e795288e59248f8f7\"",
@@ -31,7 +31,7 @@
   "sha256": "1ea6bcaf7fed9755890f299079cf30d8f85853fd42c94c81fda1d9d6e9b80c1d"
  },
  "cvelist": {
-  "fetch_time": "2026-11-29T10:32:54Z"
+  "fetch_time": "2026-11-29T11:30:35Z"
  },
  "debian": {
   "etag": "\"3fe4-6614dbfd8b8ca;6614e0b9d715d",
@@ -3084,29 +3084,29 @@
   }
  },
  "fortinet": {
-  "etag": "\"6b0c05ba-c705\"",
-  "sha256": "d53bb2f580ac3f4a90b29a448db1dc00f2d2c931957bcaaad84f7cf3dc1b49d8"
+  "etag": "\"6b0c0cc2-c705\"",
+  "sha256": "5fda727f89d32b653792b7d6ea217479036bea4e4e510acceed7a0dc229682bf"
  },
  "ghsa": {
   "etag": "W/\"b6b8819f5b66877f30a9c050244cc5f54a718af06c5a2ecfea01ca6257d22bcd\"",
   "sha256": "c0b6c14bb8fb606573d9bd7866ba90098f0e4a6815c770d2f2422d0e7239f17e"
  },
  "hn-cve": {
-  "sha256": "47dc5a9ecd1c66d2421a87279bba08f3acac417b7f51758d3aa8bb8721f3c8bb"
+  "sha256": "86b7f2095d9bee2d9c0bf026f436a978f1fc52c74e447ac954fe808c11af14b0"
  },
  "hn-rce": {
-  "sha256": "6b96a868ce8c0df9c87cf92fedf0c28776ee6a38ae1d5886211e3b673c6d584b"
+  "sha256": "d9f615691b94161c13d6b4fa61a394fc656d62c84519b003489978214e75a6e7"
  },
  "hn-vuln": {
-  "sha256": "464d90c764c8d9279bc5c67b6ef1a70db65baada3a323b56e82d51025200e704"
+  "sha256": "28aa1970145b5407bad79e19a94697a5f6162a0af650b139c1daafee2d07a377"
  },
  "kev": {
   "etag": "W/\"260ea390cacb9d341e4b8d1d4359dd3a117433f95815ce9c9643d862b09506f7\"",
   "sha256": "05be4bfcfd70004c57756f02231e308e4273cd0c0ae513695c91bf45de483b3d"
  },
  "kubernetes": {
-  "etag": "W/\"561c59c6126bc4193433f29407beeefe-ssl\"",
-  "sha256": "375a8dc02706367ca873fd517f4c71128e7fc65e2f3d96f60cf422c9ec653309"
+  "etag": "W/\"e872d402ecea17fab560077faecb4a13-ssl\"",
+  "sha256": "e42350401a56a136c2f0ae70d0427904c50c570fbaae07f43d7443847948b120"
  },
  "metasploit": {
   "etag": "W/\"8771dffd8e27b637b650cbe835648701b1bb994f1407460662d2169883f6bcc0\"",
@@ -3129,12 +3129,12 @@
   "sha256": "d12ed7cc71cd7f1c3e8de1d06edfbb70b3e0b4a18fbef00f729b1b8bda58e9e8"
  },
  "paloalto": {
-  "etag": "W/\"2124-7kt0EOwFW9PIKZCwh3HT4iSPUyM\"",
-  "sha256": "a26b9108a637ee79df0d8ebc09985a2e514e5c704c1ef69327622651acbaddc0"
+  "etag": "W/\"212f-gHrw8z3ztT9KOKfS9McwCdvzkjA\"",
+  "sha256": "af64dd5fb2a7de064cfb0ef7617837d40a101d120fd8339097fcdfd1401879d2"
  },
  "php": {
-  "etag": "W/\"17329f-6611f46eb8e00\"",
-  "sha256": "2ff41c144330fe7fbb741eae1a9a6e159705ee82dfdc6e56574420be0a7d6b20"
+  "etag": "W/\"172c8c-6610214552479\"",
+  "sha256": "c1d1cf0cd685af53b9a5dc63afc1585bc4b881673a23b11a8d2e91a0c9b2aea6"
  },
  "rapid7": {
   "sha256": "709a829346647866dd147f7b694d09198b6f7d03935bdc3b691d2d2640492b35"
@@ -3155,7 +3155,7 @@
   "sha256": "845688f8090d027e2fbda6397becd1db75e90ef7c0d4c2c250de4dee738dd978"
  },
  "ubuntu": {
-  "sha256": "f11dfb7aad084d844aedf178586612ea37c934df621578092547d01bcc0d94b6"
+  "sha256": "08d1d6627d21a94de8bfb8fc0013c0e5c7c289f83095d4602bd835421ac5ea1e"
  },
  "unit42": {
   "etag": "\"450099fedf072c17f134554798ae6faf-gzip\"",
@@ -3169,6 +3169,6 @@
   "sha256": "79722fa440c316290f21516fa35a4791ffa3b671fa32534c4cc954e334d1e6df"
  },
  "zdi": {
-  "sha256": "fd1223862496124c185b379d1943fd76310152406cf9c914b0c18a2202cb458e"
+  "sha256": "1cc29c12f6951b82b6ef301e2e0f158617d1005e9df60c3953c3afada007fe7d"
  }
 }
