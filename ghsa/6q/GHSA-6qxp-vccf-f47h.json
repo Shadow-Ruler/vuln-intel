@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-104850",
+ "first_seen": "2026-11-29T12:40:02Z",
+ "id": "GHSA-6qxp-vccf-f47h",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "@modelcontextprotocol/sdk",
+   "patched": "1.31.0",
+   "range": ">= 1.12.0, < 1.31.0"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@modelcontextprotocol/client",
+   "patched": "2.2.0",
+   "range": ">= 2.0.0, < 2.2.0"
+  }
+ ],
+ "published": "2026-10-06T15:35:44Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-11-29T12:39:10Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "4b6c9e6e351010c29674e8ab07fa39614c665b0eca80d231b5979d774f313ec3",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "MCP TypeScript SDK: OAuth client could send credentials to an authorization server chosen by the MCP server",
+ "type": "ghsa",
+ "updated": "2026-11-29T11:50:55Z",
+ "withdrawn": false
+}
