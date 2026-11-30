@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2019-1020001",
+ "first_seen": "2026-11-30T07:37:51Z",
+ "id": "GHSA-xfhh-rx56-rxcr",
+ "packages": [
+  {
+   "ecosystem": "rubygems",
+   "name": "yard",
+   "patched": "0.9.20",
+   "range": "< 0.9.20"
+  }
+ ],
+ "published": "2019-07-02T15:28:38Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-11-30T07:37:16Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "8f01917bee8654e80cc1a024dd705211394901076251ba53f13f6e465f90a9a2",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Path Traversal vulnerability that affects yard",
+ "type": "ghsa",
+ "updated": "2026-11-30T07:04:17Z",
+ "withdrawn": false
+}
