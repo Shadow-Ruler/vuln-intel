@@ -1,0 +1,45 @@
+{
+ "cve": "CVE-2026-33210",
+ "first_seen": "2026-11-30T16:11:00Z",
+ "id": "GHSA-3m6g-2423-7cp3",
+ "packages": [
+  {
+   "ecosystem": "rubygems",
+   "name": "json",
+   "patched": "2.17.1.2",
+   "range": ">= 2.16.0, < 2.17.1.2"
+  },
+  {
+   "ecosystem": "rubygems",
+   "name": "json",
+   "patched": "2.15.2.1",
+   "range": ">= 2.14.0, < 2.15.2.1"
+  },
+  {
+   "ecosystem": "rubygems",
+   "name": "json",
+   "patched": "2.19.2",
+   "range": ">= 2.19.0, < 2.19.2"
+  },
+  {
+   "ecosystem": "rubygems",
+   "name": "json",
+   "patched": "2.18.3",
+   "range": ">= 2.18.0, < 2.18.3"
+  }
+ ],
+ "published": "2026-03-19T12:45:53Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-11-30T16:10:19Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "abc3a0f0b60a6848f3af1c1ab42d92d53d5d2151f4c90d1dc45c963150010a22",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Ruby JSON has a format string injection vulnerability",
+ "type": "ghsa",
+ "updated": "2026-11-30T15:47:39Z",
+ "withdrawn": false
+}

@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-118773",
+ "first_seen": "2026-11-30T16:11:00Z",
+ "id": "GHSA-3g3m-2fjr-6pw4",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "glob",
+   "patched": "14.0.2",
+   "range": ">= 14.0.0, <= 14.0.1"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "glob",
+   "patched": "13.0.7",
+   "range": ">= 9.0.0, < 13.0.7"
+  }
+ ],
+ "published": "2026-10-30T23:09:11Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-11-30T16:10:19Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "abc3a0f0b60a6848f3af1c1ab42d92d53d5d2151f4c90d1dc45c963150010a22",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal",
+ "type": "ghsa",
+ "updated": "2026-11-30T15:53:23Z",
+ "withdrawn": false
+}
