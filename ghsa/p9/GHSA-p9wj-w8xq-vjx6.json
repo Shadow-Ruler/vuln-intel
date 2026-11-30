@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-126209",
+ "first_seen": "2026-11-30T18:05:41Z",
+ "id": "GHSA-p9wj-w8xq-vjx6",
+ "packages": [
+  {
+   "ecosystem": "rubygems",
+   "name": "loofah",
+   "patched": "2.25.3",
+   "range": ">= 2.25.0, < 2.25.3"
+  }
+ ],
+ "published": "2026-11-12T21:26:25Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-11-30T18:04:13Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "cd60e541e4582137bc9c4c7ac6f0fa7f043f17d17480de83f7b3c98e0029a7b9",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Loofah allowed_uri? treats javascript&#x3a alert(1) as safe",
+ "type": "ghsa",
+ "updated": "2026-11-30T17:38:06Z",
+ "withdrawn": false
+}

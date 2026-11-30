@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-137182",
+ "first_seen": "2026-11-30T18:05:41Z",
+ "id": "GHSA-vx8c-f5hh-c8pf",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/tinyauthapp/tinyauth",
+   "patched": "1.0.1-0.20260825140756-847d8325c70b",
+   "range": ">= 1.0.1-0.20260314175615-dc3fa58d2187, < 1.0.1-0.20260825140756-847d8325c70b"
+  }
+ ],
+ "published": "2026-11-30T18:03:20Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-11-30T18:04:13Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "cd60e541e4582137bc9c4c7ac6f0fa7f043f17d17480de83f7b3c98e0029a7b9",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Tinyauth: Nginx authentication bypass via spoofed X-Original-URL header",
+ "type": "ghsa",
+ "updated": "2026-11-30T18:03:23Z",
+ "withdrawn": false
+}

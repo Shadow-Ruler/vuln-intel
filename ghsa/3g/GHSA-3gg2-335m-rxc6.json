@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-126359",
+ "first_seen": "2026-11-30T18:05:41Z",
+ "id": "GHSA-3gg2-335m-rxc6",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "hono",
+   "patched": "4.13.16",
+   "range": ">= 3.12.0, <= 4.13.15"
+  }
+ ],
+ "published": "2026-11-12T23:22:36Z",
+ "severity": "low",
+ "src": {
+  "fetched_at": "2026-11-30T18:04:13Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "cd60e541e4582137bc9c4c7ac6f0fa7f043f17d17480de83f7b3c98e0029a7b9",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Hono: `css` helper does not escape a closing tag split between the template and an interpolated value, allowing HTML injection",
+ "type": "ghsa",
+ "updated": "2026-11-30T17:37:34Z",
+ "withdrawn": false
+}

@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-69200",
+ "first_seen": "2026-11-30T18:05:41Z",
+ "id": "GHSA-cv5q-7543-48q4",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "node-opcua-client",
+   "patched": "2.139.0",
+   "range": ">= 2.137.0, < 2.139.0"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "node-opcua-client",
+   "patched": "2.145.0",
+   "range": ">= 2.144.0, < 2.145.0"
+  }
+ ],
+ "published": "2026-11-30T17:33:43Z",
+ "severity": "low",
+ "src": {
+  "fetched_at": "2026-11-30T18:04:13Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "cd60e541e4582137bc9c4c7ac6f0fa7f043f17d17480de83f7b3c98e0029a7b9",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "node-opcua-client is vulnerable to prototype pollution via fieldsToJson()",
+ "type": "ghsa",
+ "updated": "2026-11-30T17:33:44Z",
+ "withdrawn": false
+}
