@@ -185,8 +185,9 @@
   "status": "missing"
  },
  "CVE-2026-79096": {
+  "checked": "2026-11-30T04:47:25Z",
   "since": "2026-11-30T04:04:21Z",
-  "status": "pending"
+  "status": "missing"
  },
  "CVE-2026-90625": {
   "checked": "2026-11-30T00:03:03Z",
