@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-135388",
+ "first_seen": "2026-11-30T21:52:42Z",
+ "id": "GHSA-7c2r-jhm9-43vf",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/pion/dtls/v3",
+   "patched": "3.1.13",
+   "range": ">= 3.0.0, < 3.1.13"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/pion/dtls/v2",
+   "patched": "",
+   "range": ">= 2.0.0, <= 2.2.12"
+  }
+ ],
+ "published": "2026-11-30T21:51:12Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-11-30T21:52:01Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "3e9d3a0f299d6a51904fa5c1d24206f135a003e2fbb599315dd839746a94a643",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Pion DTLS: DTLS handshake signature scheme confusion allows peer impersonation",
+ "type": "ghsa",
+ "updated": "2026-11-30T21:51:13Z",
+ "withdrawn": false
+}
