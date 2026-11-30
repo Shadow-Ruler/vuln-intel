@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-16723",
+ "first_seen": "2026-11-30T20:55:45Z",
+ "id": "GHSA-crf3-v9rr-v7hj",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "com.alibaba:fastjson",
+   "patched": "1.2.84",
+   "range": ">= 1.2.68, <= 1.2.83"
+  }
+ ],
+ "published": "2026-07-23T09:32:01Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-11-30T20:55:03Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "6cf908010b51131d9e5440a0ccc2abcb832d64c32cf4e0754a42605f8f23530a",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "fastjson has a remote code execution (RCE) vulnerability",
+ "type": "ghsa",
+ "updated": "2026-11-30T20:06:49Z",
+ "withdrawn": false
+}
