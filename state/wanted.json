@@ -134,6 +134,10 @@
   "since": "2026-11-24T17:48:56Z",
   "status": "missing"
  },
+ "CVE-2026-138277": {
+  "since": "2026-11-30T20:13:06Z",
+  "status": "pending"
+ },
  "CVE-2026-40684": {
   "since": "2026-11-30T19:58:53Z",
   "status": "pending"
