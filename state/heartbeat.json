@@ -190,6 +190,16 @@
    "role": "vendor",
    "status": "ok"
   },
+  "gh-tools": {
+   "consecutive_errors": 0,
+   "detail": "19 of 19 searches answered",
+   "every_minutes": 360,
+   "last_attempt": "2026-11-30T19:53:30Z",
+   "last_change": "2026-11-30T19:53:30Z",
+   "last_ok": "2026-11-30T19:53:30Z",
+   "role": "tooling",
+   "status": "ok"
+  },
   "ghsa": {
    "consecutive_errors": 0,
    "detail": "",
@@ -421,5 +431,5 @@
    "status": "ok"
   }
  },
- "updated": "2026-11-30T19:44:32Z"
+ "updated": "2026-11-30T19:55:03Z"
 }
