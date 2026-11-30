@@ -382,6 +382,9 @@ _ET_SID = re.compile(r"\bsid:\s*(\d{1,10})\s*;")
 _SIGMA_TAG = re.compile(r"^\s*-\s*cve\.(\d{4})-(\d{4,7})\s*$", re.IGNORECASE | re.MULTILINE)
 _SIGMA_TITLE = re.compile(r"^title:\s*(.+?)\s*$", re.MULTILINE)
 _SIGMA_DIR = re.compile(r"/(CVE-\d{4}-\d{4,7})/", re.IGNORECASE)
+_SIGMA_TOOL = re.compile(r"(?:^|_)(hktl|pua)_", re.IGNORECASE)
+MAX_TOOL_RULES = 5000
+MAX_SEARCH_ITEMS = 200
 
 
 def _coverage(entry, kind, cve, ident, title, note=""):
@@ -486,7 +489,7 @@ def parse_sigma_tar(data: bytes, entry: Dict[str, Any]) -> List[Dict[str, Any]]:
     import tarfile
 
     out = []
-    read = 0
+    read = found = tools = 0
     with tarfile.open(fileobj=io.BytesIO(data), mode="r:gz") as archive:
         for member in archive:
             if len(out) >= MAX_COVERAGE or read > MAX_DECOMPRESSED:
@@ -502,14 +505,47 @@ def parse_sigma_tar(data: bytes, entry: Dict[str, Any]) -> List[Dict[str, Any]]:
             read += len(text)
             cves = {"CVE-%s-%s" % pair for pair in _SIGMA_TAG.findall(text)}
             cves.update(match.upper() for match in _SIGMA_DIR.findall(name))
-            if not cves:
+            named = _SIGMA_TOOL.search(name.rsplit("/", 1)[-1])
+            if not cves and not named:
                 continue
             title = _SIGMA_TITLE.search(text)
             path = name.split("/", 1)[1] if "/" in name else name   # drop the "sigma-master/" prefix
             for cve in sorted(cves):
                 out.append(_coverage(entry, "sigma", cve, path, title.group(1) if title else ""))
-    if not out:
+                found += 1
+            if named and tools < MAX_TOOL_RULES:
+                # A rule written for a named attack tool ("hktl") or a tool
+                # that is legitimate but often abused ("pua").
+                out.append({"type": "toolrule", "path": path, "kind": named.group(1).lower(),
+                            "title": T(title.group(1) if title else "", 200), "src": _src(entry)})
+                tools += 1
+    if not found:
         raise ValueError("no rules with a CVE found")
+    return out
+
+
+def parse_gh_repos(data: bytes, entry: Dict[str, Any]) -> List[Dict[str, Any]]:
+    """GitHub repository search result: one tool per repository. Only the
+    facts shown on a repository's front page are kept; nothing is cloned or
+    read. A search with no results is a valid answer, not an error."""
+    doc = _load_json(data)
+    items = doc.get("items") if isinstance(doc, dict) else None
+    if not isinstance(items, list):
+        raise ValueError("no items list in the search result")
+    out = []
+    for item in items[:MAX_SEARCH_ITEMS]:
+        if not isinstance(item, dict) or item.get("fork") is True:
+            continue
+        topics = item.get("topics") if isinstance(item.get("topics"), list) else []
+        licence = item.get("license") if isinstance(item.get("license"), dict) else {}
+        out.append({
+            "type": "tool", "repo": item.get("full_name"), "desc": T(item.get("description"), 300),
+            "topics": [topic for topic in topics[:20] if isinstance(topic, str)],
+            "lang": T(item.get("language"), 30), "stars": item.get("stargazers_count"),
+            "forks": item.get("forks_count"), "created": item.get("created_at"), "pushed": item.get("pushed_at"),
+            "archived": item.get("archived") is True, "license": T(licence.get("spdx_id"), 30),
+            "via": T(entry.get("hint"), 10), "src": _src(entry),
+        })
     return out
 
 
@@ -584,7 +620,7 @@ PARSERS: Dict[str, Callable[[bytes, Dict[str, Any]], List[Dict[str, Any]]]] = {
     "cve": parse_cve, "kev": parse_kev, "epss": parse_epss,
     "ghsa": parse_ghsa, "hn": parse_hn, "feed": parse_feed,
     "nuclei_index": parse_nuclei_index, "exploitdb": parse_exploitdb, "metasploit": parse_metasploit,
-    "et_rules": parse_et_rules, "sigma_tar": parse_sigma_tar,
+    "et_rules": parse_et_rules, "sigma_tar": parse_sigma_tar, "gh_repos": parse_gh_repos,
     "redhat_cve": parse_redhat_cve, "osv_distro": parse_osv_distro,
 }
 

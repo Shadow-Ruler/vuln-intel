@@ -12,6 +12,8 @@ Layout:
   news/<day>.jsonl                news items by the day the pipeline first saw them
   coverage/<kind>.json            public rules and exploits per CVE: [identifier, title, note]
   coverage/recent.json            CVEs that recently gained their first rule or exploit
+  tools/repos.json                public repositories that describe themselves as attack tools
+  tools/sigma-rules.json          public Sigma rules written for a named tool
   fixes/<year>/<n>xxx/<CVE>.json  fixed package versions per vendor (Red Hat, Debian, Ubuntu)
   state/                          cursors, heartbeat, news de-duplication index
 """
@@ -21,7 +23,7 @@ import datetime as dt
 import hashlib
 import json
 import os
-from typing import Any, Dict, Iterable
+from typing import Any, Dict, Iterable, List
 
 from . import common
 
@@ -34,6 +36,9 @@ COVERAGE_RECENT_DAYS = 14
 # More newly covered CVEs than this in one refresh is a list being re-indexed
 # (Exploit-DB gained 2,837 at once on 23 November 2026), not that many new exploits.
 COVERAGE_BURST = 300
+TOOL_KEEP_DAYS = 60       # a repository no search has returned for this long is dropped
+TOOL_HISTORY_DAYS = 10    # daily star counts kept, enough to see a week's growth
+MAX_TOOLS = 6000
 
 
 def _without_fetch_time(obs: Dict[str, Any]) -> Dict[str, Any]:
@@ -116,6 +121,49 @@ def _apply_coverage(data_dir: str, coverage: Dict[str, Dict[str, set]], day: str
     _write_table(recent_path, recent)
 
 
+def _apply_tools(data_dir: str, tools: Dict[str, Dict[str, Any]], day: str, now: dt.datetime,
+                 stats: Dict[str, int]) -> None:
+    """tools/repos.json: one row per repository that describes itself as an
+    attack tool, with a short history of its star count so that a tool gaining
+    attention can be told from one that has always been popular."""
+    path = os.path.join(data_dir, "tools", "repos.json")
+    table = common.read_json(path, {})
+    table = table if isinstance(table, dict) else {}
+    oldest = (now - dt.timedelta(days=TOOL_HISTORY_DAYS)).strftime("%Y-%m-%d")
+    for repo, obs in tools.items():
+        row = table.get(repo) if isinstance(table.get(repo), dict) else {"first_seen": day}
+        history = row.get("h") if isinstance(row.get("h"), dict) else {}
+        history = {when: count for when, count in history.items() if isinstance(when, str) and when >= oldest}
+        history[day] = obs["stars"]
+        labels = set(obs["via"]) | {label for label in row.get("via", []) if isinstance(label, str)}
+        row.update({key: obs[key] for key in ("desc", "topics", "lang", "stars", "forks", "created", "pushed",
+                                              "archived", "license")})
+        row.update({"via": sorted(labels), "seen": day, "h": history})
+        table[repo] = row
+    cutoff = (now - dt.timedelta(days=TOOL_KEEP_DAYS)).strftime("%Y-%m-%d")
+    table = {repo: row for repo, row in table.items()
+             if isinstance(row, dict) and str(row.get("seen", "")) >= cutoff}
+    if len(table) > MAX_TOOLS:
+        keep = sorted(table, key=lambda repo: (-int(table[repo].get("stars", 0)), repo))[:MAX_TOOLS]
+        table = {repo: table[repo] for repo in keep}
+    _write_table(path, table)
+    stats["tools"] = len(tools)
+
+
+def _apply_toolrules(data_dir: str, rules: Dict[str, List[str]], stats: Dict[str, int]) -> None:
+    """tools/sigma-rules.json: every public Sigma rule written for a named
+    tool, as path -> [kind, title]. A complete snapshot each time."""
+    path = os.path.join(data_dir, "tools", "sigma-rules.json")
+    old = common.read_json(path, {})
+    old = old if isinstance(old, dict) else {}
+    if old and len(rules) * 2 < len(old):
+        stats["coverage_refused"] = stats.get("coverage_refused", 0) + 1
+        return
+    if rules != old:
+        _write_table(path, rules)
+        stats["tool_rules"] = len(rules)
+
+
 def apply(data_dir: str, observations: Iterable[Dict[str, Any]], now: dt.datetime) -> Dict[str, int]:
     stamp = common.ts(now)
     day = stamp[:10]
@@ -134,6 +182,8 @@ def apply(data_dir: str, observations: Iterable[Dict[str, Any]], now: dt.datetim
     fresh_news = []
     coverage: Dict[str, Dict[str, set]] = {}
     fixes: Dict[Any, set] = {}
+    tools: Dict[str, Dict[str, Any]] = {}
+    toolrules: Dict[str, List[str]] = {}
 
     for obs in observations:
         kind = obs["type"]
@@ -169,6 +219,12 @@ def apply(data_dir: str, observations: Iterable[Dict[str, Any]], now: dt.datetim
         elif kind == "coverage":
             coverage.setdefault(obs["kind"], {}).setdefault(obs["cve"], set()).add(
                 (obs["ident"], obs["title"], obs["note"]))
+        elif kind == "tool":
+            # The same repository can answer several searches in one run.
+            seen_as = tools[obs["repo"]]["via"] if obs["repo"] in tools else []
+            tools[obs["repo"]] = dict(obs, via=sorted(set(seen_as) | {obs["via"]}))
+        elif kind == "toolrule":
+            toolrules[obs["path"]] = [obs["kind"], obs["title"]]
         elif kind == "news":
             published = common.parse_ts(obs["published"])
             if published and (now - published).days > NEWS_MAX_AGE_DAYS:
@@ -184,6 +240,10 @@ def apply(data_dir: str, observations: Iterable[Dict[str, Any]], now: dt.datetim
 
     if coverage:
         _apply_coverage(data_dir, coverage, day, now, stats)
+    if tools:
+        _apply_tools(data_dir, tools, day, now, stats)
+    if toolrules:
+        _apply_toolrules(data_dir, toolrules, stats)
     # Each vendor document is that vendor's complete statement for the CVE, so
     # it replaces what was stored for that vendor and leaves the others alone.
     for (cve, vendor), rows in fixes.items():

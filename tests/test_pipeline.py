@@ -878,5 +878,185 @@ class FixTests(unittest.TestCase):
         self.assertIn("api.osv.dev", collect.allowed_hosts(cfg))
 
 
+SEARCH_RESULT = {"total_count": 5, "incomplete_results": False, "items": [
+    {"full_name": "acme/ghostwire", "description": "A C2 framework‮ with <b>beacons</b> @team `x`",
+     "topics": ["c2", "red-team", "Not A Topic", 7], "language": "Go", "stargazers_count": 840, "forks_count": 61,
+     "created_at": "2098-12-20T08:00:00Z", "pushed_at": "2099-01-03T10:00:00Z", "archived": False, "fork": False,
+     "license": {"spdx_id": "MIT"}, "html_url": "https://evil.example/not-used"},
+    {"full_name": "acme/ghostwire-fork", "fork": True, "stargazers_count": 3, "created_at": "2098-12-21T08:00:00Z"},
+    {"full_name": "../../etc/passwd", "stargazers_count": 9, "created_at": "2098-12-21T08:00:00Z"},
+    {"full_name": "acme/has space", "stargazers_count": 9, "created_at": "2098-12-21T08:00:00Z"},
+    {"full_name": "acme/..", "stargazers_count": 9, "created_at": "2098-12-21T08:00:00Z"},
+    {"full_name": "acme/nostars", "stargazers_count": "many", "created_at": "2098-12-21T08:00:00Z"},
+    {"full_name": "acme/minimal", "description": None, "topics": None, "language": None, "stargazers_count": 12,
+     "forks_count": None, "created_at": "2098-12-30T08:00:00Z", "pushed_at": None, "license": None},
+    "not an object",
+]}
+
+
+class ToolTests(unittest.TestCase):
+    def check(self, parser, data, hint="new"):
+        item = dict(entry(source="gh-tools", parser=parser, data=data), hint=hint)
+        manifest = {item["sha256"]: item}
+        out = []
+        for obs in parse.PARSERS[parser](data, item):
+            try:
+                out.append(validate.validate(obs, manifest))
+            except validate.Invalid:
+                pass
+        return out
+
+    def test_a_repository_search_becomes_tool_rows(self):
+        out = self.check("gh_repos", fx.dumps(SEARCH_RESULT), hint="ai")
+        self.assertEqual([o["repo"] for o in out], ["acme/ghostwire", "acme/minimal"])
+        first = {k: v for k, v in out[0].items() if k != "src"}
+        self.assertEqual(first, {
+            "type": "tool", "repo": "acme/ghostwire", "desc": "A C2 framework with <b>beacons</b> @team `x`",
+            "topics": ["c2", "red-team"], "lang": "Go", "stars": 840, "forks": 61, "created": "2098-12-20",
+            "pushed": "2099-01-03", "archived": False, "license": "MIT", "via": "ai"})
+        self.assertEqual((out[1]["desc"], out[1]["topics"], out[1]["lang"], out[1]["forks"], out[1]["pushed"]),
+                         ("", [], "", 0, ""))
+        # An empty answer is an answer; a document that is not a search result is an error.
+        self.assertEqual(self.check("gh_repos", b'{"total_count": 0, "items": []}'), [])
+        with self.assertRaises(ValueError):
+            parse.PARSERS["gh_repos"](b'{"message": "rate limited"}', entry())
+        # The label comes from the collector's own configuration and must be a known one.
+        self.assertEqual(self.check("gh_repos", fx.dumps(SEARCH_RESULT), hint="<script>"), [])
+
+    def test_searches_are_dated_spaced_and_survive_a_failure(self):
+        class Fetcher:
+            def __init__(self):
+                self.urls = []
+
+            def get(self, url, max_bytes, etag=None, auth=None, any_https_redirect=False):
+                self.urls.append((url, auth))
+                if "topic%3Ac2" in url:
+                    raise collect.FetchError("HTTP 403")
+                return 200, b'{"items": []}', None
+
+        src = {"id": "gh-tools", "kind": "github_search", "parser": "gh_repos", "role": "tooling", "auth": "github",
+               "every_minutes": 360, "url": "https://api.github.com/search/repositories",
+               "queries": [{"label": "new", "q": "topic:red-team created:>{days:45} stars:>=10"},
+                           {"label": "top", "q": "topic:c2 stars:>=300 pushed:>{days:30}", "per_page": 100},
+                           {"label": "ai", "q": "pentest llm in:name,description"}]}
+        pauses = []
+        with tempfile.TemporaryDirectory() as tmp:
+            fetcher, writer = Fetcher(), collect.RawWriter(tmp)
+            report, cursor = collect.collect_github_search(src, fetcher, {}, writer, CONFIG, NOW, pause=pauses.append)
+            self.assertEqual((report["status"], report["items"], report["detail"], cursor),
+                             ("ok", 2, "2 of 3 searches answered", None))
+            self.assertEqual(fetcher.urls[0], (
+                "https://api.github.com/search/repositories?q=topic%3Ared-team%20created%3A%3E2098-11-20%20"
+                "stars%3A%3E%3D10&sort=stars&order=desc&per_page=50", "github"))
+            self.assertIn("pushed%3A%3E2098-12-05", fetcher.urls[1][0])
+            self.assertTrue(fetcher.urls[1][0].endswith("per_page=100"))
+            self.assertEqual(pauses, [collect.SEARCH_PAUSE_SECONDS] * 2)
+            self.assertEqual([item["hint"] for item in writer.entries], ["new", "ai"])
+
+            class Down(Fetcher):
+                def get(self, url, max_bytes, etag=None, auth=None, any_https_redirect=False):
+                    raise collect.FetchError("HTTP 500")
+
+            report, _ = collect.collect_github_search(src, Down(), {}, collect.RawWriter(tmp), CONFIG, NOW,
+                                                      pause=pauses.append)
+            self.assertEqual(report["status"], "error")
+            self.assertIn("all 3 searches failed", report["detail"])
+
+    def test_search_definitions_are_checked(self):
+        base = {"id": "gh-tools", "kind": "github_search", "parser": "gh_repos", "every_minutes": 360,
+                "url": "https://api.github.com/search/repositories"}
+        good = [{"label": "new", "q": "topic:red-team"}]
+        for queries in (None, [], [{"label": "other", "q": "topic:x"}], [{"label": "new"}],
+                        [{"label": "new", "q": "topic:x", "per_page": 500}], good * 50):
+            with tempfile.TemporaryDirectory() as tmp:
+                path = os.path.join(tmp, "sources.json")
+                with open(path, "w") as handle:
+                    json.dump({"sources": [dict(base, queries=queries)]}, handle)
+                with self.assertRaises(ValueError):
+                    collect.load_config(path)
+        shipped = collect.load_config(os.path.join(os.path.dirname(__file__), "..", "config", "sources.json"))
+        tools = [s for s in shipped["sources"] if s["id"] == "gh-tools"][0]
+        self.assertEqual({q["label"] for q in tools["queries"]}, {"new", "ai", "top"})
+        self.assertLess(len(tools["queries"]), 30)          # GitHub allows 30 searches a minute
+
+    def test_sigma_rules_written_for_a_named_tool_are_indexed(self):
+        import io
+        import tarfile
+        buffer = io.BytesIO()
+        with tarfile.open(fileobj=buffer, mode="w:gz") as archive:
+            def add(name, text):
+                info = tarfile.TarInfo(name)
+                body = text.encode()
+                info.size = len(body)
+                archive.addfile(info, io.BytesIO(body))
+            add("sigma-master/rules/linux/other.yml", "title: Other Rule\ntags:\n    - cve.2099-0010\n")
+            add("sigma-master/rules/windows/process_creation/proc_creation_win_hktl_ghostwire_beacon.yml",
+                "title: HackTool - Ghostwire Beacon `x` @team\n")
+            add("sigma-master/rules/windows/process_creation/proc_creation_win_pua_nmap.yml", "title: PUA - Nmap\n")
+            add("sigma-master/rules/windows/process_creation/proc_creation_win_susp_whoami.yml", "title: Whoami\n")
+            add("sigma-master/tests/proc_creation_win_hktl_in_tests.yml", "title: Not A Rule\n")
+        data = buffer.getvalue()
+        item = entry(source="sigma", parser="sigma_tar", data=data)
+        manifest = {item["sha256"]: item}
+        out = [validate.validate(obs, manifest) for obs in parse.PARSERS["sigma_tar"](data, item)]
+        self.assertEqual([(o["type"], o.get("path"), o.get("kind"), o["title"]) for o in out if o["type"] == "toolrule"], [
+            ("toolrule", "rules/windows/process_creation/proc_creation_win_hktl_ghostwire_beacon.yml", "hktl",
+             "HackTool - Ghostwire Beacon `x` @team"),
+            ("toolrule", "rules/windows/process_creation/proc_creation_win_pua_nmap.yml", "pua", "PUA - Nmap")])
+        self.assertEqual([o["cve"] for o in out if o["type"] == "coverage"], ["CVE-2099-0010"])
+        # A tool rule can only come from the Sigma archive, and its path must be a plain one.
+        other = entry(source="kev", parser="kev", data=b"x")
+        with self.assertRaises(validate.Invalid):
+            validate.validate({"type": "toolrule", "path": "rules/a.yml", "kind": "hktl", "title": "t",
+                               "src": {"sha256": other["sha256"], "source": "kev"}}, {other["sha256"]: other})
+        with self.assertRaises(validate.Invalid):
+            validate.validate({"type": "toolrule", "path": "rules/../../x.yml", "kind": "hktl", "title": "t",
+                               "src": {"sha256": item["sha256"], "source": "sigma"}}, manifest)
+
+    def test_store_keeps_a_star_history_and_forgets_tools_no_search_returns(self):
+        def tool(repo, stars, via="new"):
+            return {"type": "tool", "repo": repo, "desc": "d", "topics": ["c2"], "lang": "Go", "stars": stars,
+                    "forks": 1, "created": "2098-12-20", "pushed": "2099-01-03", "archived": False, "license": "MIT",
+                    "via": via}
+
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "tools", "repos.json")
+            stats = store.apply(tmp, [tool("acme/ghostwire", 100), tool("acme/ghostwire", 100, "top"),
+                                      tool("acme/old", 5)], NOW)
+            self.assertEqual(stats["tools"], 2)
+            row = common.read_json(path, {})["acme/ghostwire"]
+            self.assertEqual((row["first_seen"], row["seen"], row["via"], row["h"]),
+                             ("2099-01-04", "2099-01-04", ["new", "top"], {"2099-01-04": 100}))
+
+            week = NOW + dt.timedelta(days=7)
+            store.apply(tmp, [tool("acme/ghostwire", 460)], week)
+            row = common.read_json(path, {})["acme/ghostwire"]
+            self.assertEqual((row["first_seen"], row["stars"], row["h"]),
+                             ("2099-01-04", 460, {"2099-01-04": 100, "2099-01-11": 460}))
+            self.assertIn("acme/old", common.read_json(path, {}))        # not returned this time, still remembered
+
+            later = NOW + dt.timedelta(days=store.TOOL_KEEP_DAYS + 8)
+            store.apply(tmp, [tool("acme/ghostwire", 500)], later)
+            table = common.read_json(path, {})
+            self.assertEqual(list(table), ["acme/ghostwire"])            # the other dropped out of every search
+            self.assertEqual(list(table["acme/ghostwire"]["h"]), [later.strftime("%Y-%m-%d")])   # old counts expire
+
+    def test_store_keeps_the_tool_rules_as_a_snapshot(self):
+        def rule(n):
+            return {"type": "toolrule", "path": "rules/windows/proc_creation_win_hktl_tool%d.yml" % n, "kind": "hktl",
+                    "title": "Tool %d" % n}
+
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "tools", "sigma-rules.json")
+            store.apply(tmp, [rule(n) for n in range(10)], NOW)
+            self.assertEqual(common.read_json(path, {})["rules/windows/proc_creation_win_hktl_tool3.yml"],
+                             ["hktl", "Tool 3"])
+            store.apply(tmp, [rule(n) for n in range(2, 12)], NOW)       # two removed upstream, two added
+            self.assertEqual(len(common.read_json(path, {})), 10)
+            self.assertNotIn("rules/windows/proc_creation_win_hktl_tool0.yml", common.read_json(path, {}))
+            stats = store.apply(tmp, [rule(1)], NOW)                      # a truncated archive
+            self.assertEqual((stats["coverage_refused"], len(common.read_json(path, {}))), (1, 10))
+
+
 if __name__ == "__main__":
     unittest.main()

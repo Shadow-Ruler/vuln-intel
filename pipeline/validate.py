@@ -14,10 +14,15 @@ from . import common
 
 PARSER_TYPE = {"cve": "cve", "kev": "kev", "epss": "epss", "ghsa": "ghsa", "hn": "news", "feed": "news",
                "nuclei_index": "coverage", "exploitdb": "coverage", "metasploit": "coverage",
-               "et_rules": "coverage", "sigma_tar": "coverage",
-               "redhat_cve": "fix", "osv_distro": "fix"}
+               "et_rules": "coverage", "sigma_tar": ("coverage", "toolrule"),
+               "redhat_cve": "fix", "osv_distro": "fix", "gh_repos": "tool"}
 
-_ROLES = ("backbone", "exploitation", "ecosystem", "trend", "vendor", "coverage", "fixes")
+_ROLES = ("backbone", "exploitation", "ecosystem", "trend", "vendor", "coverage", "fixes", "tooling")
+_REPO = re.compile(r"^[A-Za-z0-9][A-Za-z0-9-]{0,38}/[A-Za-z0-9._-]{1,100}$")
+_TOPIC = re.compile(r"^[a-z0-9][a-z0-9-]{0,49}$")
+_LANGUAGE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9 +#.'-]{0,29}$")
+_LICENCE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9.+-]{0,29}$")
+_VIA = ("new", "ai", "top")
 _VERSION = re.compile(r"^[A-Za-z0-9][A-Za-z0-9.:+~_-]{0,119}$")
 _ADVISORY_ID = re.compile(r"^(RHSA|RHBA|RHEA|USN|DSA|DLA)-[0-9]{1,5}[:-][0-9]{1,6}(-[0-9]{1,3})?$")
 _FIX_STATES = ("fixed", "affected", "not_affected", "wont_fix", "unknown")
@@ -89,7 +94,8 @@ def _src(obs: Dict[str, Any], manifest: Optional[Dict[str, Dict[str, Any]]]) -> 
     entry = manifest.get(digest)
     if entry is None or entry.get("source") != source:
         raise Invalid("src does not match a fetched document")
-    if PARSER_TYPE.get(entry.get("parser")) != obs.get("type"):
+    allowed = PARSER_TYPE.get(entry.get("parser"))
+    if obs.get("type") not in (allowed if isinstance(allowed, tuple) else (allowed,)):
         raise Invalid("observation type does not match the document's parser")
     # URL, origin, role and fetch time come from the collector's manifest, not the parser.
     return {
@@ -274,8 +280,49 @@ def _fix(obs, src):
     }
 
 
+def _count(value: Any) -> Optional[int]:
+    ok = isinstance(value, int) and not isinstance(value, bool) and 0 <= value <= 10000000
+    return value if ok else None
+
+
+def _tool(obs, src):
+    """A public repository that describes itself as an attack tool. Its name
+    must be a plain owner/name, because a link is later built from it; the
+    description is free text and is only ever shown as data."""
+    repo = obs.get("repo")
+    if not isinstance(repo, str) or not _REPO.match(repo) or repo.split("/", 1)[1] in (".", ".."):
+        raise Invalid("bad repository name")
+    stars, via, created = _count(obs.get("stars")), _enum(obs.get("via"), _VIA), _ts(obs.get("created"))
+    if stars is None or not via or not created:
+        raise Invalid("bad tool entry")
+    lang, licence = _s(obs.get("lang"), 30), _s(obs.get("license"), 30)
+    return {
+        "type": "tool",
+        "repo": repo,
+        "desc": _s(obs.get("desc"), 300),
+        "topics": [t for t in _list(obs.get("topics"), 20) if isinstance(t, str) and _TOPIC.match(t)],
+        "lang": lang if _LANGUAGE.match(lang) else "",
+        "stars": stars,
+        "forks": _count(obs.get("forks")) or 0,
+        "created": created[:10],
+        "pushed": _ts(obs.get("pushed"))[:10],
+        "archived": obs.get("archived") is True,
+        "license": licence if _LICENCE.match(licence) else "",
+        "via": via,
+        "src": src,
+    }
+
+
+def _toolrule(obs, src):
+    """A public Sigma rule written for a named tool: its path and title only."""
+    path, kind = obs.get("path"), _enum(obs.get("kind"), ("hktl", "pua"))
+    if not kind or not isinstance(path, str) or not _PATH.match(path) or ".." in path:
+        raise Invalid("bad tool rule")
+    return {"type": "toolrule", "path": path, "kind": kind, "title": _s(obs.get("title"), 200), "src": src}
+
+
 _VALIDATORS = {"cve": _cve, "kev": _kev, "epss": _epss, "ghsa": _ghsa, "news": _news, "coverage": _coverage,
-               "fix": _fix}
+               "fix": _fix, "tool": _tool, "toolrule": _toolrule}
 
 
 def validate(obs: Any, manifest: Optional[Dict[str, Dict[str, Any]]] = None) -> Dict[str, Any]:

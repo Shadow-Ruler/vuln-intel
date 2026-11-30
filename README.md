@@ -53,6 +53,14 @@ Linux kernel CVEs arrive through the CVE list itself, where the kernel project p
 
 To add a feed, add an entry with `"kind": "http"` and `"parser": "feed"` (RSS 2.0, Atom and RDF all work). The collector only contacts hosts that appear in this file, and refuses redirects to any other host. The one exception is a source marked `"redirects": "any-https"` (EPSS, which is served through a redirect to a CDN).
 
+### Attack tools
+
+`gh-tools` runs a fixed list of GitHub repository searches every six hours: repositories created in the last 45 days under red-team and pentest topics, AI-driven pentest tools from the last six months, and long-standing popular ones (whose star counts are tracked so that a sudden rise shows). The searches live in `config/sources.json`; `{days:N}` in a search becomes the date N days ago.
+
+Only what a repository shows on its front page is kept: name, description, topics, language, stars, forks, dates and licence. Nothing is cloned, downloaded or run. A repository name must be a plain `owner/name` to be stored, and its description is treated as untrusted text like everything else. Listing a repository here says nothing about whether it is safe: fake "security tools" are a common way to deliver malware.
+
+The Sigma archive that is already fetched for CVE rules is also indexed for rules written for a named tool (`hktl`, hack tools, and `pua`, legitimate tools that are often abused).
+
 ## The `data` branch
 
 ```
@@ -68,6 +76,8 @@ coverage/<kind>.json            public rules and exploits per CVE: [identifier, 
 coverage/recent.json            CVEs that recently gained their first rule or exploit
 fixes/<year>/<n>xxx/<CVE>.json  fixed package versions per vendor
 state/enrich.json               CVEs worth asking vendors about, and when each was last named
+tools/repos.json                public repositories that describe themselves as attack tools
+tools/sigma-rules.json          public Sigma rules written for a named tool: path -> [kind, title]
 ```
 
 **Backfill.** The CVE source only reports records that changed since the last run, so a CVE published before the pipeline started has no record. When news or a recent KEV entry names such a CVE, the commit job marks it `pending` in `state/wanted.json` and the next CVE run fetches it once. If cvelistV5 has no such record it becomes `missing`, which downstream means the CVE is not published yet.

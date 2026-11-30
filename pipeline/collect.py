@@ -14,6 +14,7 @@ import concurrent.futures
 import datetime as dt
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -27,9 +28,15 @@ from . import common
 DUE_SLACK_SECONDS = 300
 MAX_RUN_BYTES = 600 * 1024 * 1024
 PARSERS = ("cve", "kev", "epss", "ghsa", "hn", "feed",
-           "nuclei_index", "exploitdb", "metasploit", "et_rules", "sigma_tar",
+           "nuclei_index", "exploitdb", "metasploit", "et_rules", "sigma_tar", "gh_repos",
            "redhat_cve", "osv_distro")
 NOT_TRACKED_REFRESH_DAYS = 14   # how soon to ask a vendor again about a CVE it had nothing on
+
+
+MAX_SEARCHES = 40
+SEARCH_LABELS = ("new", "ai", "top")   # newly created, AI-driven, long-standing and popular
+SEARCH_PAUSE_SECONDS = 2.5             # GitHub allows 30 searches a minute
+_DAYS = re.compile(r"\{days:(\d{1,4})\}")
 
 
 class FetchError(Exception):
@@ -66,10 +73,20 @@ def load_config(path: str) -> Dict[str, Any]:
         if not common.SOURCE_ID_RE.match(sid) or sid in seen:
             raise ValueError("bad or duplicate source id: %r" % (sid,))
         seen.add(sid)
-        if src.get("kind") not in ("http", "cvelist_delta", "per_cve"):
+        if src.get("kind") not in ("http", "cvelist_delta", "per_cve", "github_search"):
             raise ValueError("%s: unknown kind" % sid)
-        if src["kind"] in ("http", "per_cve") and src.get("parser") not in PARSERS:
+        if src["kind"] in ("http", "per_cve", "github_search") and src.get("parser") not in PARSERS:
             raise ValueError("%s: unknown parser" % sid)
+        if src["kind"] == "github_search":
+            queries = src.get("queries")
+            if not isinstance(queries, list) or not 1 <= len(queries) <= MAX_SEARCHES:
+                raise ValueError("%s: queries must list 1 to %d searches" % (sid, MAX_SEARCHES))
+            for query in queries:
+                if (not isinstance(query, dict) or query.get("label") not in SEARCH_LABELS
+                        or not isinstance(query.get("q"), str) or not 3 <= len(query["q"]) <= 200
+                        or not isinstance(query.get("per_page", 50), int) or not 1 <= query.get("per_page", 50) <= 100):
+                    raise ValueError("%s: each search needs a label (%s), a q and a per_page up to 100"
+                                     % (sid, ", ".join(SEARCH_LABELS)))
         if src["kind"] == "per_cve" and src.get("url_template", "").count("{cve}") != 1:
             raise ValueError("%s: url_template must contain {cve} once" % sid)
         for key in ("url", "record_base", "fallback_url", "url_template"):
@@ -333,6 +350,37 @@ def collect_cvelist(src, fetcher, cursor, writer, cfg, now, wanted=()):
     return result("ok" if done else "unchanged", {"fetch_time": common.ts(new_cursor)}, detail)
 
 
+def collect_github_search(src, fetcher, cursor, writer, cfg, now, pause=time.sleep):
+    """Run a fixed list of repository searches, one document per search.
+
+    The searches come from the configuration, never from collected data.
+    "{days:N}" in a search becomes the date N days ago, so "created in the
+    last month" keeps meaning that. Searches are spaced out to stay inside
+    GitHub's search limit, and a few failing does not lose the rest.
+    """
+    fetched_at = common.ts(now)
+    answered, failures = 0, []
+    for index, query in enumerate(src["queries"]):
+        text = _DAYS.sub(lambda m: (now - dt.timedelta(days=int(m.group(1)))).strftime("%Y-%m-%d"), query["q"])
+        url = "%s?q=%s&sort=stars&order=desc&per_page=%d" % (
+            src["url"], urllib.parse.quote(text, safe=""), query.get("per_page", 50))
+        if index:
+            pause(SEARCH_PAUSE_SECONDS)
+        try:
+            body = fetcher.get(url, src.get("max_bytes", 3000000), auth=src.get("auth"))[1]
+        except FetchError as err:
+            failures.append("%s (%s)" % (text[:60], err))
+            continue
+        if body is not None:
+            writer.add(src, src["parser"], url, body, fetched_at, hint=query["label"])
+            answered += 1
+    if not answered:
+        return {"status": "error", "items": 0,
+                "detail": "all %d searches failed, e.g. %s" % (len(failures), failures[0] if failures else "none")}, None
+    return {"status": "ok", "items": answered,
+            "detail": "%d of %d searches answered" % (answered, len(src["queries"]))}, None
+
+
 def collect_per_cve(src, fetcher, cursor, writer, cfg, now, enrich=()):
     """Fetch one small document per CVE from a vendor, for CVEs worth enriching.
 
@@ -416,6 +464,8 @@ def run(cfg, state_dir, out_dir, token=None, only=None, now=None, fetcher=None):
             elif src["kind"] == "per_cve":
                 entry, cursor = collect_per_cve(src, fetcher, cursors.get(sid) or {}, writer, cfg, now,
                                                 enrich=to_enrich)
+            elif src["kind"] == "github_search":
+                entry, cursor = collect_github_search(src, fetcher, cursors.get(sid) or {}, writer, cfg, now)
             else:
                 entry, cursor = collect_http(src, fetcher, cursors.get(sid) or {}, writer, cfg, now)
         except FetchError as err:
