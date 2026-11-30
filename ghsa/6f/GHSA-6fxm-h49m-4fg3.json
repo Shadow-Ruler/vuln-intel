@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-77355",
+ "first_seen": "2026-11-30T19:58:53Z",
+ "id": "GHSA-6fxm-h49m-4fg3",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "isomorphic-git",
+   "patched": "1.38.7",
+   "range": "<= 1.38.6"
+  }
+ ],
+ "published": "2026-11-30T19:22:58Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-11-30T19:58:11Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "e829bd1ed376024be5614d3c903f20ba24d29458ccafb4884e6fa8222b57d5dd",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "isomorphic-git: NTFS .git::$INDEX_ALLOCATION alias bypass writes into the active gitdir",
+ "type": "ghsa",
+ "updated": "2026-11-30T19:23:00Z",
+ "withdrawn": false
+}
