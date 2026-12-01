@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-140007",
+ "first_seen": "2026-12-01T18:47:20Z",
+ "id": "GHSA-hqmv-qgp3-jx75",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "minimatch",
+   "patched": "11.0.8",
+   "range": ">= 11.0.3, <= 11.0.7"
+  }
+ ],
+ "published": "2026-12-01T18:05:29Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-01T18:46:39Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "e08e5a0949b788da0412c90f9380480fe4c36cf9aa2bb86e761b03a580c0222a",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "minimatch: Global pattern cache retains large expansions, enabling memory exhaustion",
+ "type": "ghsa",
+ "updated": "2026-12-01T18:05:30Z",
+ "withdrawn": false
+}

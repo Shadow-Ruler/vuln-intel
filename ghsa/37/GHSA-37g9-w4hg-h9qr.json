@@ -1,0 +1,45 @@
+{
+ "cve": "CVE-2026-140009",
+ "first_seen": "2026-12-01T18:47:20Z",
+ "id": "GHSA-37g9-w4hg-h9qr",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "ws",
+   "patched": "5.2.8",
+   "range": "< 5.2.8"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "ws",
+   "patched": "6.2.7",
+   "range": ">= 6.0.0, < 6.2.7"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "ws",
+   "patched": "7.5.14",
+   "range": ">= 7.0.0, < 7.5.14"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "ws",
+   "patched": "8.23.0",
+   "range": ">= 8.0.0, < 8.23.0"
+  }
+ ],
+ "published": "2026-12-01T18:12:48Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-01T18:46:39Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "e08e5a0949b788da0412c90f9380480fe4c36cf9aa2bb86e761b03a580c0222a",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
+ "type": "ghsa",
+ "updated": "2026-12-01T18:12:49Z",
+ "withdrawn": false
+}

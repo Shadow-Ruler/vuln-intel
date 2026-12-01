@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-140016",
+ "first_seen": "2026-12-01T18:47:20Z",
+ "id": "GHSA-pf93-24xc-xgxc",
+ "packages": [
+  {
+   "ecosystem": "rubygems",
+   "name": "websocket-driver",
+   "patched": "0.9.0",
+   "range": "< 0.9.0"
+  }
+ ],
+ "published": "2026-12-01T18:21:15Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-01T18:46:39Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "e08e5a0949b788da0412c90f9380480fe4c36cf9aa2bb86e761b03a580c0222a",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
+ "type": "ghsa",
+ "updated": "2026-12-01T18:21:16Z",
+ "withdrawn": false
+}

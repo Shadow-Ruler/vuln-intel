@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-140008",
+ "first_seen": "2026-12-01T18:47:20Z",
+ "id": "GHSA-cf2h-pxjq-68xw",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "minimatch",
+   "patched": "11.0.7",
+   "range": ">= 11.0.0, <= 11.0.6"
+  }
+ ],
+ "published": "2026-12-01T18:00:15Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-01T18:46:39Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "e08e5a0949b788da0412c90f9380480fe4c36cf9aa2bb86e761b03a580c0222a",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "minimatch: Quadratic compile time for long wildcard patterns (regression in 11.0.0 `mergeRows`)",
+ "type": "ghsa",
+ "updated": "2026-12-01T18:00:16Z",
+ "withdrawn": false
+}

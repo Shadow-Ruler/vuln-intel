@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-01T18:47:20Z",
+ "id": "GHSA-955h-xwp6-26x3",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/siyuan-note/siyuan/kernel",
+   "patched": "0.0.0-20261122171300-b54e69e74e63",
+   "range": "< 0.0.0-20261122171300-b54e69e74e63"
+  }
+ ],
+ "published": "2026-12-01T18:39:28Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-01T18:46:39Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "e08e5a0949b788da0412c90f9380480fe4c36cf9aa2bb86e761b03a580c0222a",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "SiYuan Publish service exposes block memos to Readers",
+ "type": "ghsa",
+ "updated": "2026-12-01T18:39:30Z",
+ "withdrawn": false
+}

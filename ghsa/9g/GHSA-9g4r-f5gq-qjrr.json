@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-140005",
+ "first_seen": "2026-12-01T18:47:20Z",
+ "id": "GHSA-9g4r-f5gq-qjrr",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "websocket-driver",
+   "patched": "0.8.0",
+   "range": "< 0.8.0"
+  }
+ ],
+ "published": "2026-12-01T18:19:11Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-01T18:46:39Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "e08e5a0949b788da0412c90f9380480fe4c36cf9aa2bb86e761b03a580c0222a",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "websocket-driver: Denial of service triggered by client sending a single pong frame",
+ "type": "ghsa",
+ "updated": "2026-12-01T18:19:11Z",
+ "withdrawn": false
+}

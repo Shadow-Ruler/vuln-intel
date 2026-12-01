@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-140010",
+ "first_seen": "2026-12-01T18:47:20Z",
+ "id": "GHSA-9wmg-23wv-h297",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "html-minifier-next",
+   "patched": "9.1.2",
+   "range": "<= 9.1.1"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "html-minifier",
+   "patched": "5.0.1",
+   "range": ">= 3.1.1, < 5.0.1"
+  }
+ ],
+ "published": "2026-12-01T17:56:57Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-01T18:46:39Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "e08e5a0949b788da0412c90f9380480fe4c36cf9aa2bb86e761b03a580c0222a",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "HTML Minifier Next: Regular expressions in `minify()` cause O(n\u00b2) backtracking on ignored and custom-fragment content",
+ "type": "ghsa",
+ "updated": "2026-12-01T17:57:00Z",
+ "withdrawn": false
+}

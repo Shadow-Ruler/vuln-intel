@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-140099",
+ "first_seen": "2026-12-01T18:47:20Z",
+ "id": "GHSA-w73w-hhm4-q25p",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "node-forge",
+   "patched": "1.4.4",
+   "range": "<= 1.4.3"
+  }
+ ],
+ "published": "2026-12-01T18:42:05Z",
+ "severity": "low",
+ "src": {
+  "fetched_at": "2026-12-01T18:46:39Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "e08e5a0949b788da0412c90f9380480fe4c36cf9aa2bb86e761b03a580c0222a",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Forge: RSA multi-prime private keys are read as two-prime keys, and signatures leak a factor of the modulus",
+ "type": "ghsa",
+ "updated": "2026-12-01T18:42:06Z",
+ "withdrawn": false
+}

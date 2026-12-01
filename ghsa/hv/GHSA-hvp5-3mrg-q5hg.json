@@ -1,0 +1,39 @@
+{
+ "cve": "CVE-2026-140102",
+ "first_seen": "2026-12-01T18:47:20Z",
+ "id": "GHSA-hvp5-3mrg-q5hg",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "http-proxy-middleware",
+   "patched": "2.0.12",
+   "range": ">= 0.8.0, < 2.0.12"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "http-proxy-middleware",
+   "patched": "3.0.11",
+   "range": ">= 3.0.0-beta.0, < 3.0.11"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "http-proxy-middleware",
+   "patched": "4.2.2",
+   "range": ">= 4.0.0-beta.0, < 4.2.2"
+  }
+ ],
+ "published": "2026-12-01T18:41:09Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-01T18:46:39Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "e08e5a0949b788da0412c90f9380480fe4c36cf9aa2bb86e761b03a580c0222a",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "http-proxy-middleware: Unauthenticated remote gateway crash via an `Upgrade` request to a path outside `pathFilter` followed by a TCP RST (ws: true)",
+ "type": "ghsa",
+ "updated": "2026-12-01T18:41:11Z",
+ "withdrawn": false
+}

@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-139997",
+ "first_seen": "2026-12-01T18:47:20Z",
+ "id": "GHSA-7m2v-44vx-v55w",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "react-router",
+   "patched": "7.18.3",
+   "range": ">= 6.4.0, < 7.18.3"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "react-router",
+   "patched": "8.3.1",
+   "range": ">= 8.0.0, < 8.3.1"
+  }
+ ],
+ "published": "2026-12-01T18:25:22Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-01T18:46:39Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "e08e5a0949b788da0412c90f9380480fe4c36cf9aa2bb86e761b03a580c0222a",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "React Router: Open redirect via tab character in redirect() paths \u2014 bypass of the CVE-2026-53669 / CVE-2026-40181 normalization",
+ "type": "ghsa",
+ "updated": "2026-12-01T18:25:25Z",
+ "withdrawn": false
+}

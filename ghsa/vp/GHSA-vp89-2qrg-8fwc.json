@@ -1,0 +1,39 @@
+{
+ "cve": "CVE-2026-140103",
+ "first_seen": "2026-12-01T18:47:20Z",
+ "id": "GHSA-vp89-2qrg-8fwc",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "http-proxy-middleware",
+   "patched": "4.2.1",
+   "range": ">= 4.0.0-beta.0, <= 4.2.0"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "http-proxy-middleware",
+   "patched": "3.0.10",
+   "range": ">= 3.0.5, <= 3.0.7"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "http-proxy-middleware",
+   "patched": "2.0.11",
+   "range": ">= 2.0.9, <= 2.0.10"
+  }
+ ],
+ "published": "2026-12-01T18:15:48Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-01T18:46:39Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "e08e5a0949b788da0412c90f9380480fe4c36cf9aa2bb86e761b03a580c0222a",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "http-proxy-middleware smuggles a second request when fixRequestBody runs before body arrival",
+ "type": "ghsa",
+ "updated": "2026-12-01T18:15:49Z",
+ "withdrawn": false
+}
