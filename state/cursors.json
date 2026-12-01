@@ -11,8 +11,8 @@
   "sha256": "68342f33dfe76851529b0b19bae3978f8eb6e23ddf9fc8eaf82bc8c98845e1bf"
  },
  "bleepingcomputer": {
-  "etag": "1cf5deb247bb3a7a9c93b0915782ffb2",
-  "sha256": "b65af2928fcbb7cbf42002ebda70df9566e2888233e9db466b90ab2899fec711"
+  "etag": "de308b099b84db957bb105dfe694b93e",
+  "sha256": "adf9988c983a6e6f06a89aa9b61c997da67062324d04ec870413f045dfab1dc7"
  },
  "cert-fr": {
   "etag": "\"7c20b38c0106d48c0ac3423c1fa8feac\"",
@@ -3513,21 +3513,21 @@
   }
  },
  "fortinet": {
-  "etag": "\"6b0eb6ca-c705\"",
-  "sha256": "f602f4f059bfa6c5759e7d48811998c1493972628d5ac65427d7cc5252c0c7f8"
+  "etag": "\"6b0ebdd1-c705\"",
+  "sha256": "d0978dbebd43ceffbbc02d859f7d2cd42aab8af3e2360da162f7421f75e10e87"
  },
  "ghsa": {
   "etag": "W/\"54daa1d7e5c03f50dfff696a093fc1bcdaa62e575ee2a5b67164c7339d432b81\"",
   "sha256": "f17e5cf9fcc3dfcc1bc2b89678701cf346540fae263c0001235a7cbc65d176c9"
  },
  "hn-cve": {
-  "sha256": "6f1d15d5c6f78bd9079c229090e5da1bbb474a47d37b1ac5f752193e1f0519d3"
+  "sha256": "b7c9aa797845a00c932c8106f0032c98d8704f65a71d9c53d7746a5cb1bf1457"
  },
  "hn-rce": {
-  "sha256": "7a221511a5bec10d5610a92df6b246950041d00cfd3dfc19c832728bcafa2442"
+  "sha256": "4ff0956676a5ef354b7c6ec63f58550fe71a28343c356fbcfe6cbd10ef619745"
  },
  "hn-vuln": {
-  "sha256": "411f95fc6220c02eb9b7b48f0d78e2b5bf1e45e533b4ad017a58176941e9164f"
+  "sha256": "07b60f805dd1511ce56ebb614b2429aacde28bf3a7b53f984bfaecc8fcc397f1"
  },
  "kev": {
   "etag": "W/\"59e2f4c5a80266483fa35a38505c20f2d8f2bcc5a39d402b37d04c770ce291da\"",
@@ -3581,10 +3581,10 @@
   "sha256": "43d723c44f43302061a8224031af6a8da554d2bc980ee872a727b1651f507aee"
  },
  "thehackernews": {
-  "sha256": "3886483b550b57eccd7ea7146de05093873abb86ab9c013d6d4fe532768e40fe"
+  "sha256": "01210b8d55388968894a9bc167e5bca68006d2dd2c21984abb3767e8161114a4"
  },
  "ubuntu": {
-  "sha256": "e0a21cb0f29e6e95fd876373773b5ee8e393112eba15770f5b6700db8f6775f9"
+  "sha256": "9392a3aa366b4230a86ee5c0a36f37ccc87530317cfbc197920bb885444d90e3"
  },
  "unit42": {
   "etag": "\"c69ad487e3d5359b068715bfcea45cfd-gzip\"",
