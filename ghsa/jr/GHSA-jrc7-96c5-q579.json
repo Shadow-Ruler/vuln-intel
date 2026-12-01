@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-85061",
+ "first_seen": "2026-12-01T15:56:41Z",
+ "id": "GHSA-jrc7-96c5-q579",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "maplibre-gl",
+   "patched": "6.4.1",
+   "range": ">= 6.0.0, <= 6.4.0"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "maplibre-gl",
+   "patched": "5.24.1",
+   "range": "< 5.24.1"
+  }
+ ],
+ "published": "2026-09-08T20:50:47Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-01T15:55:21Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "8eee84e78ebd8a1b8bf9ee6d5d8f8bb8b40e5036b557e00ee1c08f70fb2a0c47",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "MapLibre GL JS: XSS Sanitizer Bypass in DOM.sanitize() via Live NamedNodeMap Removal Skip",
+ "type": "ghsa",
+ "updated": "2026-12-01T15:06:54Z",
+ "withdrawn": false
+}

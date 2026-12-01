@@ -1,0 +1,39 @@
+{
+ "cve": "CVE-2026-34543",
+ "first_seen": "2026-12-01T15:56:41Z",
+ "id": "GHSA-vc68-257w-m432",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "openexr",
+   "patched": "3.4.8",
+   "range": ">= 3.4.0, <= 3.4.7"
+  },
+  {
+   "ecosystem": "pip",
+   "name": "openexr",
+   "patched": "3.3.9",
+   "range": ">= 3.3.0, <= 3.3.8"
+  },
+  {
+   "ecosystem": "pip",
+   "name": "openexr",
+   "patched": "3.2.7",
+   "range": ">= 3.2.0, <= 3.2.6"
+  }
+ ],
+ "published": "2026-04-03T21:50:14Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-01T15:55:21Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "8eee84e78ebd8a1b8bf9ee6d5d8f8bb8b40e5036b557e00ee1c08f70fb2a0c47",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "OpenEXR: Heap information disclosure in PXR24 decompression via unchecked decompressed size (undo_pxr24_impl)",
+ "type": "ghsa",
+ "updated": "2026-12-01T15:21:50Z",
+ "withdrawn": false
+}

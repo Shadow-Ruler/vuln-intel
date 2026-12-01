@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-59158",
+ "first_seen": "2026-12-01T15:56:41Z",
+ "id": "GHSA-fxg7-897c-57mp",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "nuxt-ollama",
+   "patched": "1.3.1",
+   "range": ">= 1.2.26, < 1.3.1"
+  }
+ ],
+ "published": "2026-09-09T23:47:44Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-01T15:55:21Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "8eee84e78ebd8a1b8bf9ee6d5d8f8bb8b40e5036b557e00ee1c08f70fb2a0c47",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Nuxt Ollama: Public Runtime Config Exposes Ollama API Key to Browser Clients",
+ "type": "ghsa",
+ "updated": "2026-12-01T15:04:15Z",
+ "withdrawn": false
+}

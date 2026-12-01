@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-52837",
+ "first_seen": "2026-12-01T15:56:41Z",
+ "id": "GHSA-xgr6-pqjv-3pf8",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "alextselegidis/easyappointments",
+   "patched": "1.6.1",
+   "range": "<= 1.5.2"
+  }
+ ],
+ "published": "2026-07-29T16:28:23Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-01T15:55:21Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "8eee84e78ebd8a1b8bf9ee6d5d8f8bb8b40e5036b557e00ee1c08f70fb2a0c47",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Easy!Appointments has unauthenticated customer PII disclosure on booking reschedule page",
+ "type": "ghsa",
+ "updated": "2026-12-01T15:14:53Z",
+ "withdrawn": false
+}
