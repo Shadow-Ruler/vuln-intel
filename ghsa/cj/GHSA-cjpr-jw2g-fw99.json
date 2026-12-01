@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-141523",
+ "first_seen": "2026-12-01T21:39:12Z",
+ "id": "GHSA-cjpr-jw2g-fw99",
+ "packages": [
+  {
+   "ecosystem": "rubygems",
+   "name": "json",
+   "patched": "2.18.2",
+   "range": ">= 2.18.0, < 2.18.2"
+  },
+  {
+   "ecosystem": "rubygems",
+   "name": "json",
+   "patched": "2.19.3",
+   "range": ">= 2.19.0, < 2.19.3"
+  }
+ ],
+ "published": "2026-12-01T21:15:43Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-01T21:37:27Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "12d2a67772b3a417b65c7aa8c496509f5cfbb350bf640eeabd7cde1c932c1a67",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Ruby JSON: Out of Bound Write in parser when `allow_control_characters: true` is enabled",
+ "type": "ghsa",
+ "updated": "2026-12-01T21:15:44Z",
+ "withdrawn": false
+}

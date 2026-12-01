@@ -1,0 +1,69 @@
+{
+ "cve": "CVE-2026-118516",
+ "first_seen": "2026-12-01T21:39:12Z",
+ "id": "GHSA-xqw3-x93m-887x",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "symfony/routing",
+   "patched": "5.4.56",
+   "range": "< 5.4.56"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "symfony/routing",
+   "patched": "6.4.50",
+   "range": ">= 6.0.0, < 6.4.50"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "symfony/routing",
+   "patched": "7.4.23",
+   "range": ">= 7.0.0, < 7.4.23"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "symfony/routing",
+   "patched": "8.1.11",
+   "range": ">= 8.0.0, < 8.1.11"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "symfony/symfony",
+   "patched": "5.4.56",
+   "range": "< 5.4.56"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "symfony/symfony",
+   "patched": "6.4.50",
+   "range": ">= 6.0.0, < 6.4.50"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "symfony/symfony",
+   "patched": "7.4.23",
+   "range": ">= 7.0.0, < 7.4.23"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "symfony/symfony",
+   "patched": "8.1.11",
+   "range": ">= 8.0.0, < 8.1.11"
+  }
+ ],
+ "published": "2026-12-01T21:13:26Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-01T21:37:27Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "12d2a67772b3a417b65c7aa8c496509f5cfbb350bf640eeabd7cde1c932c1a67",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Symfony: Host Placeholders Can Match the Start of the Path in Compiled URL Matchers, Bypassing Path-Based Access Control",
+ "type": "ghsa",
+ "updated": "2026-12-01T21:13:28Z",
+ "withdrawn": false
+}

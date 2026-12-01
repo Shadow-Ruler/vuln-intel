@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-58250",
+ "first_seen": "2026-12-01T21:39:12Z",
+ "id": "GHSA-3g5q-cfh2-cq67",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/nats-io/nats-server/v2",
+   "patched": "2.11.17",
+   "range": "< 2.11.17"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/nats-io/nats-server/v2",
+   "patched": "2.12.8",
+   "range": ">= 2.12.0-RC.1, < 2.12.8"
+  }
+ ],
+ "published": "2026-12-01T21:20:07Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-01T21:37:27Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "12d2a67772b3a417b65c7aa8c496509f5cfbb350bf640eeabd7cde1c932c1a67",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "NATS Server: Denial of service via repeated pre-authentication leafnode INFO messages",
+ "type": "ghsa",
+ "updated": "2026-12-01T21:20:08Z",
+ "withdrawn": false
+}

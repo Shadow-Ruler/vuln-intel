@@ -1,0 +1,69 @@
+{
+ "cve": "CVE-2026-118515",
+ "first_seen": "2026-12-01T21:39:12Z",
+ "id": "GHSA-h38r-xrmh-cwhr",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "symfony/serializer",
+   "patched": "5.4.56",
+   "range": "< 5.4.56"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "symfony/serializer",
+   "patched": "6.4.50",
+   "range": ">= 6.0.0, < 6.4.50"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "symfony/serializer",
+   "patched": "7.4.23",
+   "range": ">= 7.0.0, < 7.4.23"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "symfony/serializer",
+   "patched": "8.1.11",
+   "range": ">= 8.0.0, < 8.1.11"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "symfony/symfony",
+   "patched": "5.4.56",
+   "range": "< 5.4.56"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "symfony/symfony",
+   "patched": "6.4.50",
+   "range": ">= 6.0.0, < 6.4.50"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "symfony/symfony",
+   "patched": "7.4.23",
+   "range": ">= 7.0.0, < 7.4.23"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "symfony/symfony",
+   "patched": "8.1.11",
+   "range": ">= 8.0.0, < 8.1.11"
+  }
+ ],
+ "published": "2026-12-01T21:17:23Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-01T21:37:27Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "12d2a67772b3a417b65c7aa8c496509f5cfbb350bf640eeabd7cde1c932c1a67",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Symfony: The Serializer Builds UploadedFile Objects From Request Data, Letting a Client Point an Upload at Any Server File",
+ "type": "ghsa",
+ "updated": "2026-12-01T21:17:24Z",
+ "withdrawn": false
+}
