@@ -11,8 +11,8 @@
   "sha256": "c6124d58bb458eced004731b7e0aca194c62614bfb51abc56f02cdd69c456305"
  },
  "bleepingcomputer": {
-  "etag": "3b5cfc59803f32696bd67e377aba2cb0",
-  "sha256": "0cf91a8f016fc4f595a07ca70ac595218470ab0d4c5214a33a8104954809a3ec"
+  "etag": "a246aaee35a4c92e5123d41b686e889e",
+  "sha256": "524b6972798a3c0bf9251e49016d3249700b79936372f45df762f8809868b7b0"
  },
  "cert-fr": {
   "etag": "\"441762f1031b16b04ccc7fcae1d03101\"",
@@ -3626,13 +3626,13 @@
   "sha256": "8eee84e78ebd8a1b8bf9ee6d5d8f8bb8b40e5036b557e00ee1c08f70fb2a0c47"
  },
  "hn-cve": {
-  "sha256": "26f477aab1aaa13e25bdce037dd19dbcb82f2d1b2d4377f37e85ee53d04a3d44"
+  "sha256": "6275394bc1c00983d9a2ec2d4e2f5013492a66979add6bc0ab3d931328c5fc01"
  },
  "hn-rce": {
-  "sha256": "3592fd97f0a9735daf7f2a9976a5a8fd02cc9aecba9b544ba470006eee10d099"
+  "sha256": "79464e85e028e44c85a6537aa63cc508f8ff43fac139f84ea4e512a4b2e93aa3"
  },
  "hn-vuln": {
-  "sha256": "1919e23161fa604e3aec91b90a8348b8594f044be095b671b2ba966e1c1ed742"
+  "sha256": "b61320653fe7b396eee3fdc38ee97f6da4a02d2d4e3b1ea7ad99c9d717ab9af3"
  },
  "kev": {
   "etag": "W/\"59e2f4c5a80266483fa35a38505c20f2d8f2bcc5a39d402b37d04c770ce291da\"",
@@ -3655,8 +3655,8 @@
   "sha256": "c3b5edbc9021d4873582ae119b1b899aeebd467acbe5d0b8485ecbf29a8d1b8a"
  },
  "nuclei-index": {
-  "etag": "W/\"38ffaf3a645bfd0aa59a3cd5bfa30298b7d572990fd84a0972e43ab3063be4e0\"",
-  "sha256": "54800ef9107a1c9a3cace1e3c95da2c73c43d4025a4924c7151abe81349d7e77"
+  "etag": "W/\"91addb22a8a8522aad02d24ef3c1ce42c867af8d0a07fcb781167d588794819f\"",
+  "sha256": "72d1b8e2cf4c6943e2d9b92e76dc7248078dd6c69ed388a4f3ba572861cc0950"
  },
  "oss-security": {
   "etag": "\"3d39-6619002a1b8c8\"",
@@ -3671,7 +3671,7 @@
   "sha256": "c218d28e9ef1e3922f73fa1afc97a5ed09e18538dbc3523a20961f76c14025f6"
  },
  "rapid7": {
-  "sha256": "2ece2833ded417c2772f363a1f5a932385a33dd37f60d5e3f91e71a8ffcb0c8a"
+  "sha256": "e07791e4a3c99c9195a998ef773d19b26f9fdacfd0f9a1842e34e19e0db48c02"
  },
  "redhat": {
   "etag": "W/\"d778750d7de219c84095bcc6950c2c51\"",
