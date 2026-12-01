@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-102554",
+ "first_seen": "2026-12-01T16:53:30Z",
+ "id": "GHSA-xxph-c9ww-hj94",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "com.google.guava:guava",
+   "patched": "33.7.2-android",
+   "range": ">= 4.0, <= 33.7.1-jre"
+  }
+ ],
+ "published": "2026-10-27T14:27:53Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-01T16:52:22Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "17fa3e361e15240461fbfc93054364890e801d47877d4820f186c23c23aafbf9",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Google Guava: CompactHashMap/CompactHashSet/MapMakerInternalMap deserialization triggers uncontrolled memory allocation",
+ "type": "ghsa",
+ "updated": "2026-12-01T16:18:38Z",
+ "withdrawn": false
+}

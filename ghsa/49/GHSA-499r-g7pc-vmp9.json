@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-59948",
+ "first_seen": "2026-12-01T16:53:30Z",
+ "id": "GHSA-499r-g7pc-vmp9",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "composer/composer",
+   "patched": "2.10.2",
+   "range": ">= 2.3.0, < 2.10.2"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "composer/composer",
+   "patched": "2.2.29",
+   "range": ">= 1.0.0, < 2.2.29"
+  }
+ ],
+ "published": "2026-07-20T19:15:29Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-01T16:52:22Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "17fa3e361e15240461fbfc93054364890e801d47877d4820f186c23c23aafbf9",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Composer: Arbitrary file write outside vendor via malicious transitive package name",
+ "type": "ghsa",
+ "updated": "2026-12-01T16:19:34Z",
+ "withdrawn": false
+}
