@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-114496",
+ "first_seen": "2026-12-01T00:44:19Z",
+ "id": "GHSA-2vj2-hwgx-6f23",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "codebase-memory-mcp",
+   "patched": "0.9.0",
+   "range": "< 0.9.0"
+  },
+  {
+   "ecosystem": "pip",
+   "name": "codebase-memory-mcp",
+   "patched": "0.9.0",
+   "range": "< 0.9.0"
+  }
+ ],
+ "published": "2026-12-01T00:41:55Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-01T00:43:04Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "0b8c4f9cadece896b4b92f2357bf0926662702782e8a16a996daf81c36b94f28",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "codebase-memory-mcp: git option injection through base_branch in detect_changes allows writing a file outside the project",
+ "type": "ghsa",
+ "updated": "2026-12-01T00:41:55Z",
+ "withdrawn": false
+}
