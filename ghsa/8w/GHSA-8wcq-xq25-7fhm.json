@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-140014",
+ "first_seen": "2026-12-01T19:45:35Z",
+ "id": "GHSA-8wcq-xq25-7fhm",
+ "packages": [
+  {
+   "ecosystem": "rust",
+   "name": "cookie",
+   "patched": "0.18.3",
+   "range": ">= 0.14.0, < 0.18.3"
+  },
+  {
+   "ecosystem": "rust",
+   "name": "cookie",
+   "patched": "0.18.3",
+   "range": ">= 0.11.3, < 0.12.0"
+  }
+ ],
+ "published": "2026-12-01T19:00:12Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-01T19:43:44Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "9dde0725bf9296481c9174221ad348d03704b8d0c935c79500d0d904708d55bc",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "cookie: Private cookie nonces can repeat in processes that fork",
+ "type": "ghsa",
+ "updated": "2026-12-01T19:00:14Z",
+ "withdrawn": false
+}

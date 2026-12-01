@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-140095",
+ "first_seen": "2026-12-01T19:45:35Z",
+ "id": "GHSA-3qgw-g8j9-rcg4",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "semver",
+   "patched": "3.1.3",
+   "range": "<= 3.1.2"
+  }
+ ],
+ "published": "2026-12-01T19:08:01Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-01T19:43:44Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "9dde0725bf9296481c9174221ad348d03704b8d0c935c79500d0d904708d55bc",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "python-semver: Super-quadratic ReDoS in _LAST_NUMBER via attacker-controlled version strings",
+ "type": "ghsa",
+ "updated": "2026-12-01T19:08:02Z",
+ "withdrawn": false
+}
