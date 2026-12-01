@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-139994",
+ "first_seen": "2026-12-01T02:37:45Z",
+ "id": "GHSA-mjj8-rxh9-q8f5",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "react-router",
+   "patched": "8.4.0",
+   "range": ">= 8.0.0, < 8.4.0"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "react-router",
+   "patched": "7.18.4",
+   "range": ">= 7.11.0, < 7.18.4"
+  }
+ ],
+ "published": "2026-12-01T02:31:25Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-01T02:36:59Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "cc42e6e4ec091c3b34c8831e2842dd548d9dc7145e12af701f1b8053fed410ed",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "React Router: Cross-site Scripting due to escapeHtml use in meta refresh HTML attributes",
+ "type": "ghsa",
+ "updated": "2026-12-01T02:31:26Z",
+ "withdrawn": false
+}

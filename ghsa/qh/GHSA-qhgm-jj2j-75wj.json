@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-139996",
+ "first_seen": "2026-12-01T02:37:45Z",
+ "id": "GHSA-qhgm-jj2j-75wj",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "react-router",
+   "patched": "7.18.5",
+   "range": ">= 7.0.0, < 7.18.5"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "react-router",
+   "patched": "8.5.1",
+   "range": ">= 8.0.0, < 8.5.1"
+  }
+ ],
+ "published": "2026-12-01T02:36:18Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-01T02:36:59Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "cc42e6e4ec091c3b34c8831e2842dd548d9dc7145e12af701f1b8053fed410ed",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "React Router: Prototype Pollution via Vendored turbo-stream Deserializer",
+ "type": "ghsa",
+ "updated": "2026-12-01T02:36:20Z",
+ "withdrawn": false
+}
