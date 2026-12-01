@@ -160,8 +160,9 @@
   "status": "missing"
  },
  "CVE-2026-134008": {
+  "checked": "2026-12-01T23:32:58Z",
   "since": "2026-12-01T22:35:35Z",
-  "status": "pending"
+  "status": "missing"
  },
  "CVE-2026-141271": {
   "checked": "2026-12-01T17:51:32Z",
@@ -187,10 +188,6 @@
   "checked": "2026-12-01T02:37:45Z",
   "since": "2026-12-01T01:42:02Z",
   "status": "missing"
- },
- "CVE-2026-50489": {
-  "since": "2026-12-01T22:35:35Z",
-  "status": "pending"
  },
  "CVE-2026-50579": {
   "checked": "2026-12-01T02:37:45Z",

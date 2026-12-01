@@ -1,0 +1,33 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-01T23:32:58Z",
+ "id": "GHSA-2cv2-jjxv-85fg",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "funcdesc",
+   "patched": "",
+   "range": "= 0.2.2"
+  },
+  {
+   "ecosystem": "pip",
+   "name": "funcdesc",
+   "patched": "",
+   "range": "= 0.2.3"
+  }
+ ],
+ "published": "2026-12-01T23:10:06Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-01T23:31:55Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "1c03a8f5e0eab458ededced66f90d3d48e6677f7c50c6d67dd8f8941f2704a6d",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Malicious code in funcdesc (PyPI)",
+ "type": "ghsa",
+ "updated": "2026-12-01T23:10:07Z",
+ "withdrawn": false
+}

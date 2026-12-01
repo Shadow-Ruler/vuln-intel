@@ -1,0 +1,33 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-01T23:32:58Z",
+ "id": "GHSA-jwjq-c2gw-w78m",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "executor-engine",
+   "patched": "",
+   "range": "= 0.3.4"
+  },
+  {
+   "ecosystem": "pip",
+   "name": "executor-engine",
+   "patched": "",
+   "range": "= 0.3.5"
+  }
+ ],
+ "published": "2026-12-01T23:14:47Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-01T23:31:55Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "1c03a8f5e0eab458ededced66f90d3d48e6677f7c50c6d67dd8f8941f2704a6d",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Malicious code in executor-engine (PyPI)",
+ "type": "ghsa",
+ "updated": "2026-12-01T23:14:48Z",
+ "withdrawn": false
+}

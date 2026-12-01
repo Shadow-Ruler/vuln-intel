@@ -1,0 +1,69 @@
+{
+ "cve": "CVE-2026-123824",
+ "first_seen": "2026-12-01T23:32:58Z",
+ "id": "GHSA-5jff-8h8q-r5qx",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "symfony/config",
+   "patched": "5.4.56",
+   "range": "< 5.4.56"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "symfony/config",
+   "patched": "6.4.50",
+   "range": ">= 6.0.0, < 6.4.50"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "symfony/config",
+   "patched": "7.4.23",
+   "range": ">= 7.0.0, < 7.4.23"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "symfony/config",
+   "patched": "8.1.11",
+   "range": ">= 8.0.0, < 8.1.11"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "symfony/symfony",
+   "patched": "5.4.56",
+   "range": "< 5.4.56"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "symfony/symfony",
+   "patched": "6.4.50",
+   "range": ">= 6.0.0, < 6.4.50"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "symfony/symfony",
+   "patched": "7.4.23",
+   "range": ">= 7.0.0, < 7.4.23"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "symfony/symfony",
+   "patched": "8.1.11",
+   "range": ">= 8.0.0, < 8.1.11"
+  }
+ ],
+ "published": "2026-12-01T23:04:16Z",
+ "severity": "low",
+ "src": {
+  "fetched_at": "2026-12-01T23:31:55Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "1c03a8f5e0eab458ededced66f90d3d48e6677f7c50c6d67dd8f8941f2704a6d",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Symfony: XXE (Local File Read) in Config XmlUtils::parse() via validateOnParse = true",
+ "type": "ghsa",
+ "updated": "2026-12-01T23:04:17Z",
+ "withdrawn": false
+}
