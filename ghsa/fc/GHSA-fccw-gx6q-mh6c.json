@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-141530",
+ "first_seen": "2026-12-01T22:35:35Z",
+ "id": "GHSA-fccw-gx6q-mh6c",
+ "packages": [
+  {
+   "ecosystem": "rubygems",
+   "name": "addressable",
+   "patched": "2.10.0",
+   "range": ">= 2.0.0, <= 2.9.2"
+  }
+ ],
+ "published": "2026-12-01T21:44:23Z",
+ "severity": "low",
+ "src": {
+  "fetched_at": "2026-12-01T22:34:51Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "48ef09d3a3a4a856291aaa1b0800f9212b99c79237565389259306ae659f6397",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Addressable pure IDNA implementation skips the nameprep bidi rule, so hosts under different domains can display identically",
+ "type": "ghsa",
+ "updated": "2026-12-01T21:44:25Z",
+ "withdrawn": false
+}
