@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-137199",
+ "first_seen": "2026-12-01T03:34:43Z",
+ "id": "GHSA-ghv9-86vm-4v8m",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "cross-spawn",
+   "patched": "7.1.0",
+   "range": ">= 7.0.0, < 7.1.0"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "cross-spawn",
+   "patched": "6.0.7",
+   "range": "< 6.0.7"
+  }
+ ],
+ "published": "2026-12-01T02:58:48Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-01T03:33:53Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "f17e5cf9fcc3dfcc1bc2b89678701cf346540fae263c0001235a7cbc65d176c9",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "cross-spawn: Command injection on Windows when spawning batch files",
+ "type": "ghsa",
+ "updated": "2026-12-01T02:58:49Z",
+ "withdrawn": false
+}
