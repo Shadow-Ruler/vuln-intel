@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-107387",
+ "first_seen": "2026-12-01T15:05:06Z",
+ "id": "GHSA-53v6-4h7p-p4gj",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "music-metadata",
+   "patched": "11.16.0",
+   "range": "< 11.16.0"
+  }
+ ],
+ "published": "2026-10-08T19:43:22Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-01T14:58:03Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "6da69a6267c48202947cbde8f31d0b058b70b1bfcab82993ab7e9ba0617dcc19",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "music-metadata: Uncontrolled memory allocation in APEv2 parser",
+ "type": "ghsa",
+ "updated": "2026-12-01T14:49:54Z",
+ "withdrawn": false
+}

@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-85393",
+ "first_seen": "2026-12-01T15:05:06Z",
+ "id": "GHSA-86w9-cpqp-85rv",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "node-forge",
+   "patched": "1.4.1",
+   "range": "<= 1.4.0"
+  }
+ ],
+ "published": "2026-09-03T21:31:15Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-01T14:58:03Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "6da69a6267c48202947cbde8f31d0b058b70b1bfcab82993ab7e9ba0617dcc19",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "node-forge RSA PKCS#1 v1.5 signature verification accepts extra nested DigestAlgorithm elements",
+ "type": "ghsa",
+ "updated": "2026-12-01T14:07:51Z",
+ "withdrawn": false
+}

@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-118653",
+ "first_seen": "2026-12-01T15:05:06Z",
+ "id": "GHSA-246p-cpwv-v3jq",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/labstack/echo/v5",
+   "patched": "5.1.0",
+   "range": "< 5.1.0"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/labstack/echo/v4",
+   "patched": "4.16.3",
+   "range": ">= 4.0.0, <= 4.16.2"
+  }
+ ],
+ "published": "2026-10-28T19:53:47Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-01T14:58:03Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "6da69a6267c48202947cbde8f31d0b058b70b1bfcab82993ab7e9ba0617dcc19",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Echo has Rate Limiter Bypass via Spoofed X-Forwarded-For Header in Default Configuration",
+ "type": "ghsa",
+ "updated": "2026-12-01T14:31:49Z",
+ "withdrawn": false
+}
