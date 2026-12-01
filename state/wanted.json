@@ -1,6 +1,30 @@
 {
+ "CVE-2018-1000539": {
+  "since": "2026-12-01T19:16:06Z",
+  "status": "pending"
+ },
+ "CVE-2019-18848": {
+  "since": "2026-12-01T19:16:06Z",
+  "status": "pending"
+ },
+ "CVE-2019-18849": {
+  "since": "2026-12-01T19:16:06Z",
+  "status": "pending"
+ },
  "CVE-2024-52005": {
   "since": "2026-12-01T18:47:20Z",
+  "status": "pending"
+ },
+ "CVE-2026-103678": {
+  "since": "2026-12-01T19:16:06Z",
+  "status": "pending"
+ },
+ "CVE-2026-103679": {
+  "since": "2026-12-01T19:16:06Z",
+  "status": "pending"
+ },
+ "CVE-2026-103680": {
+  "since": "2026-12-01T19:16:06Z",
   "status": "pending"
  },
  "CVE-2026-105437": {
