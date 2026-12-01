@@ -50,8 +50,8 @@
   "sha256": "77d0c00f21ef542572b9c830bec4e0fdde64271d1f592897b7601c7a1b903ef4"
  },
  "exploitdb": {
-  "etag": "\"9a632a30176a724d0612bb05862871b7\"",
-  "sha256": "c805268c5cd570f019744a525e3efc7fe5037a674d6783cd13493322de2b9368"
+  "etag": "\"4ee108cdc43874191b03233fb2ace32e\"",
+  "sha256": "b745d4e8ee8723257f879cfca090e75a5252b313122263bb5e76b63925c2cd1f"
  },
  "fix-debian": {
   "fetched": {
