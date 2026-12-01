@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-01T01:42:02Z",
+ "id": "GHSA-8r27-mm5g-38ww",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/blakesmith/ar",
+   "patched": "",
+   "range": "<= 0.0.0-20190502131153-809d4375e1fb3-809d4375e1fb"
+  }
+ ],
+ "published": "2026-12-01T01:27:06Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-01T01:40:11Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "b9765346e8b483553611d3d6ea7e609cfff4db5ac3a76ed48e2b3aad5ce99d33",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "blakesmith/ar: Denial of service through negative archive-member size",
+ "type": "ghsa",
+ "updated": "2026-12-01T01:27:07Z",
+ "withdrawn": false
+}

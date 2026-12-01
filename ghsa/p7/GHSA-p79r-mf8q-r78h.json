@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-137190",
+ "first_seen": "2026-12-01T01:42:02Z",
+ "id": "GHSA-p79r-mf8q-r78h",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "vite-plus",
+   "patched": "1.5.1",
+   "range": ">= 0.3.3, <= 1.5.0"
+  }
+ ],
+ "published": "2026-12-01T01:35:46Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-01T01:40:11Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "b9765346e8b483553611d3d6ea7e609cfff4db5ac3a76ed48e2b3aad5ce99d33",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Vite+: Shell Command Injection via an Unvalidated Registry Version String",
+ "type": "ghsa",
+ "updated": "2026-12-01T01:35:47Z",
+ "withdrawn": false
+}

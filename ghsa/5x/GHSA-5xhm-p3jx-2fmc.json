@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-137187",
+ "first_seen": "2026-12-01T01:42:02Z",
+ "id": "GHSA-5xhm-p3jx-2fmc",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "@zereight/mcp-gitlab",
+   "patched": "2.3.7",
+   "range": ">= 2.2.5, <= 2.3.6"
+  }
+ ],
+ "published": "2026-12-01T00:53:25Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-01T01:40:11Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "b9765346e8b483553611d3d6ea7e609cfff4db5ac3a76ed48e2b3aad5ce99d33",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "@zereight/mcp-gitlab gitlab_api_request: Project allowlist is silently skipped for any GitLab API path that has no parseable project ID",
+ "type": "ghsa",
+ "updated": "2026-12-01T00:53:26Z",
+ "withdrawn": false
+}

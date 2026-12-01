@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-114499",
+ "first_seen": "2026-12-01T01:42:02Z",
+ "id": "GHSA-cjhf-76h2-4hwg",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "codebase-memory-mcp",
+   "patched": "0.10.0",
+   "range": "< 0.10.0"
+  },
+  {
+   "ecosystem": "pip",
+   "name": "codebase-memory-mcp",
+   "patched": "0.10.0",
+   "range": "< 0.10.0"
+  }
+ ],
+ "published": "2026-12-01T00:49:36Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-01T01:40:11Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "b9765346e8b483553611d3d6ea7e609cfff4db5ac3a76ed48e2b3aad5ce99d33",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "codebase-memory-mcp: Catastrophic backtracking in .gitignore glob matching lets a repository stall the indexer",
+ "type": "ghsa",
+ "updated": "2026-12-01T00:49:37Z",
+ "withdrawn": false
+}

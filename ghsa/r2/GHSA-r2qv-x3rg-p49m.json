@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-114497",
+ "first_seen": "2026-12-01T01:42:02Z",
+ "id": "GHSA-r2qv-x3rg-p49m",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "codebase-memory-mcp",
+   "patched": "0.9.1-rc.1",
+   "range": "< 0.9.1-rc.1"
+  },
+  {
+   "ecosystem": "pip",
+   "name": "codebase-memory-mcp",
+   "patched": "0.10.0",
+   "range": "< 0.10.0"
+  }
+ ],
+ "published": "2026-12-01T00:47:36Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-01T01:40:11Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "b9765346e8b483553611d3d6ea7e609cfff4db5ac3a76ed48e2b3aad5ce99d33",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "codebase-memory-mcp: UI process-kill route skipped the ownership check on Windows, allowing termination of arbitrary processes",
+ "type": "ghsa",
+ "updated": "2026-12-01T00:47:37Z",
+ "withdrawn": false
+}
