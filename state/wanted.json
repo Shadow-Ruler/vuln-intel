@@ -39,6 +39,38 @@
   "since": "2026-12-02T14:44:30Z",
   "status": "pending"
  },
+ "CVE-2019-13273": {
+  "since": "2026-12-02T15:13:14Z",
+  "status": "pending"
+ },
+ "CVE-2019-13274": {
+  "since": "2026-12-02T15:13:14Z",
+  "status": "pending"
+ },
+ "CVE-2019-13451": {
+  "since": "2026-12-02T15:13:14Z",
+  "status": "pending"
+ },
+ "CVE-2019-13452": {
+  "since": "2026-12-02T15:13:14Z",
+  "status": "pending"
+ },
+ "CVE-2019-13455": {
+  "since": "2026-12-02T15:13:14Z",
+  "status": "pending"
+ },
+ "CVE-2019-13484": {
+  "since": "2026-12-02T15:13:14Z",
+  "status": "pending"
+ },
+ "CVE-2019-13485": {
+  "since": "2026-12-02T15:13:14Z",
+  "status": "pending"
+ },
+ "CVE-2019-13486": {
+  "since": "2026-12-02T15:13:14Z",
+  "status": "pending"
+ },
  "CVE-2019-3888": {
   "since": "2026-12-02T14:44:30Z",
   "status": "pending"
