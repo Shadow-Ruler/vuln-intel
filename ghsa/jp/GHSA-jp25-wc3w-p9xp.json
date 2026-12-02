@@ -1,0 +1,39 @@
+{
+ "cve": "CVE-2026-135391",
+ "first_seen": "2026-12-02T23:17:54Z",
+ "id": "GHSA-jp25-wc3w-p9xp",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/pion/dtls/v3",
+   "patched": "3.1.13",
+   "range": ">= 3.0.0, < 3.1.13"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/pion/dtls/v2",
+   "patched": "",
+   "range": ">= 2.0.0, <= 2.2.12"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/pion/dtls/v4",
+   "patched": "4.0.0-rc.6",
+   "range": "< 4.0.0-rc.6"
+  }
+ ],
+ "published": "2026-12-02T22:40:03Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-02T23:17:07Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "64915b0bfa9f6d7eb87fdf6742f360c77644b00a35e27e4f81624a90e06ee20e",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Pion DTLS: Oversized peer RSA keys allow excessive CPU consumption during DTLS handshakes",
+ "type": "ghsa",
+ "updated": "2026-12-02T22:40:07Z",
+ "withdrawn": false
+}

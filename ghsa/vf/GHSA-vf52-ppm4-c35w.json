@@ -1,0 +1,33 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-02T23:17:54Z",
+ "id": "GHSA-vf52-ppm4-c35w",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "go.opentelemetry.io/collector/config/confighttp",
+   "patched": "1.71.0",
+   "range": ">= 0.81.0, < 1.71.0"
+  },
+  {
+   "ecosystem": "go",
+   "name": "go.opentelemetry.io/collector/config/configgrpc",
+   "patched": "1.71.0",
+   "range": "< 1.71.0"
+  }
+ ],
+ "published": "2026-12-02T22:26:24Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-02T23:17:07Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "64915b0bfa9f6d7eb87fdf6742f360c77644b00a35e27e4f81624a90e06ee20e",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "OpenTelemetry Collector gRPC zstd decoder permits pre-authentication memory exhaustion",
+ "type": "ghsa",
+ "updated": "2026-12-02T22:26:25Z",
+ "withdrawn": false
+}
