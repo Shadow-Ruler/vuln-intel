@@ -11,8 +11,8 @@
   "sha256": "98e94bbb4c1b8124a383576a3318870ea981b113dc7877c3cff1e1343aa7c075"
  },
  "bleepingcomputer": {
-  "etag": "0dbb7457f949fb7b59e2ac7d3cffcb8b",
-  "sha256": "e0c0e380a0f08ef5dea4d07b53b4d89d710fd38b87d8161dd68205cfd0a4823a"
+  "etag": "67f199519714633ec767dd3040a37e5e",
+  "sha256": "e161e74b31088c2aae663db1a0555cc7c67d1edddae1166249540f3884536c71"
  },
  "cert-fr": {
   "etag": "\"441762f1031b16b04ccc7fcae1d03101\"",
@@ -3843,21 +3843,21 @@
   }
  },
  "fortinet": {
-  "etag": "\"6b0fd009-c705\"",
-  "sha256": "7413ed63b28ced86e5d3a738d0ef554d1a35d184ba6b30ab48767d33134fc159"
+  "etag": "\"6b0fd711-c705\"",
+  "sha256": "3455da13f1f167c0b8239a319d5f4ea60bd7112de27723bc2c52ec4414cf9122"
  },
  "ghsa": {
   "etag": "W/\"1096e8754dcef3b27103ec3ea1fe270b47f96b0b6d72a315c4359e7bebcfdd63\"",
   "sha256": "7e6173759a83ce8b5fefa77234f2f7d447fd5cf0d3791159b3793c02d7dd852f"
  },
  "hn-cve": {
-  "sha256": "b5f5fd1f5526d1baeeb0f27d1535241d53520386ba6da4510abb3a25d68544bc"
+  "sha256": "326539226c911c0311d5676d61fea225905e16d5778f0eb9c96d4ca2e10092e6"
  },
  "hn-rce": {
-  "sha256": "2a58e6b205ac6e12f2f4fdbf059708b1650f39f1c6c1121afbbd65e909190f95"
+  "sha256": "9f302ec36ab14dd1e682a3bc9c941d60b1c7a782145a3949aaeb9a596ca4bad9"
  },
  "hn-vuln": {
-  "sha256": "584b0e87e6fe96fb4f8b25baa342fe51a5243df0c1fa63a059dd585da8035062"
+  "sha256": "824be47c43ef05fef6cab481ad953026d2b500986239ef71fff872b7a99ffc3d"
  },
  "kev": {
   "etag": "W/\"59e2f4c5a80266483fa35a38505c20f2d8f2bcc5a39d402b37d04c770ce291da\"",
@@ -3899,8 +3899,8 @@
   "sha256": "6b6c7f991715710dd51f5855b2ec2222c3f438d87ad418c27b6a1d6cdc7b5537"
  },
  "redhat": {
-  "etag": "W/\"0f93195d95e8ff754ee27489777d6ccd\"",
-  "sha256": "4f4c4604793299bb93ef0aeb5b9bacc1a97bc1d034a786b60d3ca367e1f5510a"
+  "etag": "W/\"cbd97dbc56a4d0f782dae3eb44dfdfdd\"",
+  "sha256": "26bdd177939235cc4864716b1497aac1d6a5e426ca3f87246e5c41e84ca8b2ec"
  },
  "sigma": {
   "etag": "W/\"7fdb2f589014d00f2063ae90946bbf6a6c862f58567d06696bbafbf432c052bf\"",
@@ -3914,7 +3914,7 @@
   "sha256": "500e8142fd5dd88f0c6d53264fa23aec02bc3da9491c33843a5a6445c9300964"
  },
  "ubuntu": {
-  "sha256": "f7c209c1818270a63ec2d83c06c15a2a6bf3a02304fe9033622ab946a69e2068"
+  "sha256": "0fd25ee6a1995ed1b7fdbbba874e9036cdfd0c5fb8a7595fa549b563b9bd1870"
  },
  "unit42": {
   "etag": "\"9d2584b7ad151e6473aee070ba074415-gzip\"",
