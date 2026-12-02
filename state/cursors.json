@@ -11,8 +11,8 @@
   "sha256": "f0b22e281529750021a751a4f1c5b93fa2c3ba1b078164e7cdfdd4a529aedbc9"
  },
  "bleepingcomputer": {
-  "etag": "6c62dfd264031b2b949fbdc8ec74c75e",
-  "sha256": "600ea5a2ea179bea63c7c3b676a3b6432cf10c2792b1cc3d40c8bede1d8e4638"
+  "etag": "f497daeebc6a186ead9efb363bcb9cd9",
+  "sha256": "705c660e2c3c7516a3758b081310037d8beca7b9700f8c6758171e249a46960f"
  },
  "cert-fr": {
   "etag": "\"20aa51cca7b3955672ba7a66b0b63a70\"",
@@ -28,7 +28,7 @@
   "sha256": "e014a4d90273eb0375db9bf10aa6079734e23288c7a4451193bea8911b168450"
  },
  "cisco": {
-  "sha256": "a9a0a338da2a47863a534112625c94cec0d18c5e656f75e1706a5689c0642b72"
+  "sha256": "6db8fcfed87e710655b4e2b6562cc3e6ffaf5d3aee2895847db6dd600e0f0e93"
  },
  "cvelist": {
   "fetch_time": "2026-12-02T19:15:00Z"
@@ -4020,21 +4020,21 @@
   }
  },
  "fortinet": {
-  "etag": "\"6b106e3d-c705\"",
-  "sha256": "e50bff66f9a08f303050d9e154d0f204ed2fa9623738e4cb442dc08eaf16fc5a"
+  "etag": "\"6b107545-c705\"",
+  "sha256": "7e9b724112efdeda17ced63a7c955a19574aaee9c2a1938e229b4622172a4e20"
  },
  "ghsa": {
   "etag": "W/\"76588487d2226ec82b7470b39a5c615fed0356001b036bd261beddc316b31d0b\"",
   "sha256": "fd603b85bf74c7ac62dd783257a6301b9b2ea0bd7b8db5b90f1a799762512019"
  },
  "hn-cve": {
-  "sha256": "994af581eca9076c597c33a0182fdc7f2ea2e0b0bc336469e1b3b76d55d82162"
+  "sha256": "b84d077f58319ae008d5f50af780ec1ed383ad6bb5d0cc947287622c5970f69b"
  },
  "hn-rce": {
-  "sha256": "5a2173c7e72899932bc870ad91561c7d81edb69d3dcac3ac5d232703d9b49702"
+  "sha256": "146a3c9b9952e47502a563d1680fb87fdb7d43ebceada5d3e3858585c6f3267e"
  },
  "hn-vuln": {
-  "sha256": "dfd1fbb377031d66060c395c17c74c51489de23509511cde83cad3348252df85"
+  "sha256": "9ba3b72eca8b7d84710d98e08c2be094ba447349b6bc16172c7519ca01e6524e"
  },
  "kev": {
   "etag": "W/\"59e2f4c5a80266483fa35a38505c20f2d8f2bcc5a39d402b37d04c770ce291da\"",
@@ -4049,8 +4049,8 @@
   "sha256": "31688cabfb842339366c37d92e834daca94849d68d9da3f8ea8b7184ef9c6f8a"
  },
  "msrc": {
-  "etag": "\"0x8DF5094C1192A11\"",
-  "sha256": "dc1fc35236127c9f3afca59c60f67f6592530f0597fb2ad9397c2694bcd083c2"
+  "etag": "\"0x8DF50AABDB0A863\"",
+  "sha256": "b74b0d59a020c8c74cee587515e46ffeaedd64e0a581f41dccb0568d7d2a5bda"
  },
  "nginx": {
   "etag": "\"6b045cd4-70e\"",
@@ -4065,19 +4065,19 @@
   "sha256": "08b690386a27a305a53cc5a08bc05d0cbd50d9fbbf1d917935fe1661dc358f54"
  },
  "paloalto": {
-  "etag": "W/\"211c-b+rwtyR8/eg72RkIsUoHE+OaoeI\"",
-  "sha256": "bb883450a63964abd6562f263def5aafe5f7af4d8df19868a09e202895e4d924"
+  "etag": "W/\"211c-1WmnCYmWyUzwVBZYWeYS9RfvLnE\"",
+  "sha256": "3a1ed034b9cc9f2d0068a2a2e6f8f1b2ed1354ae23320e82ac3e916ad08f4bc7"
  },
  "php": {
   "etag": "W/\"173bfe-661629c980ffd\"",
   "sha256": "c218d28e9ef1e3922f73fa1afc97a5ed09e18538dbc3523a20961f76c14025f6"
  },
  "rapid7": {
-  "sha256": "4b32d5ff225790b8cb2e0a4a80d3bf56b20833ff9d3ea22194d0ab427027c61d"
+  "sha256": "8cc628d43a10008b81126229bded6261b4cd3e255cee3fb2d38ff627dd3bdc3c"
  },
  "redhat": {
-  "etag": "W/\"db8e0f16be876a735ad3c46a3c8eebb6\"",
-  "sha256": "adfde648579c7a6deb1942265d79c78e1a734a88f15b9ac9e5084cc936e23085"
+  "etag": "W/\"d5d0b453484ca001cffecd7a75c5ba02\"",
+  "sha256": "f4fa51cfed45f3c3820b9f4d7e3484a8055bb05db23768c6f7512dcd9b857ec9"
  },
  "sigma": {
   "etag": "W/\"7fdb2f589014d00f2063ae90946bbf6a6c862f58567d06696bbafbf432c052bf\"",
@@ -4091,7 +4091,7 @@
   "sha256": "52e6da3edae013d160e08e83298a8eb4bea3188582647b36cdedf10d39b5584a"
  },
  "ubuntu": {
-  "sha256": "11584cdb4d560a48db5d5485f00eb392ae7347a0f241c9d1116c6673c3adac44"
+  "sha256": "94231358a9db3605ef93068241498033ae1b1becd5ecb6d0c216310ea076dfee"
  },
  "unit42": {
   "etag": "\"2c800578cafa868d3043de1765c05cbd-gzip\"",
@@ -4102,7 +4102,7 @@
   "sha256": "6426f321291d1f555b8d942d5c0f76825c9b841841e8ec6a50c43103e1722a60"
  },
  "wiz": {
-  "sha256": "cd5b74b8cdfe9f84f4746443cc8fa4a73ee32e77d9afbbc008ca9ebc5d32f8fb"
+  "sha256": "5d5b10d01ebfbf8bf6bbfb1d74ce99128a95d39b05890a221fa81b4c62ab80f6"
  },
  "zdi": {
   "sha256": "605607590720f39721b55ade82aa3135fa02aeacdafdd0ef4673cc722e6dbb38"
