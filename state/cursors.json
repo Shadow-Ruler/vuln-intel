@@ -4,15 +4,15 @@
   "sha256": "610237d21dd1bc219c4b6f66b58ea379d99b1f26ff6d52b9586cb1eb9c282373"
  },
  "amazon-linux": {
-  "etag": "\"ee8a78e6e20ac0e54f91fe8b95e142ac\"",
-  "sha256": "fb84e0a72c331c57e33cc174e1841502c364986aa72fd47354416b267976ebc5"
+  "etag": "\"fe66940eaa20cb8baf3567b02b14ec38\"",
+  "sha256": "82a64676e3356211c9ecc542639fb8c99ac43934934078f0d1069a799d7f591c"
  },
  "archlinux": {
-  "sha256": "fa1b60e3af3b6c822815a91bfe9302d06a19a26bab6dd1b8b80c88b1534f7d39"
+  "sha256": "bd38c4b143063ba148ebdd1051f557a4f47f216ad92c41e040c0b7eb61e5368f"
  },
  "bleepingcomputer": {
-  "etag": "e7fcc99562864d9515a0846521bd2ee3",
-  "sha256": "a33a512a3514a07b0b16ef5b1635aa4290a13a9d67344314e8781b9c5b76a1de"
+  "etag": "6f565364dc11e51dcf5c88a268c6c437",
+  "sha256": "d2d239c886ff3b183295066c17e89fb5f32315a53e46c82529484d6e93b2f1d1"
  },
  "cert-fr": {
   "etag": "\"441762f1031b16b04ccc7fcae1d03101\"",
@@ -31,7 +31,7 @@
   "sha256": "a9a0a338da2a47863a534112625c94cec0d18c5e656f75e1706a5689c0642b72"
  },
  "cvelist": {
-  "fetch_time": "2026-12-02T12:44:40Z"
+  "fetch_time": "2026-12-02T13:36:14Z"
  },
  "debian": {
   "etag": "\"3fed-6619adc417b96;6619b274f7852",
@@ -3843,21 +3843,21 @@
   }
  },
  "fortinet": {
-  "etag": "\"6b1019dd-c705\"",
-  "sha256": "ea18c7bb135f0b66770e2fd3841896d6915e0a8c6336f926c47fc4d1c548efea"
+  "etag": "\"6b1020e5-c705\"",
+  "sha256": "90aa8985369abd4b9afb0115e7a42d69b64a70aed67d8d573b0d555c3933b993"
  },
  "ghsa": {
   "etag": "W/\"1096e8754dcef3b27103ec3ea1fe270b47f96b0b6d72a315c4359e7bebcfdd63\"",
   "sha256": "7e6173759a83ce8b5fefa77234f2f7d447fd5cf0d3791159b3793c02d7dd852f"
  },
  "hn-cve": {
-  "sha256": "6581738c470ccb70b85a38059336125b9181e257d740576ce3117a57e2001542"
+  "sha256": "a932db3f99d67795299339b131ce3e7cda65d41888b933324a40463b82b32e02"
  },
  "hn-rce": {
-  "sha256": "98f3f21e87c7a43f4e664f7a3eaed96a019322246619c2ae0831601e8244f902"
+  "sha256": "a8de8e47f4045faea5847350620660fc29baf0325be6e85f9dadac41c265940b"
  },
  "hn-vuln": {
-  "sha256": "b6436942e6e7ebbbe47e2f2bef6d6970d3b2c58ecc014f1e6298dc9217f56db9"
+  "sha256": "d80b2d16e65261b12863266e10cd4c8bbc838bc295922a74443f1b4de4487805"
  },
  "kev": {
   "etag": "W/\"59e2f4c5a80266483fa35a38505c20f2d8f2bcc5a39d402b37d04c770ce291da\"",
@@ -3884,12 +3884,12 @@
   "sha256": "9b9c374d59892e4208b96512dd5d6f37606ff1fc4e6b490f6b8a0bc301c77738"
  },
  "oss-security": {
-  "etag": "\"3db2-661a48bc6e750\"",
-  "sha256": "163d1db0913623227b303ced10e2ae2aad00470a223e08b1ad474d3d420a220d"
+  "etag": "\"3f18-661a6d9cd562f\"",
+  "sha256": "1ef14563efd9e5306e096cdd0112afd06dd91b41eb29da1b05d16aa0e503ecc6"
  },
  "paloalto": {
-  "etag": "W/\"212b-hSL5MRCMazJfyXHCTYwQupWJmpY\"",
-  "sha256": "a603d1f244f6c3ebd0370d446a4264bfae1487df059347c1c6ca717b214b4552"
+  "etag": "W/\"211c-1WmnCYmWyUzwVBZYWeYS9RfvLnE\"",
+  "sha256": "3a1ed034b9cc9f2d0068a2a2e6f8f1b2ed1354ae23320e82ac3e916ad08f4bc7"
  },
  "php": {
   "etag": "W/\"173bfe-661629c980ffd\"",
@@ -3899,8 +3899,8 @@
   "sha256": "3d2a65aa575243ef4761a702e158e2e71fb6f11b5efa94ceda3506d7a2094ef1"
  },
  "redhat": {
-  "etag": "W/\"ec065c86060aba91b7cacacef23dada1\"",
-  "sha256": "5505af4c8bee7df7df80ccc5f2456e292392545c06a4a6157019824a4fe403ed"
+  "etag": "W/\"a0c61f833db359109137889e279ca4cd\"",
+  "sha256": "7aba86eb35047009731ac5fd6a52a92f4745f20da3080b7a6fef408ccb68dcc2"
  },
  "sigma": {
   "etag": "W/\"7fdb2f589014d00f2063ae90946bbf6a6c862f58567d06696bbafbf432c052bf\"",
@@ -3914,7 +3914,7 @@
   "sha256": "1c014f2357228f2e5db3c864e3b69c6a6cc1d4392b0d335a786b62ca2e9fc1b9"
  },
  "ubuntu": {
-  "sha256": "144aac5e1d91f86302bb1d29b3b2748fc091abf45d05b27c26a038c6fd8cbd37"
+  "sha256": "b4b68ed1eb77d274625872229f91af2f18d3d69b437f1fcc8e44dee76c5a1a00"
  },
  "unit42": {
   "etag": "\"9d2584b7ad151e6473aee070ba074415-gzip\"",
@@ -3928,6 +3928,6 @@
   "sha256": "5cb136d14b14aeaa92915fb8f56b03f75d47a3c55eaf45f72d424f039e34613b"
  },
  "zdi": {
-  "sha256": "c5ef8675732bcab2714a2ffb2d9946ef5a94e750e53c226e60e46ba899813ab3"
+  "sha256": "d27b80420ed0081d55d69ab3d5011b690a29f3e21ef54e93602ec2c26ce060e7"
  }
 }
