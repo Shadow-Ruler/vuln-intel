@@ -4466,6 +4466,7 @@
 "CVE-2026-31809":[["http/cves/2026/CVE-2026-31809.yaml","SiYuan <= v3.5.9 - Cross Site Scripting","medium"]],
 "CVE-2026-31816":[["http/cves/2026/CVE-2026-31816.yaml","Budibase - Authentication Bypass","critical"]],
 "CVE-2026-31831":[["http/cves/2026/CVE-2026-31831.yaml","Tautulli <= 2.16.1 - Path Traversal","high"]],
+"CVE-2026-31882":[["http/cves/2026/CVE-2026-31882.yaml","Dagu < 2.2.4 - Authentication Bypass","high"]],
 "CVE-2026-32201":[["http/cves/2026/CVE-2026-32201.yaml","Microsoft Office SharePoint - Spoofing","medium"]],
 "CVE-2026-32230":[["http/cves/2026/CVE-2026-32230.yaml","Uptime-Kuma < v1.23.0 - Improper Access Control","medium"]],
 "CVE-2026-32248":[["http/cves/2026/CVE-2026-32248.yaml","Parse Server < 8.6.38 - Unauthenticated AuthData Non-String Id Bypass","critical"]],
