@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-140231",
+ "first_seen": "2026-12-02T18:33:10Z",
+ "id": "GHSA-9hmx-4f52-v64x",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "tar",
+   "patched": "8.0.0",
+   "range": "< 8.0.0"
+  }
+ ],
+ "published": "2026-12-02T18:28:28Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-02T18:31:47Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "e4f5dc764229b9658d493bee0cf34dd2a2bf9fbf24c83cc6722385d20491fb9f",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound",
+ "type": "ghsa",
+ "updated": "2026-12-02T18:28:31Z",
+ "withdrawn": false
+}
