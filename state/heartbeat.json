@@ -34,9 +34,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-02T03:19:51Z",
-   "last_change": "2026-12-02T03:19:51Z",
-   "last_ok": "2026-12-02T03:19:51Z",
+   "last_attempt": "2026-12-02T03:34:09Z",
+   "last_change": "2026-12-02T03:34:09Z",
+   "last_ok": "2026-12-02T03:34:09Z",
    "role": "trend",
    "status": "ok"
   },
@@ -214,9 +214,9 @@
    "consecutive_errors": 0,
    "detail": "1 of 100 observations rejected by validation",
    "every_minutes": 15,
-   "last_attempt": "2026-12-02T03:19:51Z",
-   "last_change": "2026-12-02T03:19:51Z",
-   "last_ok": "2026-12-02T03:19:51Z",
+   "last_attempt": "2026-12-02T03:34:09Z",
+   "last_change": "2026-12-02T03:34:09Z",
+   "last_ok": "2026-12-02T03:34:09Z",
    "role": "trend",
    "status": "ok"
   },
@@ -224,9 +224,9 @@
    "consecutive_errors": 0,
    "detail": "1 of 100 observations rejected by validation",
    "every_minutes": 15,
-   "last_attempt": "2026-12-02T03:19:51Z",
-   "last_change": "2026-12-02T03:19:51Z",
-   "last_ok": "2026-12-02T03:19:51Z",
+   "last_attempt": "2026-12-02T03:34:09Z",
+   "last_change": "2026-12-02T03:34:09Z",
+   "last_ok": "2026-12-02T03:34:09Z",
    "role": "trend",
    "status": "ok"
   },
@@ -234,9 +234,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-02T03:19:51Z",
-   "last_change": "2026-12-02T03:19:51Z",
-   "last_ok": "2026-12-02T03:19:51Z",
+   "last_attempt": "2026-12-02T03:34:09Z",
+   "last_change": "2026-12-02T03:34:09Z",
+   "last_ok": "2026-12-02T03:34:09Z",
    "role": "trend",
    "status": "ok"
   },
@@ -304,9 +304,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-02T03:19:51Z",
+   "last_attempt": "2026-12-02T03:34:09Z",
    "last_change": "2026-12-02T00:57:27Z",
-   "last_ok": "2026-12-02T03:19:51Z",
+   "last_ok": "2026-12-02T03:34:09Z",
    "role": "trend",
    "status": "unchanged"
   },
@@ -334,11 +334,11 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-02T03:19:51Z",
+   "last_attempt": "2026-12-02T03:34:09Z",
    "last_change": "2026-12-02T03:19:51Z",
-   "last_ok": "2026-12-02T03:19:51Z",
+   "last_ok": "2026-12-02T03:34:09Z",
    "role": "trend",
-   "status": "ok"
+   "status": "unchanged"
   },
   "redhat": {
    "consecutive_errors": 0,
@@ -364,9 +364,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-02T03:19:51Z",
+   "last_attempt": "2026-12-02T03:34:09Z",
    "last_change": "2026-12-01T18:32:21Z",
-   "last_ok": "2026-12-02T03:19:51Z",
+   "last_ok": "2026-12-02T03:34:09Z",
    "role": "trend",
    "status": "unchanged"
   },
@@ -374,11 +374,11 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-02T03:19:51Z",
+   "last_attempt": "2026-12-02T03:34:09Z",
    "last_change": "2026-12-02T03:19:51Z",
-   "last_ok": "2026-12-02T03:19:51Z",
+   "last_ok": "2026-12-02T03:34:09Z",
    "role": "trend",
-   "status": "ok"
+   "status": "unchanged"
   },
   "ubuntu": {
    "consecutive_errors": 0,
@@ -394,9 +394,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-02T03:19:51Z",
+   "last_attempt": "2026-12-02T03:34:09Z",
    "last_change": "2026-12-01T23:17:43Z",
-   "last_ok": "2026-12-02T03:19:51Z",
+   "last_ok": "2026-12-02T03:34:09Z",
    "role": "trend",
    "status": "unchanged"
   },
@@ -404,9 +404,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-02T03:19:51Z",
+   "last_attempt": "2026-12-02T03:34:09Z",
    "last_change": "2026-12-01T19:29:35Z",
-   "last_ok": "2026-12-02T03:19:51Z",
+   "last_ok": "2026-12-02T03:34:09Z",
    "role": "trend",
    "status": "unchanged"
   },
@@ -414,9 +414,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-02T03:19:51Z",
+   "last_attempt": "2026-12-02T03:34:09Z",
    "last_change": "2026-12-02T03:05:42Z",
-   "last_ok": "2026-12-02T03:19:51Z",
+   "last_ok": "2026-12-02T03:34:09Z",
    "role": "trend",
    "status": "unchanged"
   },
@@ -431,5 +431,5 @@
    "status": "ok"
   }
  },
- "updated": "2026-12-02T03:21:28Z"
+ "updated": "2026-12-02T03:34:51Z"
 }
