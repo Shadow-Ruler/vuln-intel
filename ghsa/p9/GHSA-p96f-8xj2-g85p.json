@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-140237",
+ "first_seen": "2026-12-02T02:24:11Z",
+ "id": "GHSA-p96f-8xj2-g85p",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "tar",
+   "patched": "8.0.0",
+   "range": ">= 7.0.0, < 8.0.0"
+  }
+ ],
+ "published": "2026-12-02T01:33:14Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-02T02:22:52Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "2219fcd2d23b2f9de6e0da5263031a3a67b301a62fc6228f745643ba08458b59",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling",
+ "type": "ghsa",
+ "updated": "2026-12-02T01:33:15Z",
+ "withdrawn": false
+}

@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-140235",
+ "first_seen": "2026-12-02T02:24:11Z",
+ "id": "GHSA-rgjp-p5j7-w36x",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "tar",
+   "patched": "8.0.0",
+   "range": ">= 7.5.0, < 8.0.0"
+  }
+ ],
+ "published": "2026-12-02T01:38:49Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-02T02:22:52Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "2219fcd2d23b2f9de6e0da5263031a3a67b301a62fc6228f745643ba08458b59",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
+ "type": "ghsa",
+ "updated": "2026-12-02T01:38:50Z",
+ "withdrawn": false
+}

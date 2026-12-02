@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-140234",
+ "first_seen": "2026-12-02T02:24:11Z",
+ "id": "GHSA-wpwg-r92p-fjjh",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "tar",
+   "patched": "8.0.0",
+   "range": "< 8.0.0"
+  }
+ ],
+ "published": "2026-12-02T01:45:20Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-02T02:22:52Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "2219fcd2d23b2f9de6e0da5263031a3a67b301a62fc6228f745643ba08458b59",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
+ "type": "ghsa",
+ "updated": "2026-12-02T01:45:21Z",
+ "withdrawn": false
+}
