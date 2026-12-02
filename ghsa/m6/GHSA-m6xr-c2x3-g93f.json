@@ -1,0 +1,33 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-02T21:24:37Z",
+ "id": "GHSA-m6xr-c2x3-g93f",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "mrbios",
+   "patched": "",
+   "range": "= 0.1.1"
+  },
+  {
+   "ecosystem": "pip",
+   "name": "mrbios",
+   "patched": "",
+   "range": "= 0.1.2"
+  }
+ ],
+ "published": "2026-12-02T21:05:44Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-02T21:23:08Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "5bd23e13273279d51b990494f40570b0a75f2611b7a0497327fc81c55b2c9587",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Malicious code in mrbios (PyPI)",
+ "type": "ghsa",
+ "updated": "2026-12-02T21:05:46Z",
+ "withdrawn": false
+}

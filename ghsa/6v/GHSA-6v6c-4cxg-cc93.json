@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-64858",
+ "first_seen": "2026-12-02T21:24:37Z",
+ "id": "GHSA-6v6c-4cxg-cc93",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/ckotzbauer/vulnerability-operator",
+   "patched": "0.0.0-20260703063738-b083ab0146e7",
+   "range": "< 0.0.0-20260703063738-b083ab0146e7"
+  }
+ ],
+ "published": "2026-12-02T21:07:09Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-02T21:23:08Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "5bd23e13273279d51b990494f40570b0a75f2611b7a0497327fc81c55b2c9587",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "vulnerability-operator IDOR exposes vulnerability reports via unauthenticated Report Handler",
+ "type": "ghsa",
+ "updated": "2026-12-02T21:07:10Z",
+ "withdrawn": false
+}

@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-85400",
+ "first_seen": "2026-12-02T21:24:37Z",
+ "id": "GHSA-8jw7-8qw5-gqr3",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "typo3/cms-lowlevel",
+   "patched": "14.3.7",
+   "range": ">= 14.2.0, < 14.3.7"
+  }
+ ],
+ "published": "2026-12-02T21:21:36Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-02T21:23:08Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "5bd23e13273279d51b990494f40570b0a75f2611b7a0497327fc81c55b2c9587",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "TYPO3 CMS Lowlevel permits unauthorized configuration changes through Scheduler",
+ "type": "ghsa",
+ "updated": "2026-12-02T21:21:37Z",
+ "withdrawn": false
+}

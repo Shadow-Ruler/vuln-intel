@@ -1,0 +1,33 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-02T21:24:37Z",
+ "id": "GHSA-qmjc-65wp-7v34",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "magique",
+   "patched": "",
+   "range": "= 0.6.8"
+  },
+  {
+   "ecosystem": "pip",
+   "name": "magique",
+   "patched": "",
+   "range": "= 0.6.9"
+  }
+ ],
+ "published": "2026-12-02T20:48:19Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-02T21:23:08Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "5bd23e13273279d51b990494f40570b0a75f2611b7a0497327fc81c55b2c9587",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Malicious code in magique (PyPI)",
+ "type": "ghsa",
+ "updated": "2026-12-02T20:48:21Z",
+ "withdrawn": false
+}

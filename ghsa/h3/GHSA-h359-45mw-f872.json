@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-14967",
+ "first_seen": "2026-12-02T21:24:37Z",
+ "id": "GHSA-h359-45mw-f872",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "bbot",
+   "patched": "3.0.0",
+   "range": ">= 1.1.7, < 3.0.0"
+  },
+  {
+   "ecosystem": "pip",
+   "name": "bbot",
+   "patched": "3.0.0.1407rc0",
+   "range": ">= 3.0.0.647rc0, < 3.0.0.1407rc0"
+  }
+ ],
+ "published": "2026-12-02T21:11:20Z",
+ "severity": "low",
+ "src": {
+  "fetched_at": "2026-12-02T21:23:08Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "5bd23e13273279d51b990494f40570b0a75f2611b7a0497327fc81c55b2c9587",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "BBOT workflow downloads can write outside of the configured output directory",
+ "type": "ghsa",
+ "updated": "2026-12-02T21:11:21Z",
+ "withdrawn": false
+}
