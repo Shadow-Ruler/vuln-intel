@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-142551",
+ "first_seen": "2026-12-02T22:20:43Z",
+ "id": "GHSA-gxx9-vxm7-hgrq",
+ "packages": [
+  {
+   "ecosystem": "swift",
+   "name": "github.com/vapor/jwt-kit",
+   "patched": "5.8.0",
+   "range": ">= 4.0.0, <= 5.7.1"
+  }
+ ],
+ "published": "2026-12-02T21:55:43Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-02T22:20:05Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "0fa15b9fef252a47f9b8d5e98b83ce2963c947bec39ec6521d4aec3fbf1ae556",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "JWTKit: Missing aud validation in Apple/Google/Microsoft identity tokens can enable cross-client authentication bypass",
+ "type": "ghsa",
+ "updated": "2026-12-02T21:55:44Z",
+ "withdrawn": false
+}

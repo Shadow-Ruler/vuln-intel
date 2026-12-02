@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-22178",
+ "first_seen": "2026-12-02T22:20:43Z",
+ "id": "GHSA-c6hr-w26q-c636",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "openclaw",
+   "patched": "2026.2.19",
+   "range": "< 2026.2.19"
+  }
+ ],
+ "published": "2026-03-02T22:17:30Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-02T22:20:05Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "0fa15b9fef252a47f9b8d5e98b83ce2963c947bec39ec6521d4aec3fbf1ae556",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "OpenClaw has ReDoS and regex injection via unescaped Feishu mention metadata in RegExp construction",
+ "type": "ghsa",
+ "updated": "2026-12-02T21:43:11Z",
+ "withdrawn": false
+}
