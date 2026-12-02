@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-140230",
+ "first_seen": "2026-12-02T19:31:08Z",
+ "id": "GHSA-xm6h-2993-3ch9",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "tar",
+   "patched": "8.0.0",
+   "range": "< 8.0.0"
+  }
+ ],
+ "published": "2026-12-02T18:33:13Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-02T19:28:52Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "fd603b85bf74c7ac62dd783257a6301b9b2ea0bd7b8db5b90f1a799762512019",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth \u2014 uncatchable OOM process kill",
+ "type": "ghsa",
+ "updated": "2026-12-02T18:33:15Z",
+ "withdrawn": false
+}
