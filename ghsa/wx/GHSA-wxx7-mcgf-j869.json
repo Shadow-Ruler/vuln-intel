@@ -1,0 +1,57 @@
+{
+ "cve": "CVE-2026-27497",
+ "first_seen": "2026-12-02T17:36:10Z",
+ "id": "GHSA-wxx7-mcgf-j869",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "n8n",
+   "patched": "1.123.22",
+   "range": "< 1.123.22"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "n8n",
+   "patched": "2.9.3",
+   "range": ">= 2.0.0, < 2.9.3"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "n8n",
+   "patched": "2.10.1",
+   "range": ">= 2.10.0, < 2.10.1"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "n8n-nodes-base",
+   "patched": "1.121.15",
+   "range": "< 1.121.15"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "n8n-nodes-base",
+   "patched": "2.9.1",
+   "range": ">= 2.0.0, < 2.9.1"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "n8n-nodes-base",
+   "patched": "2.10.1",
+   "range": ">= 2.10.0, < 2.10.1"
+  }
+ ],
+ "published": "2026-02-25T21:23:30Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-02T17:34:40Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "7272c3722a593b9f9a2570c2eaf707f8b80292e6db0731f80d401ff18bf8a42c",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "n8n has Potential Remote Code Execution via Merge Node",
+ "type": "ghsa",
+ "updated": "2026-12-02T16:48:02Z",
+ "withdrawn": false
+}

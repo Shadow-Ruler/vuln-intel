@@ -1,0 +1,57 @@
+{
+ "cve": "CVE-2026-27577",
+ "first_seen": "2026-12-02T17:36:10Z",
+ "id": "GHSA-vpcf-gvg4-6qwr",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "n8n",
+   "patched": "1.123.22",
+   "range": "< 1.123.22"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "n8n",
+   "patched": "2.9.3",
+   "range": ">= 2.0.0, < 2.9.3"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "n8n",
+   "patched": "2.10.1",
+   "range": ">= 2.10.0, < 2.10.1"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "n8n-workflow",
+   "patched": "1.120.9",
+   "range": "< 1.120.9"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "n8n-workflow",
+   "patched": "2.9.1",
+   "range": ">= 2.0.0, < 2.9.1"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "n8n-workflow",
+   "patched": "2.10.1",
+   "range": ">= 2.10.0, < 2.10.1"
+  }
+ ],
+ "published": "2026-02-25T22:05:09Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-02T17:34:40Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "7272c3722a593b9f9a2570c2eaf707f8b80292e6db0731f80d401ff18bf8a42c",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "n8n: Expression Sandbox Escape Leads to RCE",
+ "type": "ghsa",
+ "updated": "2026-12-02T16:50:19Z",
+ "withdrawn": false
+}
