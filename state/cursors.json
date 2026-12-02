@@ -11,8 +11,8 @@
   "sha256": "70434b5b36fb739715fa27521637ffd8644c879d458197c9d29092cba274f474"
  },
  "bleepingcomputer": {
-  "etag": "c6daa1347e44f953b31a72099d731848",
-  "sha256": "0907ca3d8f3935e1cfeab561de0f1a26dada4143d2e4d46a32371bfffc22e20f"
+  "etag": "b5816a53e7bb07cd007c5a2f240c56cb",
+  "sha256": "6d11bdba9ada48385a6ef332b164d48bebf7dc52357cb957dabd1f04cc7d06b0"
  },
  "cert-fr": {
   "etag": "\"441762f1031b16b04ccc7fcae1d03101\"",
@@ -3851,13 +3851,13 @@
   "sha256": "7e6173759a83ce8b5fefa77234f2f7d447fd5cf0d3791159b3793c02d7dd852f"
  },
  "hn-cve": {
-  "sha256": "2a5f787b0ffce3fe511be7ce1ac0c405f866114786ab1827feb23b3882ea2b57"
+  "sha256": "736bcb4e6b98714bc940f27ca9f9d317af93ad49805b06ee5ae14842830f2b50"
  },
  "hn-rce": {
-  "sha256": "3fa66722777a5187a5d7393a5bdb40ced244f5924882bb6150ffc5f5e8e8d7d6"
+  "sha256": "49810e39b91a82b312750bb418ecabc4002d950ac29548255d39a26f9be39a84"
  },
  "hn-vuln": {
-  "sha256": "8c8826c52fc4ee34996ff7b1ba9379b948653c8be9ee92fa267501039e0b7157"
+  "sha256": "3e1149d6db3b06fe8b7a025b43b2dede8206b426aa21537e48a954fe518954de"
  },
  "kev": {
   "etag": "W/\"59e2f4c5a80266483fa35a38505c20f2d8f2bcc5a39d402b37d04c770ce291da\"",
@@ -3907,11 +3907,11 @@
   "sha256": "a463c4285b4c3f92dcc78ff2ffd9d1ac8cd9e8b748921c9974b11f0a02e6f8a3"
  },
  "talos": {
-  "etag": "W/\"cf84b-HKnMFOQMMY4YGurVxsmkbQiLv84\"",
-  "sha256": "edaa913f53c84be3908df3ab9a8742f79b91ba81d6a380a176188a90bb72ef9d"
+  "etag": "W/\"cf84b-9EDZYfyzxTFd+jc1ohAbWU5BUaE\"",
+  "sha256": "871662fee9e0a82c6a675399af6fdc4fe1a0b0fb60eaeb604a71ba47da29125b"
  },
  "thehackernews": {
-  "sha256": "32ea511d850806e18df5fe69c0bcc3baf9d6d574a945eb7e7488b1d551849a23"
+  "sha256": "0e0f70137df456f614c452e006066162becbe5415e7b55a0d9f5c341620993fb"
  },
  "ubuntu": {
   "sha256": "81b3ef3d66e451728104206788e6b8035e6e0d7d1aaefd1d069694f22cc3446a"
@@ -3921,8 +3921,8 @@
   "sha256": "25b3b814e5a8e98423eb104bf777eae0314962c4b730f41b0cbd7062cb60694b"
  },
  "watchtowr": {
-  "etag": "W/\"80040-GM+Lz3JsN186zWGKRib2NCiE0vU\"",
-  "sha256": "3684ee23983dd3080822dc60f9a5d047f376e5d0ea85ac9f71525b7a763e184f"
+  "etag": "W/\"80040-9GxrHk23x/Npc9eFhKWwfqvg2Fc\"",
+  "sha256": "6426f321291d1f555b8d942d5c0f76825c9b841841e8ec6a50c43103e1722a60"
  },
  "wiz": {
   "sha256": "4e3b8bea09a8716a02b1abd12be9ab4c5b213a2a21bd516a729ca455720c2c78"
