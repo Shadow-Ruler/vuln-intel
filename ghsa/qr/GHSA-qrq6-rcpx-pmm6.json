@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-141538",
+ "first_seen": "2026-12-02T00:30:20Z",
+ "id": "GHSA-qrq6-rcpx-pmm6",
+ "packages": [
+  {
+   "ecosystem": "rubygems",
+   "name": "addressable",
+   "patched": "2.10.0",
+   "range": ">= 2.0.0, <= 2.9.2"
+  }
+ ],
+ "published": "2026-12-01T23:52:47Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-02T00:28:51Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "dbea8936821d225e808ffe678ca909818c7f7cb0d9ca34876b8687f96d9c48c2",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Addressable URI userinfo setters store delimiters raw, so the serialized URI names a different host",
+ "type": "ghsa",
+ "updated": "2026-12-01T23:52:48Z",
+ "withdrawn": false
+}

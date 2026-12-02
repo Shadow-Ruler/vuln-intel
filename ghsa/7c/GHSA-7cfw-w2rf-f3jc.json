@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-141469",
+ "first_seen": "2026-12-02T00:30:20Z",
+ "id": "GHSA-7cfw-w2rf-f3jc",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "fast-xml-parser",
+   "patched": "5.12.1",
+   "range": "<= 5.12.0"
+  }
+ ],
+ "published": "2026-12-01T23:35:22Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-02T00:28:51Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "dbea8936821d225e808ffe678ca909818c7f7cb0d9ca34876b8687f96d9c48c2",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options",
+ "type": "ghsa",
+ "updated": "2026-12-01T23:35:25Z",
+ "withdrawn": false
+}
