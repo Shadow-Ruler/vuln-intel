@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-140246",
+ "first_seen": "2026-12-02T01:27:16Z",
+ "id": "GHSA-hqgx-p3r3-2cfg",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "tar",
+   "patched": "8.0.0",
+   "range": "< 8.0.0"
+  }
+ ],
+ "published": "2026-12-02T01:09:07Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-02T01:25:52Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "70e1c80e2e2d3275282949d741bed7c40d9fc9f63f53b0d351171c703a24bc53",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
+ "type": "ghsa",
+ "updated": "2026-12-02T01:09:08Z",
+ "withdrawn": false
+}

@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-140242",
+ "first_seen": "2026-12-02T01:27:16Z",
+ "id": "GHSA-ph3c-p786-j4rp",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "tar",
+   "patched": "7.5.24",
+   "range": ">= 7.0.0, < 7.5.24"
+  }
+ ],
+ "published": "2026-12-02T01:14:32Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-02T01:25:52Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "70e1c80e2e2d3275282949d741bed7c40d9fc9f63f53b0d351171c703a24bc53",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing",
+ "type": "ghsa",
+ "updated": "2026-12-02T01:14:33Z",
+ "withdrawn": false
+}

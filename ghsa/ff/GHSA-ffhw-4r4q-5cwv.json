@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-140239",
+ "first_seen": "2026-12-02T01:27:16Z",
+ "id": "GHSA-ffhw-4r4q-5cwv",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "tar",
+   "patched": "8.0.0",
+   "range": "< 8.0.0"
+  }
+ ],
+ "published": "2026-12-02T01:25:07Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-02T01:25:52Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "70e1c80e2e2d3275282949d741bed7c40d9fc9f63f53b0d351171c703a24bc53",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation",
+ "type": "ghsa",
+ "updated": "2026-12-02T01:25:08Z",
+ "withdrawn": false
+}
