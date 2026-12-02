@@ -11,8 +11,8 @@
   "sha256": "ba59deebaeae1afc39d984daf17422fd4233334996b30ca4ad02232f515cffcd"
  },
  "bleepingcomputer": {
-  "etag": "7c202f0d95e8be13cf93b28988176811",
-  "sha256": "fc91a4f2e567a4c224e883b99d5d14a7987191eff28565531b1371b7154dbec9"
+  "etag": "3fab4780e649d3125b5cc7db38ba0785",
+  "sha256": "0f2cf37b45ad4e216c8ecb17bf6001a599b88968046a35df153687b58adacc0d"
  },
  "cert-fr": {
   "etag": "\"441762f1031b16b04ccc7fcae1d03101\"",
@@ -42,8 +42,8 @@
   "sha256": "8ae9bcb9ce5512b0dca4b8a54df9b8b18167506f271f81544f91766d58e71375"
  },
  "epss": {
-  "etag": "\"46356b99b2d014e185e6789436213e16\"",
-  "sha256": "e3089f47fe7b350a6d8b6ba0082131cb22869de02ccfe59972fbd797c3a4f3aa"
+  "etag": "\"526659b9198eed25ed464138f213b8e4\"",
+  "sha256": "e0fe81d3c0d3f94a4ab181170b7405a9c85a5446a81dd1f78dcebef63fbaff0a"
  },
  "et-open": {
   "etag": "W/\"6b0f3999-2cc0958\"",
@@ -3851,13 +3851,13 @@
   "sha256": "7e6173759a83ce8b5fefa77234f2f7d447fd5cf0d3791159b3793c02d7dd852f"
  },
  "hn-cve": {
-  "sha256": "fe5b266a81e4fa65039bf934ecc4e53d68d19f85cfa0e13af0d1a400dfa2abf1"
+  "sha256": "859f62c79b02a983b58fd0f09d3059b84f44d5e185ea692deff8f49acef101b7"
  },
  "hn-rce": {
-  "sha256": "50f97fcf964bd872c154562db3dba438cb0b07ee3e5206ef5373827e4bb203f7"
+  "sha256": "48ace641838cdd2d0bd08cb34cc468d23f888c7fd152aebe6aefcb38bcf481f9"
  },
  "hn-vuln": {
-  "sha256": "7fda37ccf7e384ef4bd6d49480ba44afd94f56ef3966be3fe0d4f34641458e21"
+  "sha256": "17be844f268063d3ffb3c080de099c97390a85ed7acdf8757c8766b8d641816e"
  },
  "kev": {
   "etag": "W/\"59e2f4c5a80266483fa35a38505c20f2d8f2bcc5a39d402b37d04c770ce291da\"",
@@ -3884,8 +3884,8 @@
   "sha256": "9b9c374d59892e4208b96512dd5d6f37606ff1fc4e6b490f6b8a0bc301c77738"
  },
  "oss-security": {
-  "etag": "\"3fa8-6619bf44efbdc\"",
-  "sha256": "7a4075e0e55f99ccf1d15532121cc8cb0fc6af518d88590e0a2fb52e2f4c682c"
+  "etag": "\"3db2-661a48bc6e750\"",
+  "sha256": "163d1db0913623227b303ced10e2ae2aad00470a223e08b1ad474d3d420a220d"
  },
  "paloalto": {
   "etag": "W/\"211c-b+rwtyR8/eg72RkIsUoHE+OaoeI\"",
