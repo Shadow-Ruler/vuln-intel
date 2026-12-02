@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2024-8053",
+ "first_seen": "2026-12-02T16:38:32Z",
+ "id": "GHSA-9vf8-xgwm-97r8",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "open-webui",
+   "patched": "0.5.13",
+   "range": "< 0.5.13"
+  }
+ ],
+ "published": "2025-03-20T12:32:47Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-02T16:37:42Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "fca90e3af18a94b3d4b0d65bb33c257c5b690518431bfb875f123b882867bd0d",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Open WebUI lacks authentication for the `api/v1/utils/pdf` endpoint",
+ "type": "ghsa",
+ "updated": "2026-12-02T16:37:26Z",
+ "withdrawn": false
+}

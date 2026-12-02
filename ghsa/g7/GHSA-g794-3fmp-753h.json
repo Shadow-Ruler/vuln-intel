@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-45309",
+ "first_seen": "2026-12-02T16:38:32Z",
+ "id": "GHSA-g794-3fmp-753h",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "asyncssh",
+   "patched": "2.23.0",
+   "range": "<= 2.22.0"
+  }
+ ],
+ "published": "2026-05-27T21:35:06Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-02T16:37:42Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "fca90e3af18a94b3d4b0d65bb33c257c5b690518431bfb875f123b882867bd0d",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "AsyncSSH `AuthorizedKeysFile %u` path traversal allows attacker-selected authorized keys to authenticate a traversal username",
+ "type": "ghsa",
+ "updated": "2026-12-02T16:27:47Z",
+ "withdrawn": false
+}

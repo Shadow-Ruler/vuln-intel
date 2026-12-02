@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-107388",
+ "first_seen": "2026-12-02T16:38:32Z",
+ "id": "GHSA-jjpr-9cvf-cq55",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "music-metadata",
+   "patched": "11.16.0",
+   "range": "< 11.16.0"
+  }
+ ],
+ "published": "2026-10-08T19:43:17Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-02T16:37:42Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "fca90e3af18a94b3d4b0d65bb33c257c5b690518431bfb875f123b882867bd0d",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "music-metadata: ID3v2 tag size not validated before allocation, causing memory exhaustion DoS",
+ "type": "ghsa",
+ "updated": "2026-12-02T16:17:31Z",
+ "withdrawn": false
+}

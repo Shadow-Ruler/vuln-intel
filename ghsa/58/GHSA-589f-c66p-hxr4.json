@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2022-21802",
+ "first_seen": "2026-12-02T16:38:32Z",
+ "id": "GHSA-589f-c66p-hxr4",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "grapesjs",
+   "patched": "0.19.5",
+   "range": "< 0.19.5"
+  }
+ ],
+ "published": "2022-07-26T00:01:08Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-02T16:37:42Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "fca90e3af18a94b3d4b0d65bb33c257c5b690518431bfb875f123b882867bd0d",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "grapesjs before 0.19.5 vulnerable to Cross-site Scripting",
+ "type": "ghsa",
+ "updated": "2026-12-02T16:08:31Z",
+ "withdrawn": false
+}

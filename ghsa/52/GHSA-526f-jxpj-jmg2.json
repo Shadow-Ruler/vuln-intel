@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-43870",
+ "first_seen": "2026-12-02T16:38:32Z",
+ "id": "GHSA-526f-jxpj-jmg2",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "thrift",
+   "patched": "0.23.0",
+   "range": "<= 0.22.0"
+  }
+ ],
+ "published": "2026-05-05T09:31:55Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-02T16:37:42Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "fca90e3af18a94b3d4b0d65bb33c257c5b690518431bfb875f123b882867bd0d",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Apache Thrift vulnerable to Path Traversal, HTTP Request/Response Splitting, Uncontrolled Resource Consumption",
+ "type": "ghsa",
+ "updated": "2026-12-02T15:54:49Z",
+ "withdrawn": false
+}

@@ -80,8 +80,9 @@
   "status": "missing"
  },
  "CVE-2026-120744": {
+  "checked": "2026-12-02T16:38:32Z",
   "since": "2026-12-02T15:41:43Z",
-  "status": "pending"
+  "status": "missing"
  },
  "CVE-2026-123917": {
   "checked": "2026-11-25T18:31:50Z",
