@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-03T23:05:01Z",
+ "id": "GHSA-q9f6-q6m5-f5h2",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "openssl-encrypt",
+   "patched": "1.4.8",
+   "range": "< 1.4.8"
+  }
+ ],
+ "published": "2026-08-17T12:32:21Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-03T23:04:15Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "774951d5dc0d3f595c24b6a39926cbf8e4d61f05b18be7526c7a27356093969e",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Duplicate Advisory: openssl-encrypt HSM diagnostics and debug logging expose hardware-derived data",
+ "type": "ghsa",
+ "updated": "2026-12-03T22:54:47Z",
+ "withdrawn": true
+}
