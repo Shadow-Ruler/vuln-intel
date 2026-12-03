@@ -3179,6 +3179,7 @@
 "CVE-2026-75604":[["modules/exploits/windows/http/nextjs_unauth_rce_cve_2026_75604.rb","Next.js Unauthenticated RCE on Windows Servers","exploit, rank 600"]],
 "CVE-2026-76443":[["modules/exploits/unix/smtp/cisco_secure_email_gateway_smime_sqli_rce.rb","Cisco Secure Email Gateway S/MIME SQL Injection RCE","exploit, rank 600"]],
 "CVE-2026-76461":[["modules/exploits/unix/smtp/cisco_secure_email_gateway_ecs_sqli_rce.rb","Cisco Secure Email Gateway ECS Message-ID SQL Injection RCE","exploit, rank 600"]],
+"CVE-2026-76504":[["modules/exploits/linux/http/cisco_sdwan_manager_auth_bypass_rce.rb","Cisco Catalyst SD-WAN Manager Authentication Bypass to RCE","exploit, rank 600"]],
 "CVE-2026-76519":[["modules/exploits/unix/smtp/cisco_secure_email_gateway_amp_file_write_rce.rb","Cisco Secure Email Gateway AMP Arbitrary File Write RCE","exploit, rank 400"]],
 "CVE-2026-77647":[["modules/exploits/multi/http/spip_x_spip_filtre_rce.rb","SPIP X-Spip-Filtre Unauthenticated RCE","exploit, rank 600"]],
 "CVE-2026-7873":[["modules/exploits/multi/http/langflow_auth_rce_cve_2026_7873.rb","Langflow AI Code Validation Authenticated RCE","exploit, rank 600"]],
