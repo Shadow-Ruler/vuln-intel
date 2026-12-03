@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-69180",
+ "first_seen": "2026-12-03T01:12:13Z",
+ "id": "GHSA-v7c9-gjc9-fv7g",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "tastyigniter/ti-ext-payregister",
+   "patched": "",
+   "range": ">= 4.0.0, < 4.3.1"
+  }
+ ],
+ "published": "2026-12-03T00:38:15Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-03T01:11:08Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "89f8737096c4d8e66cb4c6c6f2ed07eacb6e473bed92c9ff6f1c3939b38dcd8b",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "TastyIgniter: Forged Webhook Payload Leads to Order Fraud Without Payment",
+ "type": "ghsa",
+ "updated": "2026-12-03T00:38:16Z",
+ "withdrawn": false
+}

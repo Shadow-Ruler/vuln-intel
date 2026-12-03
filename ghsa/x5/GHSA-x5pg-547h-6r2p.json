@@ -1,0 +1,51 @@
+{
+ "cve": "CVE-2026-77132",
+ "first_seen": "2026-12-03T01:12:13Z",
+ "id": "GHSA-x5pg-547h-6r2p",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "typo3/cms-backend",
+   "patched": "",
+   "range": ">= 10.0.0, <= 10.4.37"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "typo3/cms-backend",
+   "patched": "",
+   "range": ">= 11.0.0, <= 11.5.41"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "typo3/cms-backend",
+   "patched": "",
+   "range": ">= 12.0.0, <= 12.4.45"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "typo3/cms-backend",
+   "patched": "13.4.35",
+   "range": ">= 13.0.0, < 13.4.35"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "typo3/cms-backend",
+   "patched": "14.3.7",
+   "range": ">= 14.0.0, < 14.3.7"
+  }
+ ],
+ "published": "2026-12-03T00:49:40Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-03T01:11:08Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "89f8737096c4d8e66cb4c6c6f2ed07eacb6e473bed92c9ff6f1c3939b38dcd8b",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "TYPO3 CMS backend exposes restricted page information through the localization wizard",
+ "type": "ghsa",
+ "updated": "2026-12-03T00:50:31Z",
+ "withdrawn": false
+}
