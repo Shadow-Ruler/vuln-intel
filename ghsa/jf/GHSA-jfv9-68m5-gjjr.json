@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-31240",
+ "first_seen": "2026-12-03T16:24:48Z",
+ "id": "GHSA-jfv9-68m5-gjjr",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "mem0ai",
+   "patched": "",
+   "range": "<= 1.0.0"
+  }
+ ],
+ "published": "2026-05-12T18:30:41Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-03T16:23:47Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "6d0a1afc09e234a4e4e434bbb671dc3993f107f1e9b997b5608adfbe00286ce3",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "mem0 server lacks authentication and authorization controls for its memory management API endpoints",
+ "type": "ghsa",
+ "updated": "2026-12-03T16:01:11Z",
+ "withdrawn": false
+}

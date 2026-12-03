@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-4740",
+ "first_seen": "2026-12-03T16:24:48Z",
+ "id": "GHSA-q4gv-pjmh-c735",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "open-cluster-management.io/ocm",
+   "patched": "1.1.3",
+   "range": "< 1.1.3"
+  },
+  {
+   "ecosystem": "go",
+   "name": "open-cluster-management.io/ocm",
+   "patched": "1.2.1",
+   "range": ">= 1.2.0, < 1.2.1"
+  }
+ ],
+ "published": "2026-04-07T15:30:52Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-03T16:23:47Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "6d0a1afc09e234a4e4e434bbb671dc3993f107f1e9b997b5608adfbe00286ce3",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Open Cluster Management (OCM): Cross-cluster privilege escalation via improper Kubernetes client certificate renewal validation",
+ "type": "ghsa",
+ "updated": "2026-12-03T15:58:52Z",
+ "withdrawn": false
+}

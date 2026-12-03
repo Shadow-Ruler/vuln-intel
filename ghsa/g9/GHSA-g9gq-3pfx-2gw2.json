@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2025-66021",
+ "first_seen": "2026-12-03T16:24:48Z",
+ "id": "GHSA-g9gq-3pfx-2gw2",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "com.googlecode.owasp-java-html-sanitizer:owasp-java-html-sanitizer",
+   "patched": "20260101.1",
+   "range": "< 20260101.1"
+  }
+ ],
+ "published": "2025-11-25T22:10:17Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-03T16:23:47Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "6d0a1afc09e234a4e4e434bbb671dc3993f107f1e9b997b5608adfbe00286ce3",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "OWASP Java HTML Sanitizer is vulnerable to XSS via noscript tag and improper style tag sanitization",
+ "type": "ghsa",
+ "updated": "2026-12-03T15:46:55Z",
+ "withdrawn": false
+}

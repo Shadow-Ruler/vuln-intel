@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-32761",
+ "first_seen": "2026-12-03T16:24:48Z",
+ "id": "GHSA-68j5-4m99-w9w9",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/filebrowser/filebrowser/v2",
+   "patched": "2.62.0",
+   "range": "< 2.62.0"
+  }
+ ],
+ "published": "2026-03-18T12:59:12Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-03T16:23:47Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "6d0a1afc09e234a4e4e434bbb671dc3993f107f1e9b997b5608adfbe00286ce3",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "File Browser has an Authorization Policy Bypass in Public Share Download Flow",
+ "type": "ghsa",
+ "updated": "2026-12-03T15:37:58Z",
+ "withdrawn": false
+}
