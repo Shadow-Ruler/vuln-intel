@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-03T02:09:18Z",
+ "id": "GHSA-q5pw-pp6j-mvfc",
+ "packages": [
+  {
+   "ecosystem": "actions",
+   "name": "Samsung/CredSweeper",
+   "patched": "1.17.0",
+   "range": ">= 1.11.6, < 1.17.0"
+  }
+ ],
+ "published": "2026-12-03T01:22:37Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-03T02:08:07Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "5a2ad42a665f589c23396f473148b9d07b23a149cabddfd6b9895ccb10b78d4a",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "CredSweeper GitHub Action argument injection allows arbitrary command execution via --log_config",
+ "type": "ghsa",
+ "updated": "2026-12-03T01:22:39Z",
+ "withdrawn": false
+}

@@ -1,0 +1,51 @@
+{
+ "cve": "CVE-2026-92542",
+ "first_seen": "2026-12-03T02:09:18Z",
+ "id": "GHSA-6m9p-4h64-m6vh",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/moby/moby/v2",
+   "patched": "2.0.0-beta.25",
+   "range": "< 2.0.0-beta.25"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/docker/docker",
+   "patched": "25.0.19-0.20260930191804-250d0dd1b699",
+   "range": "< 25.0.19-0.20260930191804-250d0dd1b699"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/docker/docker",
+   "patched": "",
+   "range": ">= 26.0.0-rc1, <= 28.5.2"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/moby/moby",
+   "patched": "25.0.19-0.20260930191804-250d0dd1b699",
+   "range": "< 25.0.19-0.20260930191804-250d0dd1b699"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/moby/moby",
+   "patched": "",
+   "range": ">= 26.0.0-rc1, <= 28.5.2"
+  }
+ ],
+ "published": "2026-12-03T01:24:21Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-03T02:08:07Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "5a2ad42a665f589c23396f473148b9d07b23a149cabddfd6b9895ccb10b78d4a",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Moby allows unprivileged local users to inject frames into encrypted Swarm overlay networks",
+ "type": "ghsa",
+ "updated": "2026-12-03T01:24:23Z",
+ "withdrawn": false
+}

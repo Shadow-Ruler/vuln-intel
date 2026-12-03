@@ -1,0 +1,39 @@
+{
+ "cve": "CVE-2026-135390",
+ "first_seen": "2026-12-03T02:09:18Z",
+ "id": "GHSA-cqhp-ggp7-58qj",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/pion/dtls/v2",
+   "patched": "",
+   "range": ">= 2.1.0, <= 2.2.12"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/pion/dtls/v3",
+   "patched": "3.1.14",
+   "range": "< 3.1.14"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/pion/dtls/v4",
+   "patched": "4.0.0-rc.6",
+   "range": "< 4.0.0-rc.6"
+  }
+ ],
+ "published": "2026-12-03T01:53:00Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-03T02:08:07Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "5a2ad42a665f589c23396f473148b9d07b23a149cabddfd6b9895ccb10b78d4a",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Pion DTLS: Client authentication bypass when client and server connections share a session store",
+ "type": "ghsa",
+ "updated": "2026-12-03T01:53:01Z",
+ "withdrawn": false
+}
