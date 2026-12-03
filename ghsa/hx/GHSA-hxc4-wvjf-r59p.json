@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-142641",
+ "first_seen": "2026-12-03T19:17:42Z",
+ "id": "GHSA-hxc4-wvjf-r59p",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "laravel/framework",
+   "patched": "13.43.0",
+   "range": ">= 13.0.0, < 13.43.0"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "laravel/framework",
+   "patched": "12.73.0",
+   "range": "< 12.73.0"
+  }
+ ],
+ "published": "2026-12-03T18:50:55Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-03T19:15:43Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "ffb04af41cd486afa4d1e3baa8f234e3701aee113b903ea0a06471efb3d555bb",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Laravel: File validation bypass via empty input field colliding with an upload in Request::all()",
+ "type": "ghsa",
+ "updated": "2026-12-03T18:50:59Z",
+ "withdrawn": false
+}
