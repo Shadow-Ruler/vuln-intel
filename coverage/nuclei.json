@@ -3187,6 +3187,7 @@
 "CVE-2024-20440":[["http/cves/2024/CVE-2024-20440.yaml","Cisco Smart Licensing Utility UnAuthenticated Logs Exposure Leaking Plaintext Credentials","high"]],
 "CVE-2024-2053":[["http/cves/2024/CVE-2024-2053.yaml","Artica Proxy - Unauthenticated LFI","high"]],
 "CVE-2024-20767":[["http/cves/2024/CVE-2024-20767.yaml","Adobe ColdFusion - Arbitrary File Read","high"]],
+"CVE-2024-2087":[["http/cves/2024/CVE-2024-2087.yaml","Brizy Page Builder <= 2.4.43 - Unauthenticated Stored Cross-Site Scripting","high"]],
 "CVE-2024-21136":[["http/cves/2024/CVE-2024-21136.yaml","Oracle Retail Xstore Suite - Pre-authenticated Path Traversal","high"]],
 "CVE-2024-2123":[["http/cves/2024/CVE-2024-2123.yaml","Ultimate Member <= 2.8.3 - Unauthenticated Stored Cross-Site Scripting","high"]],
 "CVE-2024-21410":[["http/cves/2024/CVE-2024-21410.yaml","Microsoft Exchange Server - NTLM Relay Privilege Elevation","critical"]],
