@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-141546",
+ "first_seen": "2026-12-03T03:08:54Z",
+ "id": "GHSA-wfmg-598x-58c5",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "kicad-mcp-pro",
+   "patched": "4.20.1",
+   "range": "<= 4.20.0"
+  }
+ ],
+ "published": "2026-12-03T02:28:48Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-03T03:05:03Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "155cbd10fde846c84f6b69068aa9aa3f16b9aefde8412f79f659457b643ed9d3",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "KiCad MCP Pro: Variant export tools write outside KICAD_MCP_WORKSPACE_ROOT via unvalidated variant and output_name arguments",
+ "type": "ghsa",
+ "updated": "2026-12-03T02:28:49Z",
+ "withdrawn": false
+}

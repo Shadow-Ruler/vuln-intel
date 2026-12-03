@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-141556",
+ "first_seen": "2026-12-03T03:08:54Z",
+ "id": "GHSA-5gvf-7wqf-r4cv",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "lxml-html-clean",
+   "patched": "0.4.7",
+   "range": "<= 0.4.6"
+  }
+ ],
+ "published": "2026-12-03T02:41:48Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-03T03:05:03Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "155cbd10fde846c84f6b69068aa9aa3f16b9aefde8412f79f659457b643ed9d3",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "lxml_html_clean: Cleaner(safe_attrs_only=False) keeps javascript: in iframe srcdoc and SVG animation values",
+ "type": "ghsa",
+ "updated": "2026-12-03T02:41:51Z",
+ "withdrawn": false
+}

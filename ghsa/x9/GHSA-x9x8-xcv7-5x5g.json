@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-141553",
+ "first_seen": "2026-12-03T03:08:54Z",
+ "id": "GHSA-x9x8-xcv7-5x5g",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "termux-sync",
+   "patched": "1.3.8",
+   "range": "<= 1.3.7"
+  }
+ ],
+ "published": "2026-12-03T02:36:05Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-03T03:05:03Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "155cbd10fde846c84f6b69068aa9aa3f16b9aefde8412f79f659457b643ed9d3",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "termux-sync: Restore extracts archive members outside the backed-up directory because the extraction jail is the parent of each backup root",
+ "type": "ghsa",
+ "updated": "2026-12-03T02:36:06Z",
+ "withdrawn": false
+}
