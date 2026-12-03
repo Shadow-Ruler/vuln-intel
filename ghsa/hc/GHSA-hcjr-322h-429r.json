@@ -1,0 +1,45 @@
+{
+ "cve": "CVE-2026-59083",
+ "first_seen": "2026-12-03T22:08:03Z",
+ "id": "GHSA-hcjr-322h-429r",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.tomcat:tomcat-catalina",
+   "patched": "11.0.24",
+   "range": ">= 11.0.0-M1, < 11.0.24"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.tomcat:tomcat-catalina",
+   "patched": "10.1.57",
+   "range": ">= 10.1.0-M1, < 10.1.57"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.tomcat:tomcat-catalina",
+   "patched": "9.0.120",
+   "range": ">= 9.0.0.M1, < 9.0.120"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.tomcat:tomcat-catalina",
+   "patched": "",
+   "range": ">= 8.5.0, <= 8.5.100"
+  }
+ ],
+ "published": "2026-07-14T09:31:44Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-03T22:07:04Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "dd4aefc8d39e3450954b74de64beac284eeb87c1da6fc880a8f4a479e537cdf6",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Apache Tomcat RewriteValve URL decoding may allow security constraint bypass",
+ "type": "ghsa",
+ "updated": "2026-12-03T21:28:40Z",
+ "withdrawn": false
+}

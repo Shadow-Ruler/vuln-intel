@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-03T22:08:03Z",
+ "id": "GHSA-6ppq-9x26-5r92",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/Luzifer/ots",
+   "patched": "1.21.8",
+   "range": "< 1.21.8"
+  }
+ ],
+ "published": "2026-12-03T21:32:59Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-03T22:07:04Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "dd4aefc8d39e3450954b74de64beac284eeb87c1da6fc880a8f4a479e537cdf6",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "OTS Expire override allows creation of non-expiring secrets despite configured maximum TTL",
+ "type": "ghsa",
+ "updated": "2026-12-03T21:33:02Z",
+ "withdrawn": false
+}
