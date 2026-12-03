@@ -11,8 +11,8 @@
   "sha256": "35d35be4934b3a56b10a9074b84392934399dd7a459b5d748c24ebd58d8cca81"
  },
  "bleepingcomputer": {
-  "etag": "8a1e2123ae44a3b1c22be4b39be06291",
-  "sha256": "c6bdff450f420d5675cb3049f18664e9e72c4312311f681c9e2f4f59605af7de"
+  "etag": "c7dbb77e2ffb815e9ba538d7dc20d563",
+  "sha256": "89351d710f2290217aa34aa811a72683e3fab3fbff20e21536b3e3da41cf1306"
  },
  "cert-fr": {
   "etag": "\"da990aecc8344f5778bde2ff32cb2e4d\"",
@@ -50,8 +50,8 @@
   "sha256": "feb11395fd968e2be1eddb6d02c5800163270424a7fbd6564d50839b46f59865"
  },
  "exploitdb": {
-  "etag": "\"ffcc64f5321f39fdb9c389c69b7ee96c\"",
-  "sha256": "072061df2ba8645c65fac7b0aa03e693b365f82a1077509a68c2df0257674091"
+  "etag": "\"ba57e7e7d1baaea5521b8768bb4af803\"",
+  "sha256": "1475bc4ad09c775b379a83a23c1870174c6de62f700d5d25e327698d460dce56"
  },
  "fix-debian": {
   "fetched": {
@@ -4397,13 +4397,13 @@
   "sha256": "155cbd10fde846c84f6b69068aa9aa3f16b9aefde8412f79f659457b643ed9d3"
  },
  "hn-cve": {
-  "sha256": "8e8ad81b596de48bd6d1442c9727350a53d1489041c86125028cc99f0398243d"
+  "sha256": "d8719f5c49c4eec0745b07920bfc0ab1e6c3c5e9d32356141c08bd6e7dfc4f99"
  },
  "hn-rce": {
-  "sha256": "a81560d5d7f6baddc025ed2dff5eadca8322f02a2f90a59957e6e543c4b553d5"
+  "sha256": "8bb53b5bd4f725d7e05a3a4cf62cb59db4352261a2f607eccfd0d5078564059b"
  },
  "hn-vuln": {
-  "sha256": "52b0d2500bd04c145ea9e3155a279afb12266a0186edc08bc5cda3e19d26100a"
+  "sha256": "ce328f13ea7c1c33c00105a4548fe328a1d836b4f18c69173b763b808f7427a5"
  },
  "kev": {
   "etag": "W/\"59e2f4c5a80266483fa35a38505c20f2d8f2bcc5a39d402b37d04c770ce291da\"",
@@ -4457,10 +4457,10 @@
   "sha256": "bb3cbda7c0952b04f937c7c27efdccfb05fc53c35842ca0634c9d9fdbb0971c3"
  },
  "thehackernews": {
-  "sha256": "377ca90a0e5f6ce7cfd7444a54f4ad9fe06267b2b6b0580e858f06048e3719b5"
+  "sha256": "dd850f09bfe492a29697f577ce6c3aacfeecc69455a0b0a6335412a0beabb2eb"
  },
  "ubuntu": {
-  "sha256": "537499c0dd3aa36c7c68ee13099849be74398e2c81e0be0bb4a855eef43e35eb"
+  "sha256": "603ac6ecaad665dd8ec64d8da4566c9a30751e5ddb5597e016491409b244fa86"
  },
  "unit42": {
   "etag": "\"550d94aaece1d1df10c6a8ddfd1f233e-gzip\"",
