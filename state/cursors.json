@@ -11,8 +11,8 @@
   "sha256": "fbffb9d4a7ebfa44454506abcfb6007b67b0bce4cb4fdb9955dfd1c41e3ec75b"
  },
  "bleepingcomputer": {
-  "etag": "00ce46919ab3a7d61bca2d5c7fe6b4f8",
-  "sha256": "fe6b45ba75ed3b8cf1af9acfbc3e4549f51b3f97d036a7eb89b076fd9a86133b"
+  "etag": "a06aa3a8d1dcbeedfa2844c15ed44856",
+  "sha256": "d73e511d114781434164287d3b3e0c983e18e6ef43e4f144c9943c0c2f50cc9f"
  },
  "cert-fr": {
   "etag": "\"20aa51cca7b3955672ba7a66b0b63a70\"",
@@ -4160,13 +4160,13 @@
   "sha256": "155cbd10fde846c84f6b69068aa9aa3f16b9aefde8412f79f659457b643ed9d3"
  },
  "hn-cve": {
-  "sha256": "4861737320a80f54f94f7628bc1638c82ce51b515cd5cc4cb522796d3c5b3296"
+  "sha256": "8a001788aee41be0e4f41d764557f3d91ab4974862797597bca8bda9ff0aec6f"
  },
  "hn-rce": {
-  "sha256": "ebf101f6d3ad8c652a379f20966f2f2d8e60680320bd1cdf94af5c9810cef4ce"
+  "sha256": "2f86f7dcfb2859123c01b6a8d9e43064851c095b53b58df5a064841ee6b31eee"
  },
  "hn-vuln": {
-  "sha256": "6c16fb34ebe0590fe90e1ce27a3f5f1cc170abfbc8861535b429abc9bccf0d9c"
+  "sha256": "acf5c396cd7567cf936758326a3eb957318a29636531156a48ffb685c6e1990c"
  },
  "kev": {
   "etag": "W/\"59e2f4c5a80266483fa35a38505c20f2d8f2bcc5a39d402b37d04c770ce291da\"",
@@ -4205,7 +4205,7 @@
   "sha256": "c218d28e9ef1e3922f73fa1afc97a5ed09e18538dbc3523a20961f76c14025f6"
  },
  "rapid7": {
-  "sha256": "361431d7e7b3692f76c23fb1e8f19d9524622066ec79bf22b371d80efb28d025"
+  "sha256": "fd5cb69b6b917837d7eca47a54ae869410c2391f52340286292d15ff5ef93f56"
  },
  "redhat": {
   "etag": "W/\"7be95ca3e4136fe3aa5f60f7f1ceb7e7\"",
@@ -4220,10 +4220,10 @@
   "sha256": "871662fee9e0a82c6a675399af6fdc4fe1a0b0fb60eaeb604a71ba47da29125b"
  },
  "thehackernews": {
-  "sha256": "a95e9302a8181cb9f1c7f48624e99c362fd31a33f1f2b1c2f03f16019b4eb8f3"
+  "sha256": "ea4b3be815f6323e237af1282a70c21db9f727b385e30da2188e216679f3fc81"
  },
  "ubuntu": {
-  "sha256": "b38a17e879ad900515e2e06355e63c486bcd1db194aa3394b8f364336cb2b7f6"
+  "sha256": "910f4a8ad5033e671197012c0eae9fa7661f699468ec940a17a8756e1038ce9a"
  },
  "unit42": {
   "etag": "\"550d94aaece1d1df10c6a8ddfd1f233e-gzip\"",
