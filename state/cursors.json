@@ -11,8 +11,8 @@
   "sha256": "9d3894894444ac9ffce9f0d2ade8f863178cdbd9f1e4672a5cb9846efe4ba389"
  },
  "bleepingcomputer": {
-  "etag": "e509c6f49f097579d4e6a3b755bfa2f7",
-  "sha256": "a5b7f2fe0e0930278a50a2208a3fefbedda14cffb8467ff5552b78d64117e3d8"
+  "etag": "de2f473d6539de3be912fa81ad680dc9",
+  "sha256": "3928b21fc713dea6e6e438cf8b7a1610f4e7b9ad66fcf4cda9143c6287896f4b"
  },
  "cert-fr": {
   "etag": "\"0181d76cf64e03475d30f2d00ea0d7cd\"",
@@ -28,7 +28,7 @@
   "sha256": "e014a4d90273eb0375db9bf10aa6079734e23288c7a4451193bea8911b168450"
  },
  "cisco": {
-  "sha256": "5c106d7f662d4043eada85f4e7e55940e4a6769bb3e0696fd4e0c1f53d211bce"
+  "sha256": "8d2e7c8bacbf9704cf5b3282cb2b61bfdcd8fd39c66a65ac881b181b66fff1f9"
  },
  "cvelist": {
   "fetch_time": "2026-12-03T20:00:25Z"
@@ -4479,21 +4479,21 @@
   }
  },
  "fortinet": {
-  "etag": "\"6b11ca49-c705\"",
-  "sha256": "aabfb87d1339f6e26e918fb07a60a2353fbc8ec910870baed38660e64528c7bd"
+  "etag": "\"6b11d151-c705\"",
+  "sha256": "edf0c5c7d092b08626f9633c3912fd9cfcce6fd517b3566fddd645e6fb331a86"
  },
  "ghsa": {
   "etag": "W/\"d2a28efa844e92f828607743da7b981836602ec29c7f23f77c26358f09f587d2\"",
   "sha256": "ffb04af41cd486afa4d1e3baa8f234e3701aee113b903ea0a06471efb3d555bb"
  },
  "hn-cve": {
-  "sha256": "71fb60e6aa994af1d8710b4c81bff1c23a4f565197f8c0efd6170e87c03d5a3e"
+  "sha256": "e3530c607b22c409d8129f11edfce68c465757f31bd4fc4ea4752ab8ea343c19"
  },
  "hn-rce": {
-  "sha256": "0b9953d9a0a80dac9a0924cc5de817bba60e7c696f0b2cf6c0fa7823274e12c6"
+  "sha256": "9b615302dfe4897f37f781340c943b5b2a7909bb2983f85537c65205774487d8"
  },
  "hn-vuln": {
-  "sha256": "54f058b9f27b676e5d3dfb43cd9d162f780364f545f23383aeaec01fe6d32dd4"
+  "sha256": "2e105b39373eff48bfa683f59687e897931fa04ecaaf74fa682c137f3a12da39"
  },
  "kev": {
   "etag": "W/\"59e2f4c5a80266483fa35a38505c20f2d8f2bcc5a39d402b37d04c770ce291da\"",
@@ -4524,8 +4524,8 @@
   "sha256": "3d1f9d4e2de88b097d0db8c258aa806a666e91f412857751886fcd543280286a"
  },
  "paloalto": {
-  "etag": "W/\"212f-SBl1LgzlqYdiGwcTnLE5+R5I1/s\"",
-  "sha256": "6ef26d403e05668708337ca72a040b42661f7c07b0f1bae6e22d9b7216b217b1"
+  "etag": "W/\"212b-hSL5MRCMazJfyXHCTYwQupWJmpY\"",
+  "sha256": "a603d1f244f6c3ebd0370d446a4264bfae1487df059347c1c6ca717b214b4552"
  },
  "php": {
   "etag": "W/\"173bfe-661629c980ffd\"",
