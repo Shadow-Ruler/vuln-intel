@@ -1,0 +1,39 @@
+{
+ "cve": "CVE-2026-142590",
+ "first_seen": "2026-12-03T00:15:18Z",
+ "id": "GHSA-frgv-948x-h96g",
+ "packages": [
+  {
+   "ecosystem": "rubygems",
+   "name": "rack",
+   "patched": "2.2.26",
+   "range": "< 2.2.26"
+  },
+  {
+   "ecosystem": "rubygems",
+   "name": "rack",
+   "patched": "3.1.24",
+   "range": ">= 3.1.16, < 3.1.24"
+  },
+  {
+   "ecosystem": "rubygems",
+   "name": "rack",
+   "patched": "3.2.9",
+   "range": ">= 3.2.0, < 3.2.9"
+  }
+ ],
+ "published": "2026-12-02T23:38:48Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-03T00:14:17Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "d584d21c2582dd3687ecf842e851693cece342ced3cca8059a6682231a1c4be9",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Rack: `Rack::Multipart::Parser` preserves CRLF from multipart part headers in parsed parameter names (incomplete fix for CVE-2026-26962)",
+ "type": "ghsa",
+ "updated": "2026-12-02T23:38:49Z",
+ "withdrawn": false
+}

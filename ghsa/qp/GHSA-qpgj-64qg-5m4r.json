@@ -1,0 +1,45 @@
+{
+ "cve": "CVE-2026-135393",
+ "first_seen": "2026-12-03T00:15:18Z",
+ "id": "GHSA-qpgj-64qg-5m4r",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/pion/dtls",
+   "patched": "",
+   "range": ">= 1.2.2, <= 1.5.4"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/pion/dtls/v2",
+   "patched": "",
+   "range": ">= 2.0.0, <= 2.2.12"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/pion/dtls/v3",
+   "patched": "3.1.13",
+   "range": ">= 3.0.0, < 3.1.13"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/pion/dtls/v4",
+   "patched": "4.0.0-rc.6",
+   "range": "< 4.0.0-rc.6"
+  }
+ ],
+ "published": "2026-12-02T23:35:08Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-03T00:14:17Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "d584d21c2582dd3687ecf842e851693cece342ced3cca8059a6682231a1c4be9",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Pion DTLS: Repeated client certificate verification allows excessive CPU consumption during DTLS handshakes",
+ "type": "ghsa",
+ "updated": "2026-12-02T23:35:10Z",
+ "withdrawn": false
+}
