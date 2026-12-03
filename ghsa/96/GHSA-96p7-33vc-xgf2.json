@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-142652",
+ "first_seen": "2026-12-03T18:19:30Z",
+ "id": "GHSA-96p7-33vc-xgf2",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "agenta",
+   "patched": "0.122.5",
+   "range": "<= 0.122.4"
+  }
+ ],
+ "published": "2026-12-03T17:59:37Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-03T18:18:38Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "edf5de0c7858ea6f369530270b2c32cf55338717b9d6f2f53794cd13f49094a9",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Agenta: SQL injection in tracing full-text content filter",
+ "type": "ghsa",
+ "updated": "2026-12-03T17:59:38Z",
+ "withdrawn": false
+}

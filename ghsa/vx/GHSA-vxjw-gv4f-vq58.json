@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-65840",
+ "first_seen": "2026-12-03T18:19:30Z",
+ "id": "GHSA-vxjw-gv4f-vq58",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/getfider/fider",
+   "patched": "0.36.0",
+   "range": "< 0.36.0"
+  }
+ ],
+ "published": "2026-12-03T17:24:13Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-03T18:18:38Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "edf5de0c7858ea6f369530270b2c32cf55338717b9d6f2f53794cd13f49094a9",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Fider: Multi-tenant verification-key bypass enables cross-tenant account takeover",
+ "type": "ghsa",
+ "updated": "2026-12-03T17:24:14Z",
+ "withdrawn": false
+}

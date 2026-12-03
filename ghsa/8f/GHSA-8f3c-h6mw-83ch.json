@@ -1,0 +1,39 @@
+{
+ "cve": "CVE-2026-88991",
+ "first_seen": "2026-12-03T18:19:30Z",
+ "id": "GHSA-8f3c-h6mw-83ch",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "silverstripe/userforms",
+   "patched": "6.4.10",
+   "range": "< 6.4.10"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "silverstripe/userforms",
+   "patched": "7.1.4",
+   "range": ">= 7.0.0-alpha1, < 7.1.4"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "silverstripe/userforms",
+   "patched": "",
+   "range": "= 8.x-dev"
+  }
+ ],
+ "published": "2026-12-03T17:41:03Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-03T18:18:38Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "edf5de0c7858ea6f369530270b2c32cf55338717b9d6f2f53794cd13f49094a9",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "silverstripe/userforms allows server-side template injection in email subjects",
+ "type": "ghsa",
+ "updated": "2026-12-03T17:41:06Z",
+ "withdrawn": false
+}

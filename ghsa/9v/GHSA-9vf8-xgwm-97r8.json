@@ -13,10 +13,10 @@
  "published": "2025-03-20T12:32:47Z",
  "severity": "high",
  "src": {
-  "fetched_at": "2026-12-03T16:23:47Z",
+  "fetched_at": "2026-12-03T18:18:38Z",
   "origin": "ghsa",
   "role": "ecosystem",
-  "sha256": "6d0a1afc09e234a4e4e434bbb671dc3993f107f1e9b997b5608adfbe00286ce3",
+  "sha256": "edf5de0c7858ea6f369530270b2c32cf55338717b9d6f2f53794cd13f49094a9",
   "source": "ghsa",
   "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
  },

@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-03T18:19:30Z",
+ "id": "GHSA-94h2-9755-qfgp",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "dompurify",
+   "patched": "",
+   "range": "< 3.4.18"
+  }
+ ],
+ "published": "2026-12-01T15:31:23Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-03T18:18:38Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "edf5de0c7858ea6f369530270b2c32cf55338717b9d6f2f53794cd13f49094a9",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Duplicate Advisory: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested <form> and orphaned end tags)",
+ "type": "ghsa",
+ "updated": "2026-12-03T18:07:32Z",
+ "withdrawn": true
+}

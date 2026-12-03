@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-142651",
+ "first_seen": "2026-12-03T18:19:30Z",
+ "id": "GHSA-2mwr-p8j5-rm33",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/clidey/whodb/core",
+   "patched": "0.0.0-20260929145727-cf6828f1a57f",
+   "range": ">= 0.0.0-20250216100606-65ab5cd3ca8f, < 0.0.0-20260929145727-cf6828f1a57f"
+  }
+ ],
+ "published": "2026-12-03T17:52:26Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-03T18:18:38Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "edf5de0c7858ea6f369530270b2c32cf55338717b9d6f2f53794cd13f49094a9",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "WhoDB: Unauthenticated host file read through forged profile trust",
+ "type": "ghsa",
+ "updated": "2026-12-03T17:52:28Z",
+ "withdrawn": false
+}

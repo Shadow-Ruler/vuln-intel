@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-88990",
+ "first_seen": "2026-12-03T18:19:30Z",
+ "id": "GHSA-32cf-mp5x-gv7j",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "symbiote/silverstripe-advancedworkflow",
+   "patched": "6.4.6",
+   "range": "< 6.4.6"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "symbiote/silverstripe-advancedworkflow",
+   "patched": "7.2.4",
+   "range": ">= 7.0.0-alpha1, < 7.2.4"
+  }
+ ],
+ "published": "2026-12-03T17:32:34Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-03T18:18:38Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "edf5de0c7858ea6f369530270b2c32cf55338717b9d6f2f53794cd13f49094a9",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "symbiote/silverstripe-advancedworkflow allows server-side code execution through Notify Users email templates",
+ "type": "ghsa",
+ "updated": "2026-12-03T17:32:35Z",
+ "withdrawn": false
+}

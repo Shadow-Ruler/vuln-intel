@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-142635",
+ "first_seen": "2026-12-03T18:19:30Z",
+ "id": "GHSA-559m-v249-7qw2",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "laravel/framework",
+   "patched": "13.43.0",
+   "range": ">= 13.0.0, < 13.43.0"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "laravel/framework",
+   "patched": "12.73.0",
+   "range": "< 12.73.0"
+  }
+ ],
+ "published": "2026-12-03T18:17:54Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-03T18:18:38Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "edf5de0c7858ea6f369530270b2c32cf55338717b9d6f2f53794cd13f49094a9",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Laravel: IP Spoofing via Host Header in TrustProxies Middleware Forge/Vapor Auto-Detection",
+ "type": "ghsa",
+ "updated": "2026-12-03T18:17:58Z",
+ "withdrawn": false
+}
