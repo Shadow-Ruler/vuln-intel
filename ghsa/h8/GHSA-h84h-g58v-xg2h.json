@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-142644",
+ "first_seen": "2026-12-03T21:10:56Z",
+ "id": "GHSA-h84h-g58v-xg2h",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "laravel/framework",
+   "patched": "13.43.0",
+   "range": ">= 13.0.0, < 13.43.0"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "laravel/framework",
+   "patched": "12.73.0",
+   "range": "< 12.73.0"
+  }
+ ],
+ "published": "2026-12-03T21:08:03Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-03T21:09:57Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "934e7d967688c6b497b3c5e43a2833fd02d6aede2dcf5d62147a7d75d9b78f5b",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Laravel: Quadratic regex backtracking in the decimal validation rule can cause denial of service",
+ "type": "ghsa",
+ "updated": "2026-12-03T21:09:21Z",
+ "withdrawn": false
+}

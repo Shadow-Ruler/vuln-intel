@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-03T21:10:56Z",
+ "id": "GHSA-pj8r-rv9w-cfg8",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "openssl-encrypt",
+   "patched": "",
+   "range": "< 1.4.8"
+  }
+ ],
+ "published": "2026-08-17T12:32:21Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-03T21:09:57Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "934e7d967688c6b497b3c5e43a2833fd02d6aede2dcf5d62147a7d75d9b78f5b",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Duplicate Advisory: openssl-encrypt sequential XOR cancels the last key-derivation stage",
+ "type": "ghsa",
+ "updated": "2026-12-03T20:13:41Z",
+ "withdrawn": true
+}
