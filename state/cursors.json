@@ -11,8 +11,8 @@
   "sha256": "d2284a7c8e1955b63de878e925a9f92b0aa2251f3739ce68952c3b9e795395fc"
  },
  "bleepingcomputer": {
-  "etag": "f09e42cfbf881910d8647109d3b2d50c",
-  "sha256": "bd8d014edf9bd1f254a4878f2a34bcff156b5d4e033c3c37c16df70f5dcbe250"
+  "etag": "6de13317efe9ee65cfc89710305142c0",
+  "sha256": "6fdb279bf76a04aff873e348defd1b5cb09b4fb05be74e44f726f9f41e20c988"
  },
  "cert-fr": {
   "etag": "\"86f7dd092ceb67e7c665e744e6e79a62\"",
@@ -4652,13 +4652,13 @@
   "sha256": "5976c9481065537edc9e05ef3b62b2458092ac71a53eab6632f4cdc8934e7c92"
  },
  "hn-cve": {
-  "sha256": "34cd3bffe2e4f65a0551a4e542581df14cc0ff9daf8ba7115325397fb7160a6e"
+  "sha256": "b1f89b63e705bdbad35b48da1235b7cf122b73ef4240c12a0977b5f41d85f8d9"
  },
  "hn-rce": {
-  "sha256": "5f9295d3c84a1d38c415e278c68c0e7eb2a16f246dd22c92b93e68b75c7aa834"
+  "sha256": "729a8864cb7d780229883f4becab37c9a1a02b86c0edcde06847bb52b795dd27"
  },
  "hn-vuln": {
-  "sha256": "3c953321df7e8aac0df1fe16d5be90e28d93e6dae6aa115217a9b9168c9a4dcb"
+  "sha256": "6da6ec80007515a442ec8c60e90e0d68e8e33a4c4120080438daadc80ce3efa4"
  },
  "kev": {
   "etag": "W/\"ab685f324229b173f4e03f1dd25c978487886c2979eae86c63084c9b052d7123\"",
@@ -4681,8 +4681,8 @@
   "sha256": "c3b5edbc9021d4873582ae119b1b899aeebd467acbe5d0b8485ecbf29a8d1b8a"
  },
  "nuclei-index": {
-  "etag": "W/\"6662bd57119a5c6cc938e54fe29ceef54b69f6b23327bd8223008b0de0c37afe\"",
-  "sha256": "365decd120bfcd431f66c4fd1fbf1d5f8e3efb55e25dd49ecc149494d5a3e314"
+  "etag": "W/\"d0badcafecddd6ac537bc78345a7b60260a0cea307ed15fc64a46f732b8f0d16\"",
+  "sha256": "c8d182616d784f37f5e7e6bd73c4bc7694a5d4b66428a139985ef3b02da9e1a1"
  },
  "oss-security": {
   "etag": "\"3d78-661cee00e9d62\"",
@@ -4697,7 +4697,7 @@
   "sha256": "c218d28e9ef1e3922f73fa1afc97a5ed09e18538dbc3523a20961f76c14025f6"
  },
  "rapid7": {
-  "sha256": "019d855c2677c5aae8b146802db3b52328f1a6708e6cd6af6d8db14b0e0e050a"
+  "sha256": "b9ff72efd186c69379db719ac8a90d31427da833a5ce6c2803ef041d0085a529"
  },
  "redhat": {
   "etag": "W/\"90f3885b483da6a63a866c692b22f0f5\"",
