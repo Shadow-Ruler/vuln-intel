@@ -13,15 +13,15 @@
  "published": "2026-10-16T20:08:44Z",
  "severity": "critical",
  "src": {
-  "fetched_at": "2026-12-01T14:58:03Z",
+  "fetched_at": "2026-12-04T18:05:06Z",
   "origin": "ghsa",
   "role": "ecosystem",
-  "sha256": "6da69a6267c48202947cbde8f31d0b058b70b1bfcab82993ab7e9ba0617dcc19",
+  "sha256": "7f3454e23c61d66f6f605f769481c25594da46e57475ed008751884e2eae5b8e",
   "source": "ghsa",
   "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
  },
  "summary": "LMCache: Remote code execution via unsafe deserialization in multiprocess mode transport",
  "type": "ghsa",
- "updated": "2026-11-24T09:58:59Z",
+ "updated": "2026-12-04T17:14:16Z",
  "withdrawn": false
 }
