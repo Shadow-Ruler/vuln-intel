@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-142610",
+ "first_seen": "2026-12-04T01:00:36Z",
+ "id": "GHSA-c25c-x5r7-2v5m",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "laravel/framework",
+   "patched": "12.74.0",
+   "range": "< 12.74.0"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "laravel/framework",
+   "patched": "13.44.1",
+   "range": ">= 13.0.0, < 13.44.1"
+  }
+ ],
+ "published": "2026-12-04T00:07:19Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-04T00:59:04Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "5976c9481065537edc9e05ef3b62b2458092ac71a53eab6632f4cdc8934e7c92",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Laravel: Numeric validation can exhaust resources via extreme exponent input",
+ "type": "ghsa",
+ "updated": "2026-12-04T00:07:20Z",
+ "withdrawn": false
+}

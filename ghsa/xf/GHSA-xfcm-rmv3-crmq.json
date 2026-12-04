@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-142596",
+ "first_seen": "2026-12-04T01:00:36Z",
+ "id": "GHSA-xfcm-rmv3-crmq",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "mongoose",
+   "patched": "8.24.10",
+   "range": ">= 8.5.0, < 8.24.10"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "mongoose",
+   "patched": "9.12.2",
+   "range": ">= 9.0.0, < 9.12.2"
+  }
+ ],
+ "published": "2026-12-04T00:02:36Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-04T00:59:04Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "5976c9481065537edc9e05ef3b62b2458092ac71a53eab6632f4cdc8934e7c92",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Mongoose: sanitizeProjection can be bypassed to include fields deselected with `select: false`",
+ "type": "ghsa",
+ "updated": "2026-12-04T00:02:39Z",
+ "withdrawn": false
+}

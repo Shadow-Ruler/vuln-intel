@@ -3126,6 +3126,7 @@
 "CVE-2026-27174":[["modules/exploits/multi/http/majordomo_console_eval_rce.rb","MajorDoMo Console Eval Unauthenticated RCE","exploit, rank 600"]],
 "CVE-2026-27175":[["modules/exploits/multi/http/majordomo_cmd_injection_rce.rb","MajorDoMo Remote Command Injection via cycle_execs Race Condition","exploit, rank 600"]],
 "CVE-2026-27180":[["modules/exploits/multi/http/majordomo_supply_chain_rce.rb","MajorDoMo Supply Chain RCE via Update Poisoning","exploit, rank 600"]],
+"CVE-2026-27626":[["modules/exploits/linux/http/olivetin_action_command_injection.rb","OliveTin Action Argument Command Injection","exploit, rank 600"]],
 "CVE-2026-27636":[["modules/exploits/multi/http/freescout_htaccess_rce.rb","FreeScout Unauthenticated RCE via ZWSP .htaccess Bypass","exploit, rank 600"]],
 "CVE-2026-27760":[["modules/exploits/multi/http/opencats_installer_rce.rb","OpenCATS Installer PHP Code Injection","exploit, rank 600"]],
 "CVE-2026-27960":[["modules/exploits/linux/http/opencti_notifier_rce.rb","OpenCTI Authentication Bypass and Notifier EJS Remote Code Execution","exploit, rank 600"]],
