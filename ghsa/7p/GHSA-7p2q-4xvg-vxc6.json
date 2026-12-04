@@ -1,0 +1,39 @@
+{
+ "cve": "CVE-2026-144420",
+ "first_seen": "2026-12-04T21:53:40Z",
+ "id": "GHSA-7p2q-4xvg-vxc6",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "istio.io/istio",
+   "patched": "1.29.9",
+   "range": ">= 1.29.0, < 1.29.9"
+  },
+  {
+   "ecosystem": "go",
+   "name": "istio.io/istio",
+   "patched": "1.30.6",
+   "range": ">= 1.30.0, < 1.30.6"
+  },
+  {
+   "ecosystem": "go",
+   "name": "istio.io/istio",
+   "patched": "1.31.2",
+   "range": ">= 1.31.0, < 1.31.2"
+  }
+ ],
+ "published": "2026-12-04T21:25:58Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-04T21:52:47Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "ccaafa1e3c29ebc31a5b5398f2aa32e4e2b1f6d72cb0f93f5b4fcee037a004d1",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Istio: istiod crash (DoS) when a ServiceEntry claims an IP-addressed waypoint's address",
+ "type": "ghsa",
+ "updated": "2026-12-04T21:26:01Z",
+ "withdrawn": false
+}

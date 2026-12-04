@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-141547",
+ "first_seen": "2026-12-04T21:53:40Z",
+ "id": "GHSA-fv38-chg5-6pg2",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "pdm",
+   "patched": "2.29.8",
+   "range": ">= 2.27.0, < 2.29.8"
+  }
+ ],
+ "published": "2026-12-04T21:49:17Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-04T21:52:47Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "ccaafa1e3c29ebc31a5b5398f2aa32e4e2b1f6d72cb0f93f5b4fcee037a004d1",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "PDM: A project pdm.toml can still set cache_dir, which brings back project-controlled plugin code at pdm startup",
+ "type": "ghsa",
+ "updated": "2026-12-04T21:49:19Z",
+ "withdrawn": false
+}

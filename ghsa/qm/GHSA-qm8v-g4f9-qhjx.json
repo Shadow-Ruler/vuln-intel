@@ -1,0 +1,39 @@
+{
+ "cve": "CVE-2026-144418",
+ "first_seen": "2026-12-04T21:53:40Z",
+ "id": "GHSA-qm8v-g4f9-qhjx",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "istio.io/istio",
+   "patched": "1.30.4",
+   "range": ">= 1.30.0, < 1.30.4"
+  },
+  {
+   "ecosystem": "go",
+   "name": "istio.io/istio",
+   "patched": "1.29.7",
+   "range": ">= 1.29.0, < 1.29.7"
+  },
+  {
+   "ecosystem": "go",
+   "name": "istio.io/istio",
+   "patched": "1.31.1",
+   "range": ">= 1.31.0, < 1.31.1"
+  }
+ ],
+ "published": "2026-12-04T21:16:11Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-04T21:52:47Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "ccaafa1e3c29ebc31a5b5398f2aa32e4e2b1f6d72cb0f93f5b4fcee037a004d1",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Istio: BackendTLSPolicy fails open to plaintext on sidecars when its CA reference is unresolved",
+ "type": "ghsa",
+ "updated": "2026-12-04T21:16:13Z",
+ "withdrawn": false
+}

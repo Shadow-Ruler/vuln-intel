@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-144291",
+ "first_seen": "2026-12-04T21:53:40Z",
+ "id": "GHSA-c6wh-w8c3-cv3g",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "glob",
+   "patched": "14.0.6",
+   "range": "<= 14.0.5"
+  }
+ ],
+ "published": "2026-12-04T21:47:55Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-04T21:52:47Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "ccaafa1e3c29ebc31a5b5398f2aa32e4e2b1f6d72cb0f93f5b4fcee037a004d1",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces",
+ "type": "ghsa",
+ "updated": "2026-12-04T21:47:58Z",
+ "withdrawn": false
+}

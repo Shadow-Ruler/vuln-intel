@@ -1,0 +1,69 @@
+{
+ "cve": "CVE-2026-144409",
+ "first_seen": "2026-12-04T21:53:40Z",
+ "id": "GHSA-mp7h-j8pr-w35w",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "vue-i18n",
+   "patched": "",
+   "range": ">= 7.0.0, < 9.0.0"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "vue-i18n",
+   "patched": "11.4.14",
+   "range": ">= 9.0.0, <= 11.4.13"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "vue-i18n",
+   "patched": "12.0.0-alpha.5",
+   "range": ">= 12.0.0-alpha.1, <= 12.0.0-alpha.4"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "petite-vue-i18n",
+   "patched": "11.4.14",
+   "range": ">= 9.2.0-alpha.7, <= 11.4.13"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "petite-vue-i18n",
+   "patched": "12.0.0-alpha.5",
+   "range": ">= 12.0.0-alpha.1, <= 12.0.0-alpha.4"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/vue-i18n-core",
+   "patched": "11.4.14",
+   "range": ">= 9.2.0-alpha.7, <= 11.4.13"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/vue-i18n-core",
+   "patched": "12.0.0-alpha.5",
+   "range": ">= 12.0.0-alpha.1, <= 12.0.0-alpha.4"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "vue-i18n-bridge",
+   "patched": "",
+   "range": "<= 10.0.0-alpha.1"
+  }
+ ],
+ "published": "2026-12-04T21:24:58Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-04T21:52:47Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "ccaafa1e3c29ebc31a5b5398f2aa32e4e2b1f6d72cb0f93f5b4fcee037a004d1",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Vue I18n: Prototype Pollution via the `locale` argument of `mergeLocaleMessage`, `mergeDateTimeFormat` and `mergeNumberFormat`",
+ "type": "ghsa",
+ "updated": "2026-12-04T21:25:00Z",
+ "withdrawn": false
+}
