@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-145371",
+ "first_seen": "2026-12-04T23:47:45Z",
+ "id": "GHSA-g435-phf9-7g5m",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "istio.io/istio",
+   "patched": "0.0.0-20261203004151-e22a6713da06",
+   "range": ">= 0.0.0-20260112152740-3af7534ca9a9, < 0.0.0-20261203004151-e22a6713da06"
+  }
+ ],
+ "published": "2026-12-04T22:59:18Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-04T23:46:36Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "ba7332baae5bfdf820d5f30491dba077604704b070a04db3be21036f44304035",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Istio: istiod crash (DoS) via an endpointless DNS ServiceEntry attached to a waypoint",
+ "type": "ghsa",
+ "updated": "2026-12-04T22:59:19Z",
+ "withdrawn": false
+}
