@@ -1,0 +1,165 @@
+{
+ "cve": "CVE-2026-144406",
+ "first_seen": "2026-12-04T22:50:11Z",
+ "id": "GHSA-786j-gfwp-vhm5",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "vue-i18n",
+   "patched": "",
+   "range": "= 9.14.5"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "vue-i18n",
+   "patched": "",
+   "range": "= 10.0.8"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "vue-i18n",
+   "patched": "11.4.22",
+   "range": ">= 11.1.10, < 11.4.22"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "vue-i18n",
+   "patched": "12.0.0-alpha.13",
+   "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.13"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "petite-vue-i18n",
+   "patched": "",
+   "range": "= 9.14.5"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "petite-vue-i18n",
+   "patched": "",
+   "range": "= 10.0.8"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "petite-vue-i18n",
+   "patched": "11.4.22",
+   "range": ">= 11.1.10, < 11.4.22"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "petite-vue-i18n",
+   "patched": "12.0.0-alpha.13",
+   "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.13"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/core-base",
+   "patched": "",
+   "range": "= 9.14.5"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/core-base",
+   "patched": "",
+   "range": "= 10.0.8"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/core-base",
+   "patched": "11.4.22",
+   "range": ">= 11.1.10, < 11.4.22"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/core-base",
+   "patched": "12.0.0-alpha.13",
+   "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.13"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/core",
+   "patched": "",
+   "range": "= 9.14.5"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/core",
+   "patched": "",
+   "range": "= 10.0.8"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/core",
+   "patched": "11.4.22",
+   "range": ">= 11.1.10, < 11.4.22"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/core",
+   "patched": "12.0.0-alpha.13",
+   "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.13"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/vue-i18n-core",
+   "patched": "",
+   "range": "= 9.14.5"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/vue-i18n-core",
+   "patched": "",
+   "range": "= 10.0.8"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/vue-i18n-core",
+   "patched": "11.4.22",
+   "range": ">= 11.1.10, < 11.4.22"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/vue-i18n-core",
+   "patched": "12.0.0-alpha.13",
+   "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.13"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/shared",
+   "patched": "",
+   "range": "= 9.14.5"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/shared",
+   "patched": "",
+   "range": "= 10.0.8"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/shared",
+   "patched": "11.4.22",
+   "range": ">= 11.1.10, < 11.4.22"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/shared",
+   "patched": "12.0.0-alpha.13",
+   "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.13"
+  }
+ ],
+ "published": "2026-12-04T22:15:28Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-04T22:49:34Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "7af0542af17d071d54fffab7594320a2869ed560c9d4aef64093f9a9d989e08b",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
+ "type": "ghsa",
+ "updated": "2026-12-04T22:15:30Z",
+ "withdrawn": false
+}

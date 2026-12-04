@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-144417",
+ "first_seen": "2026-12-04T22:50:11Z",
+ "id": "GHSA-cxjx-4v5m-2vfx",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "org.jeecgframework.jimureport:jimureport-spring-boot4-starter",
+   "patched": "2.5.4",
+   "range": "< 2.5.4"
+  }
+ ],
+ "published": "2026-12-04T22:08:39Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-04T22:49:34Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "7af0542af17d071d54fffab7594320a2869ed560c9d4aef64093f9a9d989e08b",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "JimuReport password-less shares expose unauthenticated SQL injection in /jmreport/qurestSql",
+ "type": "ghsa",
+ "updated": "2026-12-04T22:08:42Z",
+ "withdrawn": false
+}

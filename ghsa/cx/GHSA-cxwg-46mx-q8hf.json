@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-145240",
+ "first_seen": "2026-12-04T22:50:11Z",
+ "id": "GHSA-cxwg-46mx-q8hf",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "istio.io/istio",
+   "patched": "0.0.0-20261107053927-dd6f272a9f0d",
+   "range": ">= 0.0.0-20260112152740-3af7534ca9a9, < 0.0.0-20261107053927-dd6f272a9f0d"
+  }
+ ],
+ "published": "2026-12-04T22:10:42Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-04T22:49:34Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "7af0542af17d071d54fffab7594320a2869ed560c9d4aef64093f9a9d989e08b",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Istio: Sidecar TPROXY mode: mTLS/AuthorizationPolicy bypass via stale conntrack entry",
+ "type": "ghsa",
+ "updated": "2026-12-04T22:10:43Z",
+ "withdrawn": false
+}

@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-144394",
+ "first_seen": "2026-12-04T22:50:11Z",
+ "id": "GHSA-fff3-xpx8-wvvv",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "filelock",
+   "patched": "4.3.0",
+   "range": "< 4.3.0"
+  }
+ ],
+ "published": "2026-12-04T22:19:41Z",
+ "severity": "low",
+ "src": {
+  "fetched_at": "2026-12-04T22:49:34Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "7af0542af17d071d54fffab7594320a2869ed560c9d4aef64093f9a9d989e08b",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse",
+ "type": "ghsa",
+ "updated": "2026-12-04T22:19:44Z",
+ "withdrawn": false
+}

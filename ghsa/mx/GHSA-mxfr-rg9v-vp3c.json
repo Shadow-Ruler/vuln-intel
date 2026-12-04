@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-144303",
+ "first_seen": "2026-12-04T22:50:11Z",
+ "id": "GHSA-mxfr-rg9v-vp3c",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "websocket-driver",
+   "patched": "0.8.3",
+   "range": "< 0.8.3"
+  }
+ ],
+ "published": "2026-12-04T21:54:48Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-04T22:49:34Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "7af0542af17d071d54fffab7594320a2869ed560c9d4aef64093f9a9d989e08b",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "websocket-driver: Server crash triggered by client sending message data in the same TCP chunk as request headers",
+ "type": "ghsa",
+ "updated": "2026-12-04T21:54:49Z",
+ "withdrawn": false
+}

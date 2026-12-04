@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-145239",
+ "first_seen": "2026-12-04T22:50:11Z",
+ "id": "GHSA-9gqj-583v-mpqp",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "istio.io/istio",
+   "patched": "0.0.0-20261104183325-d9fa8b0cb2f6",
+   "range": ">= 0.0.0-20260112152740-3af7534ca9a9, < 0.0.0-20261104183325-d9fa8b0cb2f6"
+  }
+ ],
+ "published": "2026-12-04T22:11:59Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-04T22:49:34Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "7af0542af17d071d54fffab7594320a2869ed560c9d4aef64093f9a9d989e08b",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Istio: AuthorizationPolicy ipBlocks, notIpBlocks and source.ip not enforced on waypoints and sidecar HBONE inbound",
+ "type": "ghsa",
+ "updated": "2026-12-04T22:12:02Z",
+ "withdrawn": false
+}

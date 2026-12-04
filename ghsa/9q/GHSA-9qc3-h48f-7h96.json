@@ -1,0 +1,165 @@
+{
+ "cve": "CVE-2026-144408",
+ "first_seen": "2026-12-04T22:50:11Z",
+ "id": "GHSA-9qc3-h48f-7h96",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "vue-i18n",
+   "patched": "",
+   "range": "= 9.14.5"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "vue-i18n",
+   "patched": "",
+   "range": "= 10.0.8"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "vue-i18n",
+   "patched": "11.4.19",
+   "range": ">= 11.1.10, < 11.4.19"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "vue-i18n",
+   "patched": "12.0.0-alpha.10",
+   "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.10"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "petite-vue-i18n",
+   "patched": "",
+   "range": "= 9.14.5"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "petite-vue-i18n",
+   "patched": "",
+   "range": "= 10.0.8"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "petite-vue-i18n",
+   "patched": "11.4.19",
+   "range": ">= 11.1.10, < 11.4.19"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "petite-vue-i18n",
+   "patched": "12.0.0-alpha.10",
+   "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.10"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/core-base",
+   "patched": "",
+   "range": "= 9.14.5"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/core-base",
+   "patched": "",
+   "range": "= 10.0.8"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/core-base",
+   "patched": "11.4.19",
+   "range": ">= 11.1.10, < 11.4.19"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/core-base",
+   "patched": "12.0.0-alpha.10",
+   "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.10"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/core",
+   "patched": "",
+   "range": "= 9.14.5"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/core",
+   "patched": "",
+   "range": "= 10.0.8"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/core",
+   "patched": "11.4.19",
+   "range": ">= 11.1.10, < 11.4.19"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/core",
+   "patched": "12.0.0-alpha.10",
+   "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.10"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/vue-i18n-core",
+   "patched": "",
+   "range": "= 9.14.5"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/vue-i18n-core",
+   "patched": "",
+   "range": "= 10.0.8"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/vue-i18n-core",
+   "patched": "11.4.19",
+   "range": ">= 11.1.10, < 11.4.19"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/vue-i18n-core",
+   "patched": "12.0.0-alpha.10",
+   "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.10"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/shared",
+   "patched": "",
+   "range": "= 9.14.5"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/shared",
+   "patched": "",
+   "range": "= 10.0.8"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/shared",
+   "patched": "11.4.19",
+   "range": ">= 11.1.10, < 11.4.19"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@intlify/shared",
+   "patched": "12.0.0-alpha.10",
+   "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.10"
+  }
+ ],
+ "published": "2026-12-04T22:14:08Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-04T22:49:34Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "7af0542af17d071d54fffab7594320a2869ed560c9d4aef64093f9a9d989e08b",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Vue I18n: sanitizeTranslatedHtml bypass via unterminated attribute values",
+ "type": "ghsa",
+ "updated": "2026-12-04T22:14:09Z",
+ "withdrawn": false
+}

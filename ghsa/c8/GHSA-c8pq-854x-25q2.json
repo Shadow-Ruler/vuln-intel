@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-144306",
+ "first_seen": "2026-12-04T22:50:11Z",
+ "id": "GHSA-c8pq-854x-25q2",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "engine.io",
+   "patched": "6.6.13",
+   "range": "< 6.6.13"
+  }
+ ],
+ "published": "2026-12-04T21:53:24Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-04T22:49:34Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "7af0542af17d071d54fffab7594320a2869ed560c9d4aef64093f9a9d989e08b",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Socket.IO: Engine.IO DoS via memory exhaustion",
+ "type": "ghsa",
+ "updated": "2026-12-04T21:53:25Z",
+ "withdrawn": false
+}

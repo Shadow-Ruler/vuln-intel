@@ -14696,6 +14696,15 @@
   "ransomware": "Unknown",
   "vendor": "Drupal"
  },
+ "CVE-2026-139934": {
+  "date_added": "2026-12-04",
+  "due_date": "2026-12-07",
+  "first_seen": "2026-12-04T22:50:11Z",
+  "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+  "product": "Azure API Management (APIM)",
+  "ransomware": "Unknown",
+  "vendor": "Microsoft"
+ },
  "CVE-2026-15409": {
   "date_added": "2026-07-14",
   "due_date": "2026-07-17",
@@ -15955,6 +15964,24 @@
   "product": "Secure Email Gateway",
   "ransomware": "Unknown",
   "vendor": "Cisco"
+ },
+ "CVE-2026-80325": {
+  "date_added": "2026-12-04",
+  "due_date": "2026-12-07",
+  "first_seen": "2026-12-04T22:50:11Z",
+  "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+  "product": "PingIDM",
+  "ransomware": "Unknown",
+  "vendor": "Ping Identity"
+ },
+ "CVE-2026-80326": {
+  "date_added": "2026-12-04",
+  "due_date": "2026-12-07",
+  "first_seen": "2026-12-04T22:50:11Z",
+  "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+  "product": "PingIDM",
+  "ransomware": "Unknown",
+  "vendor": "Ping Identity"
  },
  "CVE-2026-8037": {
   "date_added": "2026-08-07",
