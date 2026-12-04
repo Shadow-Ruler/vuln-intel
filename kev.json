@@ -16127,6 +16127,15 @@
   "ransomware": "Unknown",
   "vendor": "Acronis"
  },
+ "CVE-2026-87887": {
+  "date_added": "2026-12-03",
+  "due_date": "2026-12-17",
+  "first_seen": "2026-12-04T06:42:23Z",
+  "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+  "product": "Acronis Backup",
+  "ransomware": "Unknown",
+  "vendor": "Acronis"
+ },
  "CVE-2026-87902": {
   "date_added": "2026-09-25",
   "due_date": "2026-09-28",
