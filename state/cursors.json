@@ -11,8 +11,8 @@
   "sha256": "c39e4140ac3514896a1f323f213ea350e4a5f28fc321b56f603717910eb8f3b0"
  },
  "bleepingcomputer": {
-  "etag": "d6cf11d327e4d8ccdbcbbde88df05cd9",
-  "sha256": "aaf6ef4e5d9739ba39d179e4fc709de69639ef38c5c2af9a3ae2e2936a48fd33"
+  "etag": "bbc661cbe6bb09404c86bc7d8038d604",
+  "sha256": "3a5de86a8c760a695533d4ce3151a31268b9c15b31524a3df8861a5213403a42"
  },
  "cert-fr": {
   "etag": "\"0181d76cf64e03475d30f2d00ea0d7cd\"",
@@ -4573,21 +4573,21 @@
   }
  },
  "fortinet": {
-  "etag": "\"6b12028a-c705\"",
-  "sha256": "9a3aadddd7359feb73df51666a32a88e8b888ee1e12c2756961cfbc227dc4713"
+  "etag": "\"6b12060e-c705\"",
+  "sha256": "b4ca952087aaca43980d4b3f3a85c4de1b5a0a688a128c326c54b44a0ee24413"
  },
  "ghsa": {
   "etag": "W/\"1bfc6df2c7e3f8588c0c93fbecfdcfd6f707b7d460f17759818cf7620c1942bf\"",
   "sha256": "a5b0acd488a846eb256b803d919f11f1a4774a0ce5dfe828c61efeaa38d9984a"
  },
  "hn-cve": {
-  "sha256": "3155ae2c65e8c87204f0b6bb95465e0bf73d8a0fd1dfb7a9a546a13fa42aedba"
+  "sha256": "8a7050cc527c1055dd8e3439b2c840b2095c37478e78705a793a724738793b50"
  },
  "hn-rce": {
-  "sha256": "a6055a59cb05ac693b2247999fd4800bdc601c3930559b9a40c0d9ec0a6457be"
+  "sha256": "e47c4e3d450c7686169e80fbe9bb7718abe09b882a6a4420b9515f54c03a4d58"
  },
  "hn-vuln": {
-  "sha256": "808b8cb072cf1ff6be2b99a132e8c5cc60d5db1f6e73e7e8f4e6ef0f5ebd1d4c"
+  "sha256": "9e4c0c7e43cf6b974255ba44e10df55ad7569d9e5cb1d1ac205eb210d5810b29"
  },
  "kev": {
   "etag": "W/\"59e2f4c5a80266483fa35a38505c20f2d8f2bcc5a39d402b37d04c770ce291da\"",
@@ -4626,11 +4626,11 @@
   "sha256": "c218d28e9ef1e3922f73fa1afc97a5ed09e18538dbc3523a20961f76c14025f6"
  },
  "rapid7": {
-  "sha256": "28a3d9b151fe3363840397931fdda4ecbb4ef32069da86311d4a52f4cfaa825e"
+  "sha256": "e3649c33fe5b1d657ca063400744fecd52d501864c1a1edaf0e419600caf2411"
  },
  "redhat": {
-  "etag": "W/\"e27c5a9f4c4d9b02f5010c16a5ddb529\"",
-  "sha256": "4f10b1149ad66c25469b77b3384fdacef9ecd52cdc81db9fc7f5429129a9e306"
+  "etag": "W/\"255b74d6c4683e47ab0f9fdd30705b4a\"",
+  "sha256": "1763565c9ea0e932d48c5609166b00495a99c1a896126daaf392e060d7e786aa"
  },
  "sigma": {
   "etag": "W/\"7ca10df6d0b87cb24297d12f64fbfd9bac83bf349257fb2e21ef825e4a0c4bd5\"",
