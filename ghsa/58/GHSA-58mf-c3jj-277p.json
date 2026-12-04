@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-142592",
+ "first_seen": "2026-12-04T00:02:53Z",
+ "id": "GHSA-58mf-c3jj-277p",
+ "packages": [
+  {
+   "ecosystem": "rubygems",
+   "name": "rack",
+   "patched": "3.1.24",
+   "range": ">= 3.0.0, < 3.1.24"
+  },
+  {
+   "ecosystem": "rubygems",
+   "name": "rack",
+   "patched": "3.2.9",
+   "range": ">= 3.2.0, < 3.2.9"
+  }
+ ],
+ "published": "2026-12-03T23:55:28Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-04T00:01:13Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "a5b0acd488a846eb256b803d919f11f1a4774a0ce5dfe828c61efeaa38d9984a",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Rack: Multipart parser searches the load path for every unknown part `charset`, allowing denial of service via CPU exhaustion",
+ "type": "ghsa",
+ "updated": "2026-12-03T23:55:28Z",
+ "withdrawn": false
+}

@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-144292",
+ "first_seen": "2026-12-04T00:02:53Z",
+ "id": "GHSA-hrxw-jjj6-2g2j",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "dompurify",
+   "patched": "3.5.0",
+   "range": "< 3.5.0"
+  }
+ ],
+ "published": "2026-12-03T23:56:52Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-04T00:01:13Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "a5b0acd488a846eb256b803d919f11f1a4774a0ce5dfe828c61efeaa38d9984a",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "DOMPurify SAFE_FOR_TEMPLATES bypass: nested <form> makes a template expression reassemble when sanitized output is reparsed",
+ "type": "ghsa",
+ "updated": "2026-12-03T23:56:53Z",
+ "withdrawn": false
+}

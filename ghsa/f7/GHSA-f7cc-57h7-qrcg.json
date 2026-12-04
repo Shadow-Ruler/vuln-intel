@@ -1,0 +1,39 @@
+{
+ "cve": "CVE-2026-142591",
+ "first_seen": "2026-12-04T00:02:53Z",
+ "id": "GHSA-f7cc-57h7-qrcg",
+ "packages": [
+  {
+   "ecosystem": "rubygems",
+   "name": "rack",
+   "patched": "2.2.26",
+   "range": "< 2.2.26"
+  },
+  {
+   "ecosystem": "rubygems",
+   "name": "rack",
+   "patched": "3.1.24",
+   "range": ">= 3.0, < 3.1.24"
+  },
+  {
+   "ecosystem": "rubygems",
+   "name": "rack",
+   "patched": "3.2.9",
+   "range": ">= 3.2, < 3.2.9"
+  }
+ ],
+ "published": "2026-12-03T23:54:47Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-04T00:01:13Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "a5b0acd488a846eb256b803d919f11f1a4774a0ce5dfe828c61efeaa38d9984a",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Rack: `Rack::QueryParser` separator pattern allocates ~48 bytes per space after `&`, allowing denial of service via memory amplification",
+ "type": "ghsa",
+ "updated": "2026-12-03T23:54:48Z",
+ "withdrawn": false
+}
