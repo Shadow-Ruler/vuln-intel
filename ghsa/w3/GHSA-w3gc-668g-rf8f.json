@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-137197",
+ "first_seen": "2026-12-04T19:59:56Z",
+ "id": "GHSA-w3gc-668g-rf8f",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "cross-spawn",
+   "patched": "7.1.1",
+   "range": ">= 7.0.0, < 7.1.1"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "cross-spawn",
+   "patched": "6.0.8",
+   "range": "< 6.0.8"
+  }
+ ],
+ "published": "2026-12-04T19:52:52Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-04T19:58:53Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "a9ba6acaed31d9fb796a4e05dc1edd3f5a870390c85038fa1bcb1fb3b3872361",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+ "type": "ghsa",
+ "updated": "2026-12-04T19:52:52Z",
+ "withdrawn": false
+}
