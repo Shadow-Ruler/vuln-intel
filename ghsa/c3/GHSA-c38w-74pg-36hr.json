@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2023-49092",
+ "first_seen": "2026-12-04T17:09:01Z",
+ "id": "GHSA-c38w-74pg-36hr",
+ "packages": [
+  {
+   "ecosystem": "rust",
+   "name": "rsa",
+   "patched": "0.10.0",
+   "range": "< 0.10.0"
+  }
+ ],
+ "published": "2023-11-28T23:28:27Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-04T17:08:11Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "67697f87fd130b0a8b7433303b54fe0691838ca49fa89a4593adf1f8c9ce7bff",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Marvin Attack: potential key recovery through timing sidechannels",
+ "type": "ghsa",
+ "updated": "2026-12-04T16:58:59Z",
+ "withdrawn": false
+}

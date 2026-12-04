@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-28815",
+ "first_seen": "2026-12-04T17:09:01Z",
+ "id": "GHSA-9m44-rr2w-ppp7",
+ "packages": [
+  {
+   "ecosystem": "swift",
+   "name": "github.com/apple/swift-crypto",
+   "patched": "4.3.1",
+   "range": ">= 4.0.0, <= 4.3.0"
+  }
+ ],
+ "published": "2026-04-03T03:39:38Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-04T17:08:11Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "67697f87fd130b0a8b7433303b54fe0691838ca49fa89a4593adf1f8c9ce7bff",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Swift Crypto: X-Wing HPKE Decapsulation Accepts Malformed Ciphertext Length",
+ "type": "ghsa",
+ "updated": "2026-12-04T17:02:35Z",
+ "withdrawn": false
+}
