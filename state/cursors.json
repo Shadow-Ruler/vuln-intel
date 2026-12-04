@@ -11,8 +11,8 @@
   "sha256": "82b4f073c21c43f25ddd0d87ad6e29bf8fab94c0090e1bd9c85accf1ffad1922"
  },
  "bleepingcomputer": {
-  "etag": "f8b413fd1099ad96f156b66455b37b34",
-  "sha256": "17e028f11bcb0ed37a1bfab27fa1d4913509d58689c2377dccd6a3da3461b40c"
+  "etag": "5d31acfca1738bacead16fb57e12090e",
+  "sha256": "3e41d8c949611fbc89714b9971a435fe137af578e993bb90417cdbd8aa0af7dd"
  },
  "cert-fr": {
   "etag": "\"86f7dd092ceb67e7c665e744e6e79a62\"",
@@ -4658,13 +4658,13 @@
   "sha256": "a9ba6acaed31d9fb796a4e05dc1edd3f5a870390c85038fa1bcb1fb3b3872361"
  },
  "hn-cve": {
-  "sha256": "9dfa3f6f62e7fddbd56aabb3d50784e4523539bd9205325435db79dfe72cd7e6"
+  "sha256": "da1fce181ccae55df597bdf43dbbe35dc46e47de89bdb0c189413e3efb908669"
  },
  "hn-rce": {
-  "sha256": "4319893a609cc7d0f7e071d2120dd406488c33e5d75a53bf11ac5434f5b2e0c9"
+  "sha256": "e71b57c94dce749a5b08e843d2bf0ff66c16c38036a0fa61a922491e5303efba"
  },
  "hn-vuln": {
-  "sha256": "b5b9fff6e83c2417746a2ead76d846859a4e6e6c95c239300a7999419df2bf93"
+  "sha256": "d643aedbab707092a0a77fc5c21f78f57ec40d01b439049f58794194326f345e"
  },
  "kev": {
   "etag": "W/\"ab685f324229b173f4e03f1dd25c978487886c2979eae86c63084c9b052d7123\"",
@@ -4718,7 +4718,7 @@
   "sha256": "aa33b2e9b1781d57b036ead9d907b42e82e0bb8f7a5ccd51a91722da7ca18728"
  },
  "thehackernews": {
-  "sha256": "49e6e6b104954cc38d0de614ef5e0b54950bc264d58d255b82e85934c87fbc9b"
+  "sha256": "967b58329a9348dd6e2789d1888838b0ae1d3c0a0a01e1499d8c8ec847dbd2a1"
  },
  "ubuntu": {
   "sha256": "10593958068cd969557e3bb41427210d35ce43e965c91f29faacbf6cc5383edf"
@@ -4728,8 +4728,8 @@
   "sha256": "93a1d221bb85801cb9cf2f6ab8a95e335f2329a9f82c8078a98e3fb3f2cf8ab3"
  },
  "watchtowr": {
-  "etag": "W/\"80040-jByoSB7ZhXj2duErDd2MoOxonDA\"",
-  "sha256": "55f57e1dd2a87e346e2e1b6fb4a7156d3182e64af83a0652c234d90efd567f2b"
+  "etag": "W/\"80040-w/T422mgUEiPfj0DTTKIfmHhR3E\"",
+  "sha256": "0584c96392743a37f4e4a0734d5df7441c505b13a255b8840925fb865c40b394"
  },
  "wiz": {
   "sha256": "5ca0efc23306f9498d8a9995d1805fd9055e01f192aac35bf38a36261948bef7"
