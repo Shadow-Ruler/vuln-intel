@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-140229",
+ "first_seen": "2026-12-05T00:44:15Z",
+ "id": "GHSA-9239-v992-p74f",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "tar",
+   "patched": "8.0.0",
+   "range": "< 8.0.0"
+  }
+ ],
+ "published": "2026-12-05T00:16:01Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-05T00:43:21Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "13200ea1c4212cc662e9c29b979d79ce0b1a9ff2586debeda3577fadbaaa520a",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+ "type": "ghsa",
+ "updated": "2026-12-05T00:16:04Z",
+ "withdrawn": false
+}
