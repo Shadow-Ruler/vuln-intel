@@ -1,0 +1,39 @@
+{
+ "cve": "CVE-2026-65598",
+ "first_seen": "2026-12-05T17:48:30Z",
+ "id": "GHSA-g3r5-9h93-4j2c",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "n8n",
+   "patched": "1.123.64",
+   "range": "< 1.123.64"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "n8n",
+   "patched": "2.30.1",
+   "range": ">= 2.30.0, < 2.30.1"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "n8n",
+   "patched": "2.29.8",
+   "range": ">= 2.0.0-rc.0, < 2.29.8"
+  }
+ ],
+ "published": "2026-07-22T17:56:35Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-05T17:47:53Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "7c72d4a30ee6f9f1b9cab2ec7928d21720955face0bed7df0302aa63b472cbf7",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "n8n: Race Condition in Git Clone Node Allows Authenticated Users to Achieve Remote Code Execution",
+ "type": "ghsa",
+ "updated": "2026-12-05T17:07:01Z",
+ "withdrawn": false
+}
