@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-41900",
+ "first_seen": "2026-12-05T21:36:29Z",
+ "id": "GHSA-8h25-q488-4hxw",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "openlearnx",
+   "patched": "2.0.3",
+   "range": "< 2.0.3"
+  }
+ ],
+ "published": "2026-04-23T21:46:07Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-05T21:35:18Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "851f73b36e33e5e74f46bfd77ec5a7d4d7ac8ca702945ba34211bb72a12eece7",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "OpenLearnX has Critical Remote Code Execution Through Python Sandbox Escape via Code Execution Environment",
+ "type": "ghsa",
+ "updated": "2026-12-05T20:46:16Z",
+ "withdrawn": false
+}
