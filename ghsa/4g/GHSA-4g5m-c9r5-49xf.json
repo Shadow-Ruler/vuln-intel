@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-59819",
+ "first_seen": "2026-12-06T11:49:31Z",
+ "id": "GHSA-4g5m-c9r5-49xf",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "litellm",
+   "patched": "1.83.10",
+   "range": "< 1.83.10"
+  }
+ ],
+ "published": "2026-07-22T22:38:04Z",
+ "severity": "low",
+ "src": {
+  "fetched_at": "2026-12-06T11:48:47Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "51cbab485e2680632c195b267ab344240c2bba9fbf048c92bf96c400f7ad65f7",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "LiteLLM: Local file read via request-supplied OIDC file references",
+ "type": "ghsa",
+ "updated": "2026-12-06T11:02:30Z",
+ "withdrawn": false
+}
