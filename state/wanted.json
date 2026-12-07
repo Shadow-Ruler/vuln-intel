@@ -3,6 +3,10 @@
   "since": "2026-12-07T20:27:08Z",
   "status": "pending"
  },
+ "CVE-2021-40085": {
+  "since": "2026-12-07T20:56:23Z",
+  "status": "pending"
+ },
  "CVE-2021-41617": {
   "since": "2026-12-07T20:27:08Z",
   "status": "pending"
@@ -268,6 +272,10 @@
   "since": "2026-12-01T01:42:02Z",
   "status": "missing"
  },
+ "CVE-2026-50266": {
+  "since": "2026-12-07T20:56:23Z",
+  "status": "pending"
+ },
  "CVE-2026-50538": {
   "since": "2026-12-07T20:27:08Z",
   "status": "pending"
@@ -321,6 +329,10 @@
   "checked": "2026-12-01T02:37:45Z",
   "since": "2026-12-01T01:42:02Z",
   "status": "missing"
+ },
+ "CVE-2026-55707": {
+  "since": "2026-12-07T20:56:23Z",
+  "status": "pending"
  },
  "CVE-2026-60000": {
   "since": "2026-12-07T20:27:08Z",
