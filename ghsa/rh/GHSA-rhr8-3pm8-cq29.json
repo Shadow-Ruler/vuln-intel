@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-119191",
+ "first_seen": "2026-12-07T01:05:58Z",
+ "id": "GHSA-rhr8-3pm8-cq29",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "node-forge",
+   "patched": "1.4.1",
+   "range": "<= 1.4.0"
+  }
+ ],
+ "published": "2026-11-10T15:57:41Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-07T01:04:59Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "e63fa4bbda88e825eb3d9735d169c733701b6e78fe10824636ff62c3db9d8de8",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Forge: ASN.1 resource exhaustion via BIT STRING decoding in asn1.fromDer",
+ "type": "ghsa",
+ "updated": "2026-12-07T01:03:16Z",
+ "withdrawn": false
+}
