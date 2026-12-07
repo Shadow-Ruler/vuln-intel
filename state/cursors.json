@@ -11,8 +11,8 @@
   "sha256": "4f2b60dca54778b0a09281c99c402b306b4348a0fe42a6ed0b208edce15b5a34"
  },
  "bleepingcomputer": {
-  "etag": "500b9929b2bebe7107c6a13b3d39be54",
-  "sha256": "5bce073f004790ffb25e45217058e3aed0fe2d17d098b956e7301173982bc1f2"
+  "etag": "64fdead2299e2ef5648c94b7718df3f8",
+  "sha256": "62cbc0c273b4c15e37f7ea9f94ab97e1704dffabfc0c477a80177245a8ac9eff"
  },
  "cert-fr": {
   "etag": "\"86f7dd092ceb67e7c665e744e6e79a62\"",
@@ -5399,13 +5399,13 @@
   "sha256": "7350295c1d4d82e55f88d7cde3462706e37770617bed276862fc913ab5ed348d"
  },
  "hn-cve": {
-  "sha256": "43d6eeebf6096771c81fd5d9c69de844f4a771da4a5f43650820c5d8886df398"
+  "sha256": "4cb26b8e47fe0cc90c0347a33a27ddffd26d2141204c2a0dd8f9b19953ebe2a9"
  },
  "hn-rce": {
-  "sha256": "309e55e703bc06119583a297d62bb437ad3f18e580492a86442508877c1dddcf"
+  "sha256": "dbb4cf0b741300a6582151cbc233f8b6b66cb02a4d082afb2fa0231ee4b0ea80"
  },
  "hn-vuln": {
-  "sha256": "59b0c1c6fd1327d5e672edcb4277a4cafccc6086101cce1082d2385e0d9090ad"
+  "sha256": "112672f3e9c8a2dfef31efc4bb697a60a2561118332ab39ed5b499fd873d8bb7"
  },
  "kev": {
   "etag": "W/\"03750b234b49b7828a9705252b7e902d238ec88d296067fa6ba4e21b82913c0b\"",
@@ -5459,7 +5459,7 @@
   "sha256": "ae96562fc6a072ba6b4fb54ee38a91b260c22b917a94b6d8e07b534b1e23087e"
  },
  "thehackernews": {
-  "sha256": "98760a2aba9f70037d020b8404b8be8316677a86585076d881999bdd9b1e6f36"
+  "sha256": "912dcae51774743acbf3be0d153fc946eb4da1c013c3b4a29cd3569f1b2a6cb5"
  },
  "ubuntu": {
   "sha256": "6b2ee90715ab5a97e49f8a636354159053defed2cacf7f5c06ea6b2976a7effc"
@@ -5469,8 +5469,8 @@
   "sha256": "93a1d221bb85801cb9cf2f6ab8a95e335f2329a9f82c8078a98e3fb3f2cf8ab3"
  },
  "watchtowr": {
-  "etag": "W/\"80040-zI0HlXhjCDD4tgUHbLLOfNPRFJI\"",
-  "sha256": "cae5936ea5cd65b4c2278b9c5f85f97004cd523042a2f624f61bb6428775cba0"
+  "etag": "W/\"80040-FIfJysCMiBavpIX9uZTHej3/qPw\"",
+  "sha256": "559c25761f3aa2c7ff79ca37dcdb56409bea78d3827e8852a189a754cb31bf4e"
  },
  "wiz": {
   "sha256": "4129ce20ecec50e0aa6168705d135b5ee3dbc5187d66afadd697568ba5b16f97"
