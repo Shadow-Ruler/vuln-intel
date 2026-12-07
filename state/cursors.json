@@ -11,8 +11,8 @@
   "sha256": "3b206349696ce4bc6d2344e82222779e7a0d1d928f83b430861323c27149edb1"
  },
  "bleepingcomputer": {
-  "etag": "aa67f2cdf929de2f8f36b0c8516cfce1",
-  "sha256": "c8862c116e26342d2ddd0288c174741a98cb6f38bf00e41be2d71fa68a579aa7"
+  "etag": "c6e0f769ed5796c59d53c4787cfed170",
+  "sha256": "c1f4f09748709ecfa06d8ce6d6c4bcae99e6cbfd1edc21a21403841bee8c1e2f"
  },
  "cert-fr": {
   "etag": "\"86f7dd092ceb67e7c665e744e6e79a62\"",
@@ -5387,13 +5387,13 @@
   "sha256": "e63fa4bbda88e825eb3d9735d169c733701b6e78fe10824636ff62c3db9d8de8"
  },
  "hn-cve": {
-  "sha256": "efd5d3c2e7ce117b2a637e980c0d5bf0aed12053aa207bcd2245d7dbb05e3593"
+  "sha256": "3bf2381909881e1401bd51e7b6c2874d4874dfcef63fd34e2234edbc984eeef2"
  },
  "hn-rce": {
-  "sha256": "a1dff897269c97211fdb00e755fc72771e63c11437b3c0eeaeb87c3f5d8f2c62"
+  "sha256": "09ad9f99a0ce6d9ffd5dd9d285230b219b0cd8e17ffae19553ed89885fd526c4"
  },
  "hn-vuln": {
-  "sha256": "4e1f47d1fd1ad318f0321c8a5df1fcde97d4a4216b4845ff8d693facdad7ac3c"
+  "sha256": "38d1e9c5a400c9fcaed0e86ffb126709155b37608af5f5dbc6ffae5ee3fe3054"
  },
  "kev": {
   "etag": "W/\"03750b234b49b7828a9705252b7e902d238ec88d296067fa6ba4e21b82913c0b\"",
@@ -5432,7 +5432,7 @@
   "sha256": "c218d28e9ef1e3922f73fa1afc97a5ed09e18538dbc3523a20961f76c14025f6"
  },
  "rapid7": {
-  "sha256": "9d442d6e4681fe5e5178dd80c91e0a3a999f4bd3aa50d34806377fddb05dc3a8"
+  "sha256": "fb7b815f859374d8ae0f5cd7d58ca6c1baff28e8b7c1d066e60da94b4897895d"
  },
  "redhat": {
   "etag": "W/\"ca17f1747ac72cffcda72e73253011cf\"",
@@ -5447,7 +5447,7 @@
   "sha256": "ae96562fc6a072ba6b4fb54ee38a91b260c22b917a94b6d8e07b534b1e23087e"
  },
  "thehackernews": {
-  "sha256": "f54425ccb04f997b6ec207efd6ae30fd9b0937d53882ebc97d4e5497fd552540"
+  "sha256": "aaa5d2fc6e3e9236edacccb5ed25fece90cf7924364b01e6ee1240b52ec2bcd6"
  },
  "ubuntu": {
   "sha256": "b1b4ccf5deb72c94ccde6a2b5e84c2145fd6132026d6cd433ccf189a8486fdf4"
@@ -5461,7 +5461,7 @@
   "sha256": "cae5936ea5cd65b4c2278b9c5f85f97004cd523042a2f624f61bb6428775cba0"
  },
  "wiz": {
-  "sha256": "ba246466487c52e0484ed217c20b291c88ad8cfeac975f7c35aac6787a9983b6"
+  "sha256": "44e90263d41375de8df15e49ecc7b75751f08408113986158aa93ed1bd35f349"
  },
  "zdi": {
   "sha256": "d0510f4833d88a5cd4ed65ebd1b9bb131170e3e4225e53d587ca9adeab9a9d73"
