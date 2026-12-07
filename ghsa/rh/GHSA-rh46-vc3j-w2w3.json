@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-104088",
+ "first_seen": "2026-12-07T21:09:52Z",
+ "id": "GHSA-rh46-vc3j-w2w3",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/openbao/openbao",
+   "patched": "",
+   "range": "<= 1.1.5"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/openbao/openbao/v2",
+   "patched": "2.6.2",
+   "range": "< 2.6.2"
+  }
+ ],
+ "published": "2026-12-07T20:15:04Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-07T21:09:06Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "f3b9469205d004965ff14fe87865b6eba7150797751ac6d921c08f6db7a86653",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "OpenBao - Internal Operation Dispatching Leads to Token Creation",
+ "type": "ghsa",
+ "updated": "2026-12-07T20:15:07Z",
+ "withdrawn": false
+}

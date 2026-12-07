@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-115875",
+ "first_seen": "2026-12-07T21:09:52Z",
+ "id": "GHSA-grm3-hcqf-hm28",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "everos",
+   "patched": "1.1.4",
+   "range": "< 1.1.4"
+  },
+  {
+   "ecosystem": "pip",
+   "name": "everos",
+   "patched": "1.2.1",
+   "range": ">= 1.2.0rc1, < 1.2.1"
+  }
+ ],
+ "published": "2026-12-07T20:17:25Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-07T21:09:06Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "f3b9469205d004965ff14fe87865b6eba7150797751ac6d921c08f6db7a86653",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "EverOS: Path traversal in the knowledge document upload via unvalidated filename",
+ "type": "ghsa",
+ "updated": "2026-12-07T20:17:28Z",
+ "withdrawn": false
+}
