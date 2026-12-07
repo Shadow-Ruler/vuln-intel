@@ -1,0 +1,45 @@
+{
+ "cve": "CVE-2026-27572",
+ "first_seen": "2026-12-07T19:08:34Z",
+ "id": "GHSA-243v-98vx-264h",
+ "packages": [
+  {
+   "ecosystem": "rust",
+   "name": "wasmtime",
+   "patched": "24.0.6",
+   "range": "< 24.0.6"
+  },
+  {
+   "ecosystem": "rust",
+   "name": "wasmtime",
+   "patched": "36.0.6",
+   "range": ">= 25.0.0, < 36.0.6"
+  },
+  {
+   "ecosystem": "rust",
+   "name": "wasmtime",
+   "patched": "40.0.4",
+   "range": ">= 37.0.0, < 40.0.4"
+  },
+  {
+   "ecosystem": "rust",
+   "name": "wasmtime",
+   "patched": "41.0.4",
+   "range": ">= 41.0.0, < 41.0.4"
+  }
+ ],
+ "published": "2026-02-24T21:08:06Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-07T19:07:24Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "d9227dc46a86e95a2c50913fdb620894bb64e4d5578cab6f9c75064ca85a4cee",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Wasmtime can panic when adding excessive fields to a `wasi:http/types.fields` instance",
+ "type": "ghsa",
+ "updated": "2026-12-07T18:11:57Z",
+ "withdrawn": false
+}

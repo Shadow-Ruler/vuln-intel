@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-33767",
+ "first_seen": "2026-12-07T19:08:34Z",
+ "id": "GHSA-fj74-qxj7-r3vc",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "wwbn/avideo",
+   "patched": "29.0",
+   "range": "< 29.0"
+  }
+ ],
+ "published": "2026-03-26T18:12:33Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-07T19:07:24Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "d9227dc46a86e95a2c50913fdb620894bb64e4d5578cab6f9c75064ca85a4cee",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "AVideo has SQL Injection via Partial Prepared Statement \u2014 videos_id Concatenated Directly into Query",
+ "type": "ghsa",
+ "updated": "2026-12-07T18:37:50Z",
+ "withdrawn": false
+}
