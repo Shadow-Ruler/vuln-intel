@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-104861",
+ "first_seen": "2026-12-07T07:44:36Z",
+ "id": "GHSA-gjj5-9665-rwrc",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "probe-image-size",
+   "patched": "7.4.0",
+   "range": "<= 7.3.0"
+  }
+ ],
+ "published": "2026-10-02T23:18:02Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-07T07:43:25Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "7350295c1d4d82e55f88d7cde3462706e37770617bed276862fc913ab5ed348d",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "probe-image-size: Quadratic-time Denial of Service in the SVG Parser",
+ "type": "ghsa",
+ "updated": "2026-12-07T07:15:06Z",
+ "withdrawn": false
+}
