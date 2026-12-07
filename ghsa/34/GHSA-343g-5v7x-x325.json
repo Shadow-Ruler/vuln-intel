@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-140118",
+ "first_seen": "2026-12-07T16:17:28Z",
+ "id": "GHSA-343g-5v7x-x325",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "tar",
+   "patched": "8.0.0",
+   "range": "< 8.0.0"
+  }
+ ],
+ "published": "2026-12-07T15:34:18Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-07T16:16:11Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "2696f3ca903a191b6d431b7cf1b4216b3c47ea1a0ce9582e92ecef85f5bec1b1",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
+ "type": "ghsa",
+ "updated": "2026-12-07T15:34:21Z",
+ "withdrawn": false
+}
