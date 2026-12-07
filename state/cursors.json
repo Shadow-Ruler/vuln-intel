@@ -11,8 +11,8 @@
   "sha256": "53f23828503978db7fde37d7eff689b1c741eac8870e066f4653e0dc6f3202ce"
  },
  "bleepingcomputer": {
-  "etag": "d4ea2ebff3ab46bbfdd0af2d8a9b6f74",
-  "sha256": "0a24fa3e3c04c6474b5a26dcb8428168b52487bded2f8698bbc2d5d04c1eed61"
+  "etag": "aeb7b083f26bd62b54f52ae118053acf",
+  "sha256": "9cd85665e56c28adada658e717e85fd4c3f4c8a7cba152644a8de883eabe4acb"
  },
  "cert-fr": {
   "etag": "\"b20d711c5c26cb21cf516c997aac6d1e\"",
@@ -5732,13 +5732,13 @@
   "sha256": "accaa0644f14b9955e5513007e8142bd332edd80c677d02140c2ae801ecc1310"
  },
  "hn-cve": {
-  "sha256": "581eaf2f9b79d9d1db23de65655d7dc8cf8e150c3513743ba3fc94b00c062011"
+  "sha256": "48e6bf13d1ead9b0493b7bcbb392fbf91120e5919bc4b363f872a7ab35362dee"
  },
  "hn-rce": {
-  "sha256": "5bc37a22e0d8992a73ed5267cd9a2cbfc56d4f18e7e3392a15f595945a2056e4"
+  "sha256": "8cd222e88f693dd0652e1b8fab8d21ee6a01302cf87e0ff6c525e6ac675f95b7"
  },
  "hn-vuln": {
-  "sha256": "7add92dd5d5a7eefb9c128b632dd0624930d196397499225b7931b4f5058a399"
+  "sha256": "4862321b5d2b5b69c75afddaa3375e02a235f5d371e3d83b3717bbb740fa5ada"
  },
  "kev": {
   "etag": "W/\"03750b234b49b7828a9705252b7e902d238ec88d296067fa6ba4e21b82913c0b\"",
