@@ -4812,6 +4812,7 @@
 "CVE-2026-71209":[["http/cves/2026/CVE-2026-71209.yaml","Audiobookshelf - Authentication Bypass","critical"]],
 "CVE-2026-71362":[["http/cves/2026/CVE-2026-71362.yaml","Adobe Commerce/Magento - Customer Session Identity Switch","critical"]],
 "CVE-2026-71427":[["http/cves/2026/CVE-2026-71427.yaml","WPGraphQL Content Blocks < 4.8.6 - Password-Protected Post Block Disclosure","medium"]],
+"CVE-2026-72529":[["http/cves/2026/CVE-2026-72529.yaml","TrueConf server - Remote Code Execution (passive)","critical"]],
 "CVE-2026-72788":[["http/cves/2026/CVE-2026-72788.yaml","SiYuan < 3.8.0 - Publish Service UI Layout Disclosure","medium"]],
 "CVE-2026-72867":[["http/cves/2026/CVE-2026-72867.yaml","Dokploy <= 0.29.12 - Authenticated RCE via Command Injection","critical"]],
 "CVE-2026-72898":[["http/cves/2026/CVE-2026-72898.yaml","Metabase - Unauthenticated SQL Injection","critical"]],
