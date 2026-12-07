@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-59972",
+ "first_seen": "2026-12-07T23:04:07Z",
+ "id": "GHSA-2756-j7rr-9464",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "unzipper",
+   "patched": "0.12.4",
+   "range": "<= 0.12.3"
+  }
+ ],
+ "published": "2026-12-07T22:12:24Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-07T23:03:09Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "accaa0644f14b9955e5513007e8142bd332edd80c677d02140c2ae801ecc1310",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "unzipper: Zip Slip Arbitrary File Write via Sibling-Prefix Path Validation Bypass",
+ "type": "ghsa",
+ "updated": "2026-12-07T22:12:28Z",
+ "withdrawn": false
+}

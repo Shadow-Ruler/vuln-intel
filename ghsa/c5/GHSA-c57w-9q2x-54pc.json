@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-77284",
+ "first_seen": "2026-12-07T23:04:07Z",
+ "id": "GHSA-c57w-9q2x-54pc",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "morgan",
+   "patched": "0.15.0",
+   "range": "<= 0.14.4"
+  }
+ ],
+ "published": "2026-12-07T22:55:38Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-07T23:03:09Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "accaa0644f14b9955e5513007e8142bd332edd80c677d02140c2ae801ecc1310",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Morgan: Path traversal via attacker-controlled filenames and URLs from a package index",
+ "type": "ghsa",
+ "updated": "2026-12-07T22:55:40Z",
+ "withdrawn": false
+}

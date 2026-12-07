@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-85281",
+ "first_seen": "2026-12-07T23:04:07Z",
+ "id": "GHSA-5r4m-2pw8-7gvw",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "express-restify-mongoose",
+   "patched": "9.0.13",
+   "range": "< 9.0.13"
+  }
+ ],
+ "published": "2026-12-07T22:58:45Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-07T23:03:09Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "accaa0644f14b9955e5513007e8142bd332edd80c677d02140c2ae801ecc1310",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "express-restify-mongoose: NoSQL injection via unfiltered $where/$function/$accumulator in user-supplied query parameter",
+ "type": "ghsa",
+ "updated": "2026-12-07T22:58:48Z",
+ "withdrawn": false
+}

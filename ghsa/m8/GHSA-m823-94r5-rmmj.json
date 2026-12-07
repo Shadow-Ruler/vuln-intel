@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-97379",
+ "first_seen": "2026-12-07T23:04:07Z",
+ "id": "GHSA-m823-94r5-rmmj",
+ "packages": [
+  {
+   "ecosystem": "rubygems",
+   "name": "dragonfly",
+   "patched": "1.4.2",
+   "range": "< 1.4.2"
+  }
+ ],
+ "published": "2026-12-07T23:00:49Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-07T23:03:09Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "accaa0644f14b9955e5513007e8142bd332edd80c677d02140c2ae801ecc1310",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Dragonfly: Content-Disposition CRLF Header Injection",
+ "type": "ghsa",
+ "updated": "2026-12-07T23:00:58Z",
+ "withdrawn": false
+}

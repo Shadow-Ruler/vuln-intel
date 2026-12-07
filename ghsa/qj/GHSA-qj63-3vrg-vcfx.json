@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-62373",
+ "first_seen": "2026-12-07T23:04:07Z",
+ "id": "GHSA-qj63-3vrg-vcfx",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "org.openidentityplatform.opendj:opendj-server-legacy",
+   "patched": "5.1.2",
+   "range": "<= 5.1.1"
+  }
+ ],
+ "published": "2026-12-07T22:41:25Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-07T23:03:09Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "accaa0644f14b9955e5513007e8142bd332edd80c677d02140c2ae801ecc1310",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "OpenDJ: OpenAM JMX MBean-argument deserialization without a serial filter",
+ "type": "ghsa",
+ "updated": "2026-12-07T22:41:28Z",
+ "withdrawn": false
+}

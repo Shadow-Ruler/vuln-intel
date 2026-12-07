@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-63008",
+ "first_seen": "2026-12-07T23:04:07Z",
+ "id": "GHSA-9cxw-hp3c-637x",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "kimai/kimai",
+   "patched": "2.60.0",
+   "range": "<= 2.59.0"
+  }
+ ],
+ "published": "2026-12-07T22:55:11Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-07T23:03:09Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "accaa0644f14b9955e5513007e8142bd332edd80c677d02140c2ae801ecc1310",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Kimai: DQL Injection via unsanitized search term meta-field name in SearchHelper",
+ "type": "ghsa",
+ "updated": "2026-12-07T22:55:15Z",
+ "withdrawn": false
+}

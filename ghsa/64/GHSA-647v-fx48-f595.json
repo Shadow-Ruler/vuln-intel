@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-84991",
+ "first_seen": "2026-12-07T23:04:07Z",
+ "id": "GHSA-647v-fx48-f595",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "whatsapp-api-js",
+   "patched": "6.2.2",
+   "range": "<= 6.2.1"
+  }
+ ],
+ "published": "2026-12-07T22:59:37Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-07T23:03:09Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "accaa0644f14b9955e5513007e8142bd332edd80c677d02140c2ae801ecc1310",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "whatsapp-api-js: Pre-auth Unbounded Webhook Body Buffering DoS",
+ "type": "ghsa",
+ "updated": "2026-12-07T23:00:59Z",
+ "withdrawn": false
+}
