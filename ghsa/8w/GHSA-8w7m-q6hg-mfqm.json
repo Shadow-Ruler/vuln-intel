@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-115582",
+ "first_seen": "2026-12-08T19:00:37Z",
+ "id": "GHSA-8w7m-q6hg-mfqm",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/imgproxy/imgproxy",
+   "patched": "4.0.12",
+   "range": "<= 4.0.11"
+  }
+ ],
+ "published": "2026-12-08T18:20:05Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-08T18:59:39Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "2cf9c04843e1a33f8dfe27c90e49b91122e33972edea1583e5eb38bbcf9c8ad4",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "imgproxy source-address guard permits CGNAT addresses",
+ "type": "ghsa",
+ "updated": "2026-12-08T18:20:08Z",
+ "withdrawn": false
+}

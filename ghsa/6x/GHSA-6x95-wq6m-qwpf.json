@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-77576",
+ "first_seen": "2026-12-08T19:00:37Z",
+ "id": "GHSA-6x95-wq6m-qwpf",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "pygeoapi",
+   "patched": "0.23.5",
+   "range": ">= 0.23.0, < 0.23.5"
+  }
+ ],
+ "published": "2026-12-08T18:34:59Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-08T18:59:39Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "2cf9c04843e1a33f8dfe27c90e49b91122e33972edea1583e5eb38bbcf9c8ad4",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "pygeoapi: SQL Injection in OGRProvider via unescaped attribute filter values and item identifiers",
+ "type": "ghsa",
+ "updated": "2026-12-08T18:35:03Z",
+ "withdrawn": false
+}

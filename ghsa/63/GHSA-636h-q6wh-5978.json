@@ -1,0 +1,33 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-08T19:00:37Z",
+ "id": "GHSA-636h-q6wh-5978",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "@wbce-d9/api",
+   "patched": "12.6.1",
+   "range": "<= 12.6.0"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@wbce-d9/directus9",
+   "patched": "12.0.21",
+   "range": "<= 12.0.20"
+  }
+ ],
+ "published": "2026-12-08T18:10:03Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-08T18:59:39Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "2cf9c04843e1a33f8dfe27c90e49b91122e33972edea1583e5eb38bbcf9c8ad4",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "d9: Directus' insufficient permission checks can enable unauthenticated users to manually trigger Flows",
+ "type": "ghsa",
+ "updated": "2026-12-08T18:10:06Z",
+ "withdrawn": false
+}

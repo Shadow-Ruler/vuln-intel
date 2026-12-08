@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-28501",
+ "first_seen": "2026-12-08T19:00:37Z",
+ "id": "GHSA-pv87-r9qf-x56p",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "wwbn/avideo",
+   "patched": "24.0",
+   "range": "< 24.0"
+  }
+ ],
+ "published": "2026-03-02T20:49:43Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-08T18:59:39Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "2cf9c04843e1a33f8dfe27c90e49b91122e33972edea1583e5eb38bbcf9c8ad4",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "AVideo has Unauthenticated SQL Injection via JSON Request Bypass in objects/videos.json.php",
+ "type": "ghsa",
+ "updated": "2026-12-08T18:42:44Z",
+ "withdrawn": false
+}
