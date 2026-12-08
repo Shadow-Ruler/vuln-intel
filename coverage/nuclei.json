@@ -4309,6 +4309,7 @@
 "CVE-2026-130353":[["http/cves/2026/CVE-2026-130353.yaml","phpMyFAQ <= 4.1.11 - Email Disclosure","medium"]],
 "CVE-2026-1306":[["http/cves/2026/CVE-2026-1306.yaml","WordPress midi-Synth <= 1.1.0 - Unauthenticated Arbitrary File Upload","critical"]],
 "CVE-2026-130765":[["http/cves/2026/CVE-2026-130765.yaml","Obot <= 0.26.3 - Open Redirect via Tab Character in Sign-out Redirect","medium"]],
+"CVE-2026-130789":[["http/cves/2026/CVE-2026-130789.yaml","Semantic MediaWiki 7.3.0 < 7.4.0 - Missing Authorization","medium"]],
 "CVE-2026-130841":[["http/cves/2026/CVE-2026-130841.yaml","ioBroker.lovelace < 7.0.0 - Path Traversal","high"]],
 "CVE-2026-1314":[["http/cves/2026/CVE-2026-1314.yaml","WordPress 3D FlipBook <= 1.16.17 - Information Disclosure","medium"]],
 "CVE-2026-13147":[["http/cves/2026/CVE-2026-13147.yaml","WordPress Kirki < 6.0.12 - Server-Side Request Forgery","high"]],
