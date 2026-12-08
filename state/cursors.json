@@ -4,15 +4,15 @@
   "sha256": "413971752c2fd9535480b630cfce63639ce39855ec163f1f1acf87ac2dbc86fb"
  },
  "amazon-linux": {
-  "etag": "\"4d45d8cca3d1f4de6e4851d25416fbbe\"",
-  "sha256": "467b1390b22d2fdc16593f9008f7dac79b6eeee3b2465ca954cd1736a5de53f6"
+  "etag": "\"cc2444fb8f0deb087e72a461198d2ea0\"",
+  "sha256": "59c028674e1b25ba68e28779ecb8ae6c99918c27390780e6f595b4a314cb592f"
  },
  "archlinux": {
-  "sha256": "17ba2baefe9750a1b6e90315b3f7e9504d2bf518c99acd8fe90725e3137376e4"
+  "sha256": "aa8310dcc192e508a91d78550f27adb080fef0b116e4233c8f7c6f0216029a76"
  },
  "bleepingcomputer": {
-  "etag": "e7c1005add272e50afe1ee9b87bc724c",
-  "sha256": "376806b076321cce61ea3faf23ae363d41179baa3e3667b0f17259a6a8c39f0a"
+  "etag": "6430d87a6737c1e15fca2ee5a5c029f0",
+  "sha256": "2bdd9b024c5aa2def4779722e952d8afd044be55c2280ec12d7ce03062278383"
  },
  "cert-fr": {
   "etag": "\"b20d711c5c26cb21cf516c997aac6d1e\"",
@@ -31,7 +31,7 @@
   "sha256": "c1a84ce1dccbc4229d03ec5f8f5fc2206a00edd0354d8e94092d6dbd57f06bd5"
  },
  "cvelist": {
-  "fetch_time": "2026-12-08T04:40:44Z"
+  "fetch_time": "2026-12-08T05:39:06Z"
  },
  "debian": {
   "etag": "\"3ff7-6621390c3924e;6621404e7dfe8",
@@ -5732,13 +5732,13 @@
   "sha256": "e27341e4e5503423b9bbddf8a6761dd0bb4b17fde517cb4f7f8daa8ab615d233"
  },
  "hn-cve": {
-  "sha256": "7ff956edb2f23316abccf529844ac69a15778ca77089cf45d501aa0b952e14f0"
+  "sha256": "ed3c1d3c2df10d7c9a37d86b55f2d6b6cc785c8e5448681540ddc6c739347d86"
  },
  "hn-rce": {
-  "sha256": "f48097df80248a45b0e7b47f32d32f5405920b42513c12ec7bab8510520aae81"
+  "sha256": "05ec047349be84ea3be36284baa2a2e41978fb80852f302b7a5f7900ecab5b7a"
  },
  "hn-vuln": {
-  "sha256": "349fd0542744e354d3ce3ef9caff1b71e5d2f252174789ced56a9e19504ae995"
+  "sha256": "3592d3acda19ddbdd9f74d37fa5bb63cbb28c4ab2ad1f504646581f6aa13ce90"
  },
  "kev": {
   "etag": "W/\"d7ba5987972e338782afdc791d7ea314f7b334d7c506dc129e857b6768a71450\"",
@@ -5792,7 +5792,7 @@
   "sha256": "eb7094be56b9ea33ba254be1a9990e0dc6bbe502fe9fef82cc1985fe2518dbe0"
  },
  "thehackernews": {
-  "sha256": "eb541152379a622ae67bc6dc56c19b5e971eaac31f61e4248ce86c2b15483df6"
+  "sha256": "9295285ebe5f1f9dcfaad99ba80744366f9bce08162b329b328c9da5204463fb"
  },
  "ubuntu": {
   "sha256": "201f0fe0f8744bc00ea6f6b1df48bda66d4d64fe6bd1eae5f1dc72792cf449d3"
@@ -5809,6 +5809,6 @@
   "sha256": "174e8376026df57f7da8cca6f60a810ed45076fd31c3757542905fb00aa39677"
  },
  "zdi": {
-  "sha256": "bd584af438239dab6d10d0fbb819afa0f38f977a1b1b45cd6b0ee8b6021705bd"
+  "sha256": "585cbc527855a2b6610af6befef75791058a64bcd6b91caa03ac798062a6419d"
  }
 }
