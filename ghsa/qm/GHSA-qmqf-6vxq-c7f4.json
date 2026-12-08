@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-08T17:06:23Z",
+ "id": "GHSA-qmqf-6vxq-c7f4",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "@wbce-d9/api",
+   "patched": "12.6.0",
+   "range": "<= 12.5.11"
+  }
+ ],
+ "published": "2026-12-08T16:41:59Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-08T17:05:30Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "1cad092a8cbcc7fb4e6599b9487f0fcf99ef689f7c62c4310c89c878a120e21b",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "d9: Unauthenticated open redirect via unvalidated SAML `RelayState` in the ACS endpoint",
+ "type": "ghsa",
+ "updated": "2026-12-08T16:42:02Z",
+ "withdrawn": false
+}

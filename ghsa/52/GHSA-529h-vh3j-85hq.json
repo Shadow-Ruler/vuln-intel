@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-46636",
+ "first_seen": "2026-12-08T17:06:23Z",
+ "id": "GHSA-529h-vh3j-85hq",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "twig/twig",
+   "patched": "3.27.0",
+   "range": "<= 3.26.0"
+  }
+ ],
+ "published": "2026-07-01T18:55:49Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-08T17:05:30Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "1cad092a8cbcc7fb4e6599b9487f0fcf99ef689f7c62c4310c89c878a120e21b",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Twig: Sandbox filter, tag and function allow-list bypass when sandbox state changes between renders for a cached `Template`",
+ "type": "ghsa",
+ "updated": "2026-12-08T16:52:27Z",
+ "withdrawn": false
+}

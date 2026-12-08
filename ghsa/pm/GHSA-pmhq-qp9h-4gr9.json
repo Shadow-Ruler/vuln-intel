@@ -1,0 +1,39 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-08T17:06:23Z",
+ "id": "GHSA-pmhq-qp9h-4gr9",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "@wbce-d9/utils",
+   "patched": "10.0.4",
+   "range": "<= 10.0.3"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@wbce-d9/api",
+   "patched": "12.6.0",
+   "range": "<= 12.5.11"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@wbce-d9/directus9",
+   "patched": "12.0.20",
+   "range": "<= 12.0.19"
+  }
+ ],
+ "published": "2026-12-08T16:48:32Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-08T17:05:30Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "1cad092a8cbcc7fb4e6599b9487f0fcf99ef689f7c62c4310c89c878a120e21b",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "d9: Directus incorrectly handles `_in` filter",
+ "type": "ghsa",
+ "updated": "2026-12-08T16:48:35Z",
+ "withdrawn": false
+}
