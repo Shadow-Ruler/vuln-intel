@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-119179",
+ "first_seen": "2026-12-08T23:45:25Z",
+ "id": "GHSA-77w5-j825-v4qm",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "mongodb",
+   "patched": "6.22.0",
+   "range": ">= 6.11.0, < 6.22.0"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "mongodb",
+   "patched": "7.8.0",
+   "range": ">= 7.0.0, < 7.8.0"
+  }
+ ],
+ "published": "2026-12-08T23:19:11Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-08T23:44:32Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "e2badaadcce52c9601fca69cd405f5ec2be0605ae3d83e24d7b3618e1b8e7787",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "MongoDB Node.js driver timeout can expose other users\u2019 database replies",
+ "type": "ghsa",
+ "updated": "2026-12-08T23:19:15Z",
+ "withdrawn": false
+}

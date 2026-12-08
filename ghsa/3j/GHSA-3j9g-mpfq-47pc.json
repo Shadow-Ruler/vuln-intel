@@ -1,0 +1,33 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-08T23:45:25Z",
+ "id": "GHSA-3j9g-mpfq-47pc",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "@wbce-d9/api",
+   "patched": "12.6.1",
+   "range": "< 12.6.1"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@wbce-d9/directus9",
+   "patched": "12.0.21",
+   "range": "< 12.0.21"
+  }
+ ],
+ "published": "2026-12-08T23:00:10Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-08T23:44:32Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "e2badaadcce52c9601fca69cd405f5ec2be0605ae3d83e24d7b3618e1b8e7787",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "d9 exposes sensitive hash fields in item revision history",
+ "type": "ghsa",
+ "updated": "2026-12-08T23:00:13Z",
+ "withdrawn": false
+}

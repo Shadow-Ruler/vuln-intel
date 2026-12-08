@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-47156",
+ "first_seen": "2026-12-08T23:45:25Z",
+ "id": "GHSA-c2xg-qjqw-2v98",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "mantisbt/mantisbt",
+   "patched": "2.29.0",
+   "range": ">= 2.3.0, <= 2.28.4"
+  }
+ ],
+ "published": "2026-07-15T16:45:22Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-08T23:44:32Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "e2badaadcce52c9601fca69cd405f5ec2be0605ae3d83e24d7b3618e1b8e7787",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "MantisBT: SOAP API Authentication Bypass with Privilege Escalation to Administrator",
+ "type": "ghsa",
+ "updated": "2026-12-08T23:37:08Z",
+ "withdrawn": false
+}

@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-126837",
+ "first_seen": "2026-12-08T23:45:25Z",
+ "id": "GHSA-qmhq-mh7j-xr7c",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "mongodb",
+   "patched": "7.8.0",
+   "range": ">= 3.3.3, < 7.8.0"
+  }
+ ],
+ "published": "2026-12-08T23:20:41Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-08T23:44:32Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "e2badaadcce52c9601fca69cd405f5ec2be0605ae3d83e24d7b3618e1b8e7787",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain",
+ "type": "ghsa",
+ "updated": "2026-12-08T23:20:45Z",
+ "withdrawn": false
+}
