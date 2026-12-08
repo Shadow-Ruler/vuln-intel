@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-64849",
+ "first_seen": "2026-12-08T16:09:19Z",
+ "id": "GHSA-7gwp-5pfp-969j",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "mlflow",
+   "patched": "3.15.0",
+   "range": ">= 3.10.0, < 3.15.0"
+  }
+ ],
+ "published": "2026-08-17T21:58:51Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-08T16:08:28Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "aeb401c55f89bf764622d0c1a6d0e4e3150fb3ff533d206aec777a8806f72ac5",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "MLflow: Unauthenticated full-read SSRF in webhook delivery: _validate_webhook_url bypassed via unvalidated HTTP redirects (and DNS rebinding)",
+ "type": "ghsa",
+ "updated": "2026-12-08T15:42:59Z",
+ "withdrawn": false
+}

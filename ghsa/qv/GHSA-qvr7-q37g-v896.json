@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-08T16:09:19Z",
+ "id": "GHSA-qvr7-q37g-v896",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "@wbce-d9/api",
+   "patched": "12.5.11",
+   "range": "<= 12.5.10"
+  }
+ ],
+ "published": "2026-12-08T16:04:06Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-08T16:08:28Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "aeb401c55f89bf764622d0c1a6d0e4e3150fb3ff533d206aec777a8806f72ac5",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "d9: Directus Has a Missing Cross-Origin Opener Policy",
+ "type": "ghsa",
+ "updated": "2026-12-08T16:04:09Z",
+ "withdrawn": false
+}
