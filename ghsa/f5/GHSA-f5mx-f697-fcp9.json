@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-110781",
+ "first_seen": "2026-12-08T20:54:46Z",
+ "id": "GHSA-f5mx-f697-fcp9",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "esphome",
+   "patched": "2026.7.3",
+   "range": "< 2026.7.3"
+  }
+ ],
+ "published": "2026-12-08T20:34:22Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-08T20:53:47Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "088fd0e2855fdbc4217cb09512920d07cc78db8b15dc4953a84e8d678785afa4",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "ESPHome: XSS via malformed SSID in the captive portal",
+ "type": "ghsa",
+ "updated": "2026-12-08T20:34:25Z",
+ "withdrawn": false
+}

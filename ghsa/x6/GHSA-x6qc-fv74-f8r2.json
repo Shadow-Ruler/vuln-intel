@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-137007",
+ "first_seen": "2026-12-08T20:54:46Z",
+ "id": "GHSA-x6qc-fv74-f8r2",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "django-cms",
+   "patched": "5.0.10",
+   "range": "< 5.0.10"
+  },
+  {
+   "ecosystem": "pip",
+   "name": "django-cms",
+   "patched": "5.1.1",
+   "range": ">= 5.1.0, < 5.1.1"
+  }
+ ],
+ "published": "2026-12-08T20:24:29Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-08T20:53:47Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "088fd0e2855fdbc4217cb09512920d07cc78db8b15dc4953a84e8d678785afa4",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "django CMS: Paste-a-copy IDOR discloses unauthorized plugin content",
+ "type": "ghsa",
+ "updated": "2026-12-08T20:24:32Z",
+ "withdrawn": false
+}
