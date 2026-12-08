@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-97388",
+ "first_seen": "2026-12-08T21:51:49Z",
+ "id": "GHSA-68x5-h4fj-7x4j",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "sylius/paypal-plugin",
+   "patched": "1.7.9",
+   "range": "< 1.7.9"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "sylius/paypal-plugin",
+   "patched": "2.0.11",
+   "range": ">= 2.0.0, < 2.0.11"
+  }
+ ],
+ "published": "2026-12-08T21:19:35Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-08T21:50:44Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "db09cb731d9a5616e6eb8376158035dcaea9e246d0320168e228d7f7c803571f",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Syliud PayPal Plugin: Access token leak and SSRF via unauthenticated PayPal refund webhook",
+ "type": "ghsa",
+ "updated": "2026-12-08T21:19:39Z",
+ "withdrawn": false
+}

@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-102355",
+ "first_seen": "2026-12-08T21:51:49Z",
+ "id": "GHSA-2cjj-h43h-m6xj",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "@phala/dcap-qvl",
+   "patched": "0.5.3",
+   "range": "<= 0.5.2"
+  }
+ ],
+ "published": "2026-12-08T21:19:00Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-08T21:50:44Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "db09cb731d9a5616e6eb8376158035dcaea9e246d0320168e228d7f7c803571f",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "dcap-qvl: Unauthenticated CRL handling in the JavaScript verifier allows DCAP certificate-revocation bypass",
+ "type": "ghsa",
+ "updated": "2026-12-08T21:19:03Z",
+ "withdrawn": false
+}

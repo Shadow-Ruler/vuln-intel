@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-67534",
+ "first_seen": "2026-12-08T21:51:49Z",
+ "id": "GHSA-h8wf-g76c-wjwg",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "frontmcp",
+   "patched": "1.5.7",
+   "range": "<= 1.5.6"
+  }
+ ],
+ "published": "2026-12-08T21:16:40Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-08T21:50:44Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "db09cb731d9a5616e6eb8376158035dcaea9e246d0320168e228d7f7c803571f",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "frontmcp install writes outside ~/.frontmcp via manifest name path traversal",
+ "type": "ghsa",
+ "updated": "2026-12-08T21:16:44Z",
+ "withdrawn": false
+}

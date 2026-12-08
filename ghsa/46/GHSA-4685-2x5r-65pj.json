@@ -1,0 +1,45 @@
+{
+ "cve": "CVE-2024-3250",
+ "first_seen": "2026-12-08T21:51:49Z",
+ "id": "GHSA-4685-2x5r-65pj",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/canonical/pebble",
+   "patched": "1.4.2",
+   "range": ">= 1.2.0, < 1.4.1"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/canonical/pebble",
+   "patched": "1.10.2",
+   "range": ">= 1.8.0, < 1.10.1"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/canonical/pebble",
+   "patched": "1.1.1",
+   "range": "< 1.1.1"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/canonical/pebble",
+   "patched": "1.7.4",
+   "range": ">= 1.5.0, < 1.7.4"
+  }
+ ],
+ "published": "2024-04-05T15:03:03Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-08T21:50:44Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "db09cb731d9a5616e6eb8376158035dcaea9e246d0320168e228d7f7c803571f",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Pebble service manager's file pull API allows access by any user",
+ "type": "ghsa",
+ "updated": "2026-12-08T20:55:08Z",
+ "withdrawn": false
+}

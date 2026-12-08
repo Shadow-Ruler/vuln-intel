@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-64673",
+ "first_seen": "2026-12-08T21:51:49Z",
+ "id": "GHSA-qchr-fph4-5x9f",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/gruntwork-io/terragrunt",
+   "patched": "1.1.1",
+   "range": "< 1.1.1"
+  }
+ ],
+ "published": "2026-12-08T21:17:40Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-08T21:50:44Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "db09cb731d9a5616e6eb8376158035dcaea9e246d0320168e228d7f7c803571f",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Terragrunt: Engine ZIP archive extraction has no size or file-count limits, enabling decompression bomb DoS",
+ "type": "ghsa",
+ "updated": "2026-12-08T21:17:42Z",
+ "withdrawn": false
+}

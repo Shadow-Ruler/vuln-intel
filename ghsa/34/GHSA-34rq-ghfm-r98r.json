@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-104205",
+ "first_seen": "2026-12-08T21:51:49Z",
+ "id": "GHSA-34rq-ghfm-r98r",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "html-minifier-next",
+   "patched": "7.5.2",
+   "range": ">= 4.6.0, < 7.5.2"
+  }
+ ],
+ "published": "2026-12-08T21:16:09Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-08T21:50:44Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "db09cb731d9a5616e6eb8376158035dcaea9e246d0320168e228d7f7c803571f",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "HTML Minifier Next: JSON script minification decodes `\\u003C` escapes, allowing payload breakout from `<script>`",
+ "type": "ghsa",
+ "updated": "2026-12-08T21:16:12Z",
+ "withdrawn": false
+}
