@@ -3086,6 +3086,7 @@
 "CVE-2025-69516":[["modules/exploits/linux/http/tacticalrmm_ssti_rce_cve_2025_69516.rb","Tactical RMM Jinja2 SSTI Remote Code Execution","exploit, rank 600"]],
 "CVE-2025-71243":[["modules/exploits/multi/http/spip_saisies_rce.rb","SPIP Saisies Plugin Unauthenticated RCE","exploit, rank 600"]],
 "CVE-2025-7441":[["modules/exploits/multi/http/wp_plugin_story_chef_file_upload.rb","WordPress StoryChief Plugin Unauthenticated RCE","exploit, rank 600"]],
+"CVE-2025-8110":[["modules/exploits/multi/http/gogs_git_symlink_rce.rb","Gogs Git Repository Symlink .git/config Overwrite RCE (CVE-2025-8110)","exploit, rank 600"]],
 "CVE-2025-8489":[["modules/exploits/multi/http/wp_king_addons_privilege_escalation.rb","WordPress King Addons for Elementor Unauthenticated Privilege Escalation to RCE","exploit, rank 600"]],
 "CVE-2025-8518":[["modules/exploits/multi/http/vvveb_auth_rce_cve_2025_8518.rb","Remote Code Execution Vulnerability in Vvveb","exploit, rank 600"]],
 "CVE-2025-8943":[["modules/exploits/multi/http/flowise_custommcp_rce.rb","Flowise Custom MCP Remote Code Execution","exploit, rank 600"]],
