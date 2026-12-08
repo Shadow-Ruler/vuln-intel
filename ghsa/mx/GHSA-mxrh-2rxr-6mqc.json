@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-84362",
+ "first_seen": "2026-12-08T19:57:46Z",
+ "id": "GHSA-mxrh-2rxr-6mqc",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "gogs.io/gogs",
+   "patched": "0.14.4",
+   "range": "<= 0.14.3"
+  }
+ ],
+ "published": "2026-12-08T19:26:05Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-08T19:56:48Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "8b493f2ace7f0ec54b7a7d0bea4c178f500747f7a3db8106511e0783f2779719",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Gogs repository API revision argument injection exposes internal details to logs",
+ "type": "ghsa",
+ "updated": "2026-12-08T19:26:08Z",
+ "withdrawn": false
+}

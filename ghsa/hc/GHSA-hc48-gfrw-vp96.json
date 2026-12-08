@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-86006",
+ "first_seen": "2026-12-08T19:57:46Z",
+ "id": "GHSA-hc48-gfrw-vp96",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "com.ctrip.framework.apollo:apollo",
+   "patched": "3.0.0",
+   "range": "< 3.0.0"
+  }
+ ],
+ "published": "2026-12-08T19:16:41Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-08T19:56:48Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "8b493f2ace7f0ec54b7a7d0bea4c178f500747f7a3db8106511e0783f2779719",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Apollo ConfigService v1 /notifications endpoint outside ClientAuthenticationFilter allows unauthenticated change-detection oracl",
+ "type": "ghsa",
+ "updated": "2026-12-08T19:16:46Z",
+ "withdrawn": false
+}
