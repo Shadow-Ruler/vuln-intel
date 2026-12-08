@@ -14705,6 +14705,15 @@
   "ransomware": "Unknown",
   "vendor": "Microsoft"
  },
+ "CVE-2026-145693": {
+  "date_added": "2026-12-07",
+  "due_date": "2026-12-10",
+  "first_seen": "2026-12-08T04:45:40Z",
+  "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+  "product": "Exchange Server",
+  "ransomware": "Unknown",
+  "vendor": "Microsoft"
+ },
  "CVE-2026-15409": {
   "date_added": "2026-07-14",
   "due_date": "2026-07-17",
