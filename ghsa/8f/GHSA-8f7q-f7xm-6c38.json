@@ -1,0 +1,33 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-08T18:04:30Z",
+ "id": "GHSA-8f7q-f7xm-6c38",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "@wbce-d9/api",
+   "patched": "12.6.1",
+   "range": "<= 12.6.0"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@wbce-d9/directus9",
+   "patched": "12.0.21",
+   "range": "<= 12.0.20"
+  }
+ ],
+ "published": "2026-12-08T17:54:48Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-08T18:02:24Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "0c7b9c771f6d21b95bd14fcec65ead192a6dc1a1802d921e1f07bcb43fa28525",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "d9: Directus Has Improper Permission Handling on Deleted Fields",
+ "type": "ghsa",
+ "updated": "2026-12-08T17:54:51Z",
+ "withdrawn": false
+}

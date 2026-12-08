@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-115761",
+ "first_seen": "2026-12-08T18:04:30Z",
+ "id": "GHSA-hcvx-6gpv-2x44",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/gruntwork-io/terragrunt",
+   "patched": "1.1.2",
+   "range": "<= 1.1.1"
+  }
+ ],
+ "published": "2026-12-08T17:15:57Z",
+ "severity": "low",
+ "src": {
+  "fetched_at": "2026-12-08T18:02:24Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "0c7b9c771f6d21b95bd14fcec65ead192a6dc1a1802d921e1f07bcb43fa28525",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Terragrunt: Provider-cache server /downloads route bypasses bearer-token auth and injects registry credentials into attacker-directed requests (confused deputy / SSRF)",
+ "type": "ghsa",
+ "updated": "2026-12-08T17:16:01Z",
+ "withdrawn": false
+}
