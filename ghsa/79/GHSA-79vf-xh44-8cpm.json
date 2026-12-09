@@ -1,0 +1,33 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-09T00:42:46Z",
+ "id": "GHSA-79vf-xh44-8cpm",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "django-cms",
+   "patched": "5.0.12",
+   "range": ">= 5.0.0a1, < 5.0.12"
+  },
+  {
+   "ecosystem": "pip",
+   "name": "django-cms",
+   "patched": "5.1.3",
+   "range": ">= 5.1.0.dev1, < 5.1.3"
+  }
+ ],
+ "published": "2026-12-09T00:34:22Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-09T00:41:40Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "77ed879bbe8418a6edf604f27bfbd7ae3e62d0503af264da14877dcd4a493fb2",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "django CMS allows staff users to disclose restricted plugin content via an unscoped parent lookup",
+ "type": "ghsa",
+ "updated": "2026-12-09T00:34:28Z",
+ "withdrawn": false
+}
