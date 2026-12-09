@@ -1,0 +1,33 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-09T23:30:51Z",
+ "id": "GHSA-7w35-v7pm-5hfg",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "@wbce-d9/api",
+   "patched": "12.7.3",
+   "range": "<= 12.7.2"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@wbce-d9/directus9",
+   "patched": "12.0.25",
+   "range": "<= 12.0.24"
+  }
+ ],
+ "published": "2026-12-09T22:46:11Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-09T23:29:56Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "55904cddb95443a5be8e5283dddcbef8a8b8e8a16c60352a5fb5efd39dfbc676",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "d9: Directus Has GraphQL Alias Amplification Denial of Service Due to Missing Query Cost/Complexity Limits",
+ "type": "ghsa",
+ "updated": "2026-12-09T22:46:13Z",
+ "withdrawn": false
+}

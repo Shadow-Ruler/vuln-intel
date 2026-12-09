@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-129311",
+ "first_seen": "2026-12-09T23:30:51Z",
+ "id": "GHSA-7h2h-f5h3-mjg5",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "@enclave-vm/core",
+   "patched": "2.19.0",
+   "range": "<= 2.18.0"
+  }
+ ],
+ "published": "2026-12-09T22:54:18Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-09T23:29:56Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "55904cddb95443a5be8e5283dddcbef8a8b8e8a16c60352a5fb5efd39dfbc676",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Enclave: Sandbox escape through host-realm functions behind the membrane in @enclave-vm/core",
+ "type": "ghsa",
+ "updated": "2026-12-09T22:54:21Z",
+ "withdrawn": false
+}

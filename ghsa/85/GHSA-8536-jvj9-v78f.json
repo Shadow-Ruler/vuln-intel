@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-104712",
+ "first_seen": "2026-12-09T23:30:51Z",
+ "id": "GHSA-8536-jvj9-v78f",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.struts:struts2-core",
+   "patched": "7.4.0",
+   "range": ">= 7.0.0, < 7.4.0"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.struts:struts2-core",
+   "patched": "6.12.0",
+   "range": ">= 2.5.14, < 6.12.0"
+  }
+ ],
+ "published": "2026-10-05T21:31:34Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-09T23:29:56Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "55904cddb95443a5be8e5283dddcbef8a8b8e8a16c60352a5fb5efd39dfbc676",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Apache Struts: Denial of service via response expansion during BigDecimal type conversion",
+ "type": "ghsa",
+ "updated": "2026-12-09T22:43:53Z",
+ "withdrawn": false
+}

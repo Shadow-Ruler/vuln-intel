@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-73632",
+ "first_seen": "2026-12-09T23:30:51Z",
+ "id": "GHSA-87hf-473v-8h9c",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.struts:struts2-json-plugin",
+   "patched": "7.3.0",
+   "range": ">= 7.2.1, < 7.3.0"
+  }
+ ],
+ "published": "2026-08-15T12:30:19Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-09T23:29:56Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "55904cddb95443a5be8e5283dddcbef8a8b8e8a16c60352a5fb5efd39dfbc676",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Apache Struts: Information disclosure via shared serialization state in JSON plugin",
+ "type": "ghsa",
+ "updated": "2026-12-09T23:05:26Z",
+ "withdrawn": false
+}

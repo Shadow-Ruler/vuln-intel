@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-126195",
+ "first_seen": "2026-12-09T23:30:51Z",
+ "id": "GHSA-3pfc-79r8-p8r7",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "ray",
+   "patched": "2.57.0",
+   "range": "< 2.57.0"
+  }
+ ],
+ "published": "2026-12-09T22:53:03Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-09T23:29:56Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "55904cddb95443a5be8e5283dddcbef8a8b8e8a16c60352a5fb5efd39dfbc676",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Ray Data read_numpy deserialization of untrusted data via hardcoded allow_pickle=True",
+ "type": "ghsa",
+ "updated": "2026-12-09T22:53:05Z",
+ "withdrawn": false
+}

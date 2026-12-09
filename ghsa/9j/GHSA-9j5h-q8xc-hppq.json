@@ -1,0 +1,39 @@
+{
+ "cve": "CVE-2026-120708",
+ "first_seen": "2026-12-09T23:30:51Z",
+ "id": "GHSA-9j5h-q8xc-hppq",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "org.geoserver.community:gs-acl-plugin-accessmanager",
+   "patched": "3.0.2",
+   "range": ">= 3.0.0, <= 3.0.1"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.geoserver.acl.plugin:gs-acl-plugin-accessmanager",
+   "patched": "2.3.3",
+   "range": "<= 2.3.2"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.geoserver.acl.plugin:gs-acl-plugin-accessmanager",
+   "patched": "2.4.1",
+   "range": "= 2.4.0"
+  }
+ ],
+ "published": "2026-12-09T22:50:59Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-09T23:29:56Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "55904cddb95443a5be8e5283dddcbef8a8b8e8a16c60352a5fb5efd39dfbc676",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "GeoServer ACL Module Access Restriction Bypass via Spoofed Source IP",
+ "type": "ghsa",
+ "updated": "2026-12-09T22:51:02Z",
+ "withdrawn": false
+}

@@ -1,0 +1,39 @@
+{
+ "cve": "CVE-2026-129245",
+ "first_seen": "2026-12-09T23:30:51Z",
+ "id": "GHSA-hgm3-wq4h-8vvq",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "org.geoserver:gs-main",
+   "patched": "3.0.2",
+   "range": ">= 3.0.0, <= 3.0.1"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.geoserver:gs-main",
+   "patched": "2.28.6",
+   "range": ">= 2.28.0, <= 2.28.5"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.geoserver:gs-main",
+   "patched": "2.27.7",
+   "range": "<= 2.27.6"
+  }
+ ],
+ "published": "2026-12-09T23:01:05Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-09T23:29:56Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "55904cddb95443a5be8e5283dddcbef8a8b8e8a16c60352a5fb5efd39dfbc676",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "GeoServer: Unauthenticated remote command execution via WFS stored query chain",
+ "type": "ghsa",
+ "updated": "2026-12-09T23:01:11Z",
+ "withdrawn": false
+}

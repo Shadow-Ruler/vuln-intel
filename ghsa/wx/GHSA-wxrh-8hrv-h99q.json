@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-73634",
+ "first_seen": "2026-12-09T23:30:51Z",
+ "id": "GHSA-wxrh-8hrv-h99q",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.struts:struts2-core",
+   "patched": "7.3.0",
+   "range": ">= 7.0.0, < 7.3.0"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.struts:struts2-core",
+   "patched": "6.11.0",
+   "range": ">= 6.0.0, < 6.11.0"
+  }
+ ],
+ "published": "2026-08-15T12:30:20Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-09T23:29:56Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "55904cddb95443a5be8e5283dddcbef8a8b8e8a16c60352a5fb5efd39dfbc676",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Apache Struts: Denial of service via unbounded read of Content Security Policy violation report",
+ "type": "ghsa",
+ "updated": "2026-12-09T22:42:33Z",
+ "withdrawn": false
+}

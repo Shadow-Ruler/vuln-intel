@@ -1,0 +1,39 @@
+{
+ "cve": "CVE-2026-129242",
+ "first_seen": "2026-12-09T23:30:51Z",
+ "id": "GHSA-9wf2-fcgq-vxhq",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "org.geoserver.security:gs-sec-jdbc",
+   "patched": "3.0.2",
+   "range": ">= 3.0.0, <= 3.0.1"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.geoserver.security:gs-sec-jdbc",
+   "patched": "2.28.6",
+   "range": ">= 2.28.0, <= 2.28.5"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.geoserver.security:gs-sec-jdbc",
+   "patched": "2.27.7",
+   "range": "<= 2.27.6"
+  }
+ ],
+ "published": "2026-12-09T22:55:55Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-09T23:29:56Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "55904cddb95443a5be8e5283dddcbef8a8b8e8a16c60352a5fb5efd39dfbc676",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "GeoServer: Deserialization in JDBC user and role services allows administrator code execution",
+ "type": "ghsa",
+ "updated": "2026-12-09T22:55:59Z",
+ "withdrawn": false
+}

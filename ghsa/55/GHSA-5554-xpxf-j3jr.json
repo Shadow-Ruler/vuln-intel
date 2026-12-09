@@ -1,0 +1,45 @@
+{
+ "cve": "CVE-2026-142597",
+ "first_seen": "2026-12-09T23:30:51Z",
+ "id": "GHSA-5554-xpxf-j3jr",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "mongoose",
+   "patched": "",
+   "range": "<= 6.13.13"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "mongoose",
+   "patched": "7.8.14",
+   "range": ">= 7.0.0-rc0, < 7.8.14"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "mongoose",
+   "patched": "8.24.10",
+   "range": ">= 8.0.0-rc0, < 8.24.10"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "mongoose",
+   "patched": "9.12.2",
+   "range": ">= 9.0.0-rc0, < 9.12.2"
+  }
+ ],
+ "published": "2026-12-09T23:02:46Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-09T23:29:56Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "55904cddb95443a5be8e5283dddcbef8a8b8e8a16c60352a5fb5efd39dfbc676",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Mongoose: sanitizeProjection does not strip projection expressions, allowing field values to be read under other keys",
+ "type": "ghsa",
+ "updated": "2026-12-09T23:02:50Z",
+ "withdrawn": false
+}
