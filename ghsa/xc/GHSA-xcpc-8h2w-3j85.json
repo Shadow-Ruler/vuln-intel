@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-39244",
+ "first_seen": "2026-12-09T01:39:26Z",
+ "id": "GHSA-xcpc-8h2w-3j85",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "adm-zip",
+   "patched": "0.6.0",
+   "range": "< 0.6.0"
+  }
+ ],
+ "published": "2026-07-10T18:32:19Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-09T01:38:35Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "1f86cad8aceebfe6f5c35654311ff5a5e6dade095929e25e0f0fb685448d192f",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "adm-zip: Crafted ZIP file triggers 4GB memory allocation",
+ "type": "ghsa",
+ "updated": "2026-12-09T00:50:18Z",
+ "withdrawn": false
+}
