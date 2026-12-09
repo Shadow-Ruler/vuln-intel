@@ -55,12 +55,14 @@
   "status": "missing"
  },
  "CVE-2026-125700": {
+  "checked": "2026-12-09T15:53:59Z",
   "since": "2026-12-09T15:11:30Z",
-  "status": "pending"
+  "status": "missing"
  },
  "CVE-2026-125701": {
+  "checked": "2026-12-09T15:53:59Z",
   "since": "2026-12-09T15:11:30Z",
-  "status": "pending"
+  "status": "missing"
  },
  "CVE-2026-126961": {
   "checked": "2026-11-24T21:37:44Z",
