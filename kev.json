@@ -15890,7 +15890,7 @@
   "first_seen": "2026-11-21T16:20:06Z",
   "name": "Metabase SQL Injection Vulnerability",
   "product": "Metabase",
-  "ransomware": "Unknown",
+  "ransomware": "Known",
   "vendor": "Metabase"
  },
  "CVE-2026-73570": {
