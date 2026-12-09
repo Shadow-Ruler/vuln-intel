@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-145480",
+ "first_seen": "2026-12-09T18:46:19Z",
+ "id": "GHSA-jfwg-rxf3-p7r9",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/authorizerdev/authorizer",
+   "patched": "0.0.0-20260327055742-73679faa53cd",
+   "range": "< 0.0.0-20260327055742-73679faa53cd"
+  }
+ ],
+ "published": "2026-04-06T17:56:31Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-09T18:44:53Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "6721d0efe2f538a130b0708872524be2953d7cabaad0d727321141ff217f7c58",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Authorizer: CQL/N1QL Injection in Cassandra and Couchbase Backends via fmt.Sprintf String Interpolation",
+ "type": "ghsa",
+ "updated": "2026-12-09T18:27:04Z",
+ "withdrawn": false
+}

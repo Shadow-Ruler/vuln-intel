@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-146404",
+ "first_seen": "2026-12-09T18:46:19Z",
+ "id": "GHSA-x3f4-v83f-7wp2",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/authorizerdev/authorizer",
+   "patched": "0.0.0-20260329085140-6d9bef1aaba3",
+   "range": "< 0.0.0-20260329085140-6d9bef1aaba3"
+  }
+ ],
+ "published": "2026-04-06T17:59:27Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-09T18:44:53Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "6721d0efe2f538a130b0708872524be2953d7cabaad0d727321141ff217f7c58",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Authorizer: Password reset token theft and full auth token redirect via unvalidated redirect_uri",
+ "type": "ghsa",
+ "updated": "2026-12-09T18:27:45Z",
+ "withdrawn": false
+}
