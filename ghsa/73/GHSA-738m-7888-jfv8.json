@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-110801",
+ "first_seen": "2026-12-09T20:39:57Z",
+ "id": "GHSA-738m-7888-jfv8",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/zitadel/zitadel",
+   "patched": "1.80.0-v2.20.0.20260729035040-a17af0fe934f",
+   "range": ">= 1.80.0-v2.20.0.20250304110930-0c87a96e2c35, < 1.80.0-v2.20.0.20260729035040-a17af0fe934f"
+  }
+ ],
+ "published": "2026-12-09T19:50:36Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-09T20:38:55Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "2e8ffd029f74b659a5b8111ba4f1342b095c63fad307186985043cfc051f13ca",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "ZITADEL: Unauthenticated Account Pre-Hijacking via Forged External Identity Provider Callback in Login V1",
+ "type": "ghsa",
+ "updated": "2026-12-09T19:50:39Z",
+ "withdrawn": false
+}
