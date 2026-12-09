@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-113777",
+ "first_seen": "2026-12-09T22:33:55Z",
+ "id": "GHSA-h939-v5pf-p5xq",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "@saulx/utils",
+   "patched": "6.7.3",
+   "range": "<= 6.7.2"
+  }
+ ],
+ "published": "2026-12-09T22:21:07Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-09T22:32:55Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "a1c721d7de1ad75bcc35ab49c33e9a7e4d9fb8591b30a8130ba9cb295ef77a83",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Saulx Utils: Prototype pollution possible in deepMerge and deepMergeArrays",
+ "type": "ghsa",
+ "updated": "2026-12-09T22:21:10Z",
+ "withdrawn": false
+}

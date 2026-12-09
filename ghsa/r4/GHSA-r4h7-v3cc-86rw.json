@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-09T22:33:55Z",
+ "id": "GHSA-r4h7-v3cc-86rw",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "@wbce-d9/api",
+   "patched": "12.7.0",
+   "range": "<= 12.6.1"
+  }
+ ],
+ "published": "2026-12-09T22:20:40Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-09T22:32:55Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "a1c721d7de1ad75bcc35ab49c33e9a7e4d9fb8591b30a8130ba9cb295ef77a83",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "d9: Directus is vulnerable to sensitive data exposure as user data is not being redacted when logged",
+ "type": "ghsa",
+ "updated": "2026-12-09T22:20:43Z",
+ "withdrawn": false
+}

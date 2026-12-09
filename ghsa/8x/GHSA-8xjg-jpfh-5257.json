@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-95854",
+ "first_seen": "2026-12-09T22:33:55Z",
+ "id": "GHSA-8xjg-jpfh-5257",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "@circleci/mcp-server-circleci",
+   "patched": "0.18.0",
+   "range": "< 0.18.0"
+  }
+ ],
+ "published": "2026-12-09T22:25:44Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-09T22:32:55Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "a1c721d7de1ad75bcc35ab49c33e9a7e4d9fb8591b30a8130ba9cb295ef77a83",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "CircleCI MCP Server: Missing destructiveHint annotations on destructive MCP tools",
+ "type": "ghsa",
+ "updated": "2026-12-09T22:25:46Z",
+ "withdrawn": false
+}
