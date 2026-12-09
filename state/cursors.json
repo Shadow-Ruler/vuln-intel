@@ -8,11 +8,11 @@
   "sha256": "5a8022310fd20fd7467502fa6e18dfe3e5aee31a41de70cc15b1eec92d55581e"
  },
  "archlinux": {
-  "sha256": "79e3ff3a42d040a65a3ae4c825e6ad6966d94bb2278746683b8b71e38d7193d5"
+  "sha256": "8fda9b21f5b49796115480ef568784c65ea0b7487a3d7725d3e133b5ff38ebf7"
  },
  "bleepingcomputer": {
-  "etag": "283c1b3c12c41201871fbeb53fdf8180",
-  "sha256": "91606888f7343278a82af9609647fc4afe7950ee5cb117d7f3d4f3688aa6da4d"
+  "etag": "b3d526dbeb33da94f981423f226967b2",
+  "sha256": "e694c86a7adbd609b9b617eb1acaf22f93c1716b9d89445640a0f52155cec8cd"
  },
  "cert-fr": {
   "etag": "\"66f97dfebd8585555718353d87cef317\"",
@@ -31,7 +31,7 @@
   "sha256": "fdd5200dda16aad5d107992adc630b02f5d7c708673ab4fcf80781f172e50b25"
  },
  "cvelist": {
-  "fetch_time": "2026-12-09T05:22:47Z"
+  "fetch_time": "2026-12-09T06:01:35Z"
  },
  "debian": {
   "etag": "\"3fec-662245456123d;662249f87ee32",
@@ -7145,13 +7145,13 @@
   "sha256": "1f86cad8aceebfe6f5c35654311ff5a5e6dade095929e25e0f0fb685448d192f"
  },
  "hn-cve": {
-  "sha256": "baad31bf53c71c561bc128d47adbe0411d59ebb9d2eabdbcd7fd8bb308c85892"
+  "sha256": "c1eecc1b01adff9986ca5fbdba22be236aa164f21ce152c91b3f422a43cc464b"
  },
  "hn-rce": {
-  "sha256": "d0efcf7ee6ee99bc6079f26341ff88e5241155c1c775d872ed6c01860df1402b"
+  "sha256": "d9420a795757f5a2d2a323eeac26c493ad3a282433bf2d4e8953e46ff118f4ba"
  },
  "hn-vuln": {
-  "sha256": "52985a8f695cbed8ff177903d7d66b65833b35e221fe82fc2f2794337bc4ddc0"
+  "sha256": "53d06bfb5da791946cc414eff896c8c3196a360b305675fca17c270e61650169"
  },
  "kev": {
   "etag": "W/\"ce1269986adc10acb6c13a6aeab6fab18fda8287ba7dcb892ba0431ab9fdab9f\"",
@@ -7178,8 +7178,8 @@
   "sha256": "396bf8e39bff95d228d905ef99dcf85c5bfe3b703e8746c0dcdc685bfc2c90da"
  },
  "oss-security": {
-  "etag": "\"3bbb-662245ebccfd7\"",
-  "sha256": "7b6a8040946dcd79b42bb0dc468521c8581e8289ae0ca69f624b11de1a3dc1a2"
+  "etag": "\"3eaa-6622d6172176a\"",
+  "sha256": "0413383194a3329463899f5bba02c8a23d3b14f32f00ac126a9651c464cb5e0d"
  },
  "paloalto": {
   "etag": "W/\"2124-i1hhNXIhzzfHCBRijhsoD3zymAU\"",
@@ -7222,6 +7222,6 @@
   "sha256": "b243f5444b7749b53bfb0a7721272577c2c8c7e515405114bba520a0e160387c"
  },
  "zdi": {
-  "sha256": "7e9c6e52499c17ff79ac09b686f37a7265e4722c640597300fa78752f5a53022"
+  "sha256": "35a64ee04d0afcaa147342f49b23a24c2917425e48a67da05d1375751785ff0b"
  }
 }
