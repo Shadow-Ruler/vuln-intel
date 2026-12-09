@@ -1,4 +1,6 @@
 {
+"CVE-2001-0747":{"kinds":["exploitdb"],"day":"2026-12-09","first_exploit":true},
+"CVE-2004-1455":{"kinds":["exploitdb"],"day":"2026-12-09","first_exploit":true},
 "CVE-2005-1921":{"kinds":["nuclei"],"day":"2026-12-08"},
 "CVE-2017-7529":{"kinds":["nuclei"],"day":"2026-12-07"},
 "CVE-2018-14667":{"kinds":["nuclei"],"day":"2026-12-02"},
@@ -26,6 +28,7 @@
 "CVE-2023-6600":{"kinds":["nuclei"],"day":"2026-11-30"},
 "CVE-2023-6961":{"kinds":["nuclei"],"day":"2026-12-02"},
 "CVE-2024-10781":{"kinds":["nuclei"],"day":"2026-11-30"},
+"CVE-2024-12343":{"kinds":["exploitdb"],"day":"2026-12-09","first_exploit":true},
 "CVE-2024-13744":{"kinds":["nuclei"],"day":"2026-12-03"},
 "CVE-2024-2087":{"kinds":["nuclei"],"day":"2026-12-03"},
 "CVE-2024-2123":{"kinds":["nuclei"],"day":"2026-12-03"},
