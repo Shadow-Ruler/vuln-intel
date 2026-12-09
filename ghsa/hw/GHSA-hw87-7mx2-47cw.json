@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2024-35233",
+ "first_seen": "2026-12-09T19:42:51Z",
+ "id": "GHSA-hw87-7mx2-47cw",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "org.geoserver:gs-restconfig",
+   "patched": "2.27.6",
+   "range": "<= 2.27.5"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.geoserver:gs-restconfig",
+   "patched": "2.28.5",
+   "range": ">= 2.28.0, <= 2.28.4"
+  }
+ ],
+ "published": "2026-12-09T19:22:31Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-09T19:41:48Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "2fab4fd918116e2f4cd216055a7bcb56101e2435bedb122ee2a462b0ced016b5",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "GeoServer: ImageMosaic Remote Code Execution vulnerability via file upload",
+ "type": "ghsa",
+ "updated": "2026-12-09T19:22:35Z",
+ "withdrawn": false
+}

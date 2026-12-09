@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2023-51701",
+ "first_seen": "2026-12-09T19:42:51Z",
+ "id": "GHSA-v2v2-hph8-q5xp",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "@fastify/reply-from",
+   "patched": "9.6.0",
+   "range": "< 9.6.0"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@fastify/reply-from",
+   "patched": "11.0.0",
+   "range": ">= 10.0.0, < 11.0.0"
+  }
+ ],
+ "published": "2024-01-08T15:22:40Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-09T19:41:48Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "2fab4fd918116e2f4cd216055a7bcb56101e2435bedb122ee2a462b0ced016b5",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "@fastify/reply-from JSON Content-Type parsing confusion",
+ "type": "ghsa",
+ "updated": "2026-12-09T19:18:43Z",
+ "withdrawn": false
+}

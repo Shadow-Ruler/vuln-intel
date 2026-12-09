@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-102283",
+ "first_seen": "2026-12-09T19:42:51Z",
+ "id": "GHSA-6p7q-4gq4-4vf7",
+ "packages": [
+  {
+   "ecosystem": "rust",
+   "name": "apollo-router",
+   "patched": "2.16.1",
+   "range": "= 2.16.0"
+  },
+  {
+   "ecosystem": "rust",
+   "name": "apollo-federation",
+   "patched": "2.16.1",
+   "range": "= 2.16.0"
+  }
+ ],
+ "published": "2026-12-09T19:34:36Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-09T19:41:48Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "2fab4fd918116e2f4cd216055a7bcb56101e2435bedb122ee2a462b0ced016b5",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Apollo Router information disclosure via improper validation of GraphQL values in supergraph schemas",
+ "type": "ghsa",
+ "updated": "2026-12-09T19:35:50Z",
+ "withdrawn": false
+}

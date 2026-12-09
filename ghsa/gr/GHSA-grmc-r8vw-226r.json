@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-85282",
+ "first_seen": "2026-12-09T19:42:51Z",
+ "id": "GHSA-grmc-r8vw-226r",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "enclave-vm",
+   "patched": "2.15.0",
+   "range": "< 2.15.0"
+  }
+ ],
+ "published": "2026-12-09T19:27:28Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-09T19:41:48Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "2fab4fd918116e2f4cd216055a7bcb56101e2435bedb122ee2a462b0ced016b5",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Enclave: Sandbox Escape - callTool().then() leaks unwrapped host Promise",
+ "type": "ghsa",
+ "updated": "2026-12-09T19:27:34Z",
+ "withdrawn": false
+}

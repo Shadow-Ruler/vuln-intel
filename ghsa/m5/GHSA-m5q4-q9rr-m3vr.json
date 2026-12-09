@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-102285",
+ "first_seen": "2026-12-09T19:42:51Z",
+ "id": "GHSA-m5q4-q9rr-m3vr",
+ "packages": [
+  {
+   "ecosystem": "rust",
+   "name": "apollo-router",
+   "patched": "2.16.1",
+   "range": ">= 2.11.0, < 2.16.1"
+  },
+  {
+   "ecosystem": "rust",
+   "name": "apollo-router",
+   "patched": "2.10.5",
+   "range": ">= 2.0.0, < 2.10.5"
+  }
+ ],
+ "published": "2026-12-09T19:36:25Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-09T19:41:48Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "2fab4fd918116e2f4cd216055a7bcb56101e2435bedb122ee2a462b0ced016b5",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Apollo Router Demand Control Vulnerable to Cost-Limit Bypass via Negative and Oversized List Sizes",
+ "type": "ghsa",
+ "updated": "2026-12-09T19:36:30Z",
+ "withdrawn": false
+}

@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-102286",
+ "first_seen": "2026-12-09T19:42:51Z",
+ "id": "GHSA-8j6q-96xg-96rr",
+ "packages": [
+  {
+   "ecosystem": "rust",
+   "name": "apollo-router",
+   "patched": "2.16.1",
+   "range": ">= 2.12.0, < 2.16.1"
+  }
+ ],
+ "published": "2026-12-09T19:35:01Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-09T19:41:48Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "2fab4fd918116e2f4cd216055a7bcb56101e2435bedb122ee2a462b0ced016b5",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Apollo Router leaks composed schema SDL in input-object variable validation errors",
+ "type": "ghsa",
+ "updated": "2026-12-09T19:35:51Z",
+ "withdrawn": false
+}
