@@ -11,8 +11,8 @@
   "sha256": "b10f0bfd07dd09d37f437bd42bcc27b1daa25df8a047dedfd9bac6fd661c6264"
  },
  "bleepingcomputer": {
-  "etag": "24e96c77a3d38cb978442dff18026f86",
-  "sha256": "6014de952aa8778267f8bd29357c1df6bd482b2768759911e95862412d4a21fd"
+  "etag": "e61c9d9aef286d7e97f3b9df85ad3cfc",
+  "sha256": "c53e4036ab37db15bb4115e685b176b54a884b89d026c1193fbad803c991e230"
  },
  "cert-fr": {
   "etag": "\"66f97dfebd8585555718353d87cef317\"",
@@ -7145,13 +7145,13 @@
   "sha256": "1f86cad8aceebfe6f5c35654311ff5a5e6dade095929e25e0f0fb685448d192f"
  },
  "hn-cve": {
-  "sha256": "bc0e306da7c4a7b6dac999821a0b04abc2608ea69e1a7ee49134e6a224ff14b0"
+  "sha256": "7461cf3d3aaf40202e3173058145978ce510421a52f0a830a8084a2d617e071b"
  },
  "hn-rce": {
-  "sha256": "cb63d520ddd7257d654582fd366df4cf4d39f84344680cf6dba30994359f1fe7"
+  "sha256": "5176061d392a21c354cc4701a00e94220f6a3bafe4c09215c376cfdc2287f79a"
  },
  "hn-vuln": {
-  "sha256": "23d02a2a5ed679f521299fe311ccfd8143082cac85f0d6142ef8b2d06cc68b56"
+  "sha256": "965efc6215d6e0a0c42e335eb31f0a72d9b2e8c91c52b56de56a77925e4f0994"
  },
  "kev": {
   "etag": "W/\"ce1269986adc10acb6c13a6aeab6fab18fda8287ba7dcb892ba0431ab9fdab9f\"",
@@ -7201,8 +7201,8 @@
   "sha256": "78f2e62a44d8a235864e5715c5b4a5b8c4349d2514d92a4a13b669e59f6cc1cf"
  },
  "talos": {
-  "etag": "W/\"99fd8-rG5zbWhEcrS1q7KRXF99DXV37lQ\"",
-  "sha256": "a56f3ffe3bc589a951b6acf238a4d775154e2f19fac11a3e02df0f2e13132e85"
+  "etag": "W/\"99fd8-hjqhWdv0p0oManYi+UQSql3nP7s\"",
+  "sha256": "d1b16ffeb23b3a65a867050318fda91158d007f3abd53562a7b1adea943f57d1"
  },
  "thehackernews": {
   "sha256": "b112a19b266e9ff0803362f3848b2468706bc84cec584b966737844437524874"
@@ -7215,8 +7215,8 @@
   "sha256": "5c8d4c37351f887f3891a16e9fcd7e6b0a1fae1f74bda5d92467a3166bfdff3d"
  },
  "watchtowr": {
-  "etag": "W/\"80040-D62XRb5wPwsVuJ/9wMpunTPfFaw\"",
-  "sha256": "aa059ad240f668dd0cdfea8f3410b18aa879f6ee68f68ef0a5e713ac000be6c0"
+  "etag": "W/\"80040-ivmrpYdVJe9ElS5t2qSVwFNGa4g\"",
+  "sha256": "efd81790bbc14cb4da196e96ab8f83119f4d2af1083abcc55e9d729b79e44332"
  },
  "wiz": {
   "sha256": "d0224377aba2a06bb0f11036fe212b3dd7de676dc84ac61c2c3c4a277043fd3d"
