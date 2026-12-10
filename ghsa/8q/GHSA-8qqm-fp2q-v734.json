@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-65838",
+ "first_seen": "2026-12-10T19:28:13Z",
+ "id": "GHSA-8qqm-fp2q-v734",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/zalando/skipper",
+   "patched": "0.27.35",
+   "range": "< 0.27.35"
+  }
+ ],
+ "published": "2026-07-17T21:49:48Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-10T19:26:54Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "ced46cb3f4cdfd9f22af623e2411fe5b68ddaafad8d8a101da4b1654d1735dbb",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Skipper: Incomplete fix for CVE-2026-50197: an oversized body can bypass OPA deny-on-presence Rego policies",
+ "type": "ghsa",
+ "updated": "2026-12-10T19:24:21Z",
+ "withdrawn": false
+}

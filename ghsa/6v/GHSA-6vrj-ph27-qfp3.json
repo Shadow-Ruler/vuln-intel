@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2023-30854",
+ "first_seen": "2026-12-10T19:28:13Z",
+ "id": "GHSA-6vrj-ph27-qfp3",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "wwbn/avideo",
+   "patched": "14.3",
+   "range": "< 14.3"
+  }
+ ],
+ "published": "2023-04-27T23:53:45Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-10T19:26:54Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "ced46cb3f4cdfd9f22af623e2411fe5b68ddaafad8d8a101da4b1654d1735dbb",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Remote code injection in wwbn/avideo",
+ "type": "ghsa",
+ "updated": "2026-12-10T19:13:46Z",
+ "withdrawn": false
+}

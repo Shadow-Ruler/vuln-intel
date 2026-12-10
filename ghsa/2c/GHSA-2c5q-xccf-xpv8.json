@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-10T19:28:13Z",
+ "id": "GHSA-2c5q-xccf-xpv8",
+ "packages": [
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.win-arm64",
+   "patched": "10.0.16",
+   "range": ">= 10.0.0, <= 10.0.15"
+  }
+ ],
+ "published": "2026-12-08T18:36:58Z",
+ "severity": "low",
+ "src": {
+  "fetched_at": "2026-12-10T19:26:54Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "ced46cb3f4cdfd9f22af623e2411fe5b68ddaafad8d8a101da4b1654d1735dbb",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Duplicate Advisory: Microsoft Security Advisory CVE-2026-133296 - ASP.NET Core Denial of Service Vulnerability",
+ "type": "ghsa",
+ "updated": "2026-12-10T19:13:16Z",
+ "withdrawn": true
+}
