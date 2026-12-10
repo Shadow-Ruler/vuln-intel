@@ -1,0 +1,39 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-10T08:59:45Z",
+ "id": "GHSA-q6gh-6v2r-hjv3",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "io.micronaut:micronaut-http-client",
+   "patched": "3.10.6",
+   "range": ">= 1.2.8, < 3.10.6"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "io.micronaut:micronaut-http-client",
+   "patched": "4.10.24",
+   "range": ">= 4.0.0-M1, < 4.10.24"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "io.micronaut:micronaut-http-client",
+   "patched": "5.0.1",
+   "range": ">= 5.0.0-M1, < 5.0.1"
+  }
+ ],
+ "published": "2026-07-09T13:36:56Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-10T08:59:02Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "c3ab5a708f858192e2e0bb4a7dad10021d52692a86a197f7e804ed4b6ae2d731",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Micronaut: DefaultHttpClient follows redirects, forwarding Authorization, Cookie, and Proxy-Authorization headers",
+ "type": "ghsa",
+ "updated": "2026-12-10T08:36:17Z",
+ "withdrawn": false
+}
