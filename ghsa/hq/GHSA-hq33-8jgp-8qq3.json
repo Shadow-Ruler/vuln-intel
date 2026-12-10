@@ -1,0 +1,45 @@
+{
+ "cve": "CVE-2026-64863",
+ "first_seen": "2026-12-10T14:42:35Z",
+ "id": "GHSA-hq33-8jgp-8qq3",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "goshs.de/goshs/v2",
+   "patched": "2.1.4",
+   "range": "<= 2.1.3"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/patrickhener/goshs/v2",
+   "patched": "2.1.4",
+   "range": "<= 2.1.3"
+  },
+  {
+   "ecosystem": "go",
+   "name": "goshs.de/goshs",
+   "patched": "",
+   "range": "<= 1.1.4"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/patrickhener/goshs",
+   "patched": "",
+   "range": "<= 1.1.4"
+  }
+ ],
+ "published": "2026-07-28T22:03:12Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-10T14:41:30Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "70680426ec7fb79b7af6e60abdd6d6385129330691a3cf8eaf4f6ebca5ef1e99",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "goshs --no-delete WebDAV MOVE bypass allows file deletion/overwrite",
+ "type": "ghsa",
+ "updated": "2026-12-10T14:35:58Z",
+ "withdrawn": false
+}

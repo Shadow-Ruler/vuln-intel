@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-55471",
+ "first_seen": "2026-12-10T14:42:35Z",
+ "id": "GHSA-2f55-g35j-5jmf",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "ca.uhn.hapi.fhir:org.hl7.fhir.utilities",
+   "patched": "6.9.10",
+   "range": "<= 6.9.9"
+  }
+ ],
+ "published": "2026-06-17T18:47:51Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-10T14:41:30Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "70680426ec7fb79b7af6e60abdd6d6385129330691a3cf8eaf4f6ebca5ef1e99",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "HAPI FHIR: XXE in XsltUtilities.saxonTransform via unhardened Saxon TransformerFactory",
+ "type": "ghsa",
+ "updated": "2026-12-10T14:35:06Z",
+ "withdrawn": false
+}

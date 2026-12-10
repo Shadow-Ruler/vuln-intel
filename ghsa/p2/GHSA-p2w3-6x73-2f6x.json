@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-73087",
+ "first_seen": "2026-12-10T14:42:35Z",
+ "id": "GHSA-p2w3-6x73-2f6x",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/amir20/dozzle",
+   "patched": "1.29.1-0.20260804193351-8cf7ccd5ee04",
+   "range": "< 1.29.1-0.20260804193351-8cf7ccd5ee04"
+  }
+ ],
+ "published": "2026-09-08T18:11:56Z",
+ "severity": "low",
+ "src": {
+  "fetched_at": "2026-12-10T14:41:30Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "70680426ec7fb79b7af6e60abdd6d6385129330691a3cf8eaf4f6ebca5ef1e99",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Dozzle: SSRF guard bypass via IPv6 transition addresses (6to4/NAT64/Teredo) in webhook notification dispatcher",
+ "type": "ghsa",
+ "updated": "2026-12-10T14:38:29Z",
+ "withdrawn": false
+}
