@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-116591",
+ "first_seen": "2026-12-10T21:21:39Z",
+ "id": "GHSA-fpmh-frq8-7rj8",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/klauspost/compress",
+   "patched": "1.20.2",
+   "range": "< 1.20.2"
+  }
+ ],
+ "published": "2026-10-27T15:38:14Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-10T21:20:49Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "59676e1ee6d4395e7c97209d4167d61b4e8f79c94173781b398b48eaad808780",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "compress zstd: Panic on two-block frames",
+ "type": "ghsa",
+ "updated": "2026-12-10T21:06:53Z",
+ "withdrawn": false
+}
