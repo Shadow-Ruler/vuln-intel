@@ -202,11 +202,11 @@
   },
   "gh-poc": {
    "consecutive_errors": 0,
-   "detail": "11 pages for 10 days of new repositories, 2026-11-10 to 2026-11-19",
+   "detail": "19 pages for 10 days of new repositories, 2026-11-20 to 2026-11-29",
    "every_minutes": 60,
-   "last_attempt": "2026-12-10T13:19:19Z",
-   "last_change": "2026-12-10T13:19:19Z",
-   "last_ok": "2026-12-10T13:19:19Z",
+   "last_attempt": "2026-12-10T14:57:21Z",
+   "last_change": "2026-12-10T14:57:21Z",
+   "last_ok": "2026-12-10T14:57:21Z",
    "role": "coverage",
    "status": "ok"
   },
@@ -451,5 +451,5 @@
    "status": "ok"
   }
  },
- "updated": "2026-12-10T14:56:23Z"
+ "updated": "2026-12-10T14:59:23Z"
 }
