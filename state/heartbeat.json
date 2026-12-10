@@ -162,13 +162,13 @@
   },
   "fix-redhat": {
    "consecutive_errors": 0,
-   "detail": "",
+   "detail": "120 found, 0 not tracked by this vendor, 0 failed",
    "every_minutes": 60,
-   "last_attempt": "2026-12-10T12:47:21Z",
-   "last_change": "2026-12-10T10:53:09Z",
-   "last_ok": "2026-12-10T12:47:21Z",
+   "last_attempt": "2026-12-10T13:24:32Z",
+   "last_change": "2026-12-10T13:24:32Z",
+   "last_ok": "2026-12-10T13:24:32Z",
    "role": "fixes",
-   "status": "unchanged"
+   "status": "ok"
   },
   "fix-ubuntu": {
    "consecutive_errors": 0,
@@ -451,5 +451,5 @@
    "status": "ok"
   }
  },
- "updated": "2026-12-10T13:23:12Z"
+ "updated": "2026-12-10T13:25:18Z"
 }
