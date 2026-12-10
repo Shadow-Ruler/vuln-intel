@@ -7995,6 +7995,9 @@
   "etag": "\"6b1aa25d-c238\"",
   "sha256": "61c89e972ea2b34fcaaa3ad5ea41603e793cd8a26d1f9ba4f148bae89ac8082b"
  },
+ "gh-poc": {
+  "from": "2026-11-20T00:00:00Z"
+ },
  "ghsa": {
   "etag": "W/\"ed6c8711d3d158c1626b96a44dbd4843db7e103bb8e3fac40ed5536fce3c05d7\"",
   "sha256": "c3ab5a708f858192e2e0bb4a7dad10021d52692a86a197f7e804ed4b6ae2d731"

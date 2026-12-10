@@ -190,6 +190,16 @@
    "role": "vendor",
    "status": "ok"
   },
+  "gh-poc": {
+   "consecutive_errors": 0,
+   "detail": "11 pages for 10 days of new repositories, 2026-11-10 to 2026-11-19",
+   "every_minutes": 60,
+   "last_attempt": "2026-12-10T13:19:19Z",
+   "last_change": "2026-12-10T13:19:19Z",
+   "last_ok": "2026-12-10T13:19:19Z",
+   "role": "coverage",
+   "status": "ok"
+  },
   "gh-tools": {
    "consecutive_errors": 0,
    "detail": "19 of 19 searches answered",
@@ -431,5 +441,5 @@
    "status": "ok"
   }
  },
- "updated": "2026-12-10T13:16:41Z"
+ "updated": "2026-12-10T13:21:04Z"
 }
