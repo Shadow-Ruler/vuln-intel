@@ -15,7 +15,8 @@ from . import common
 PARSER_TYPE = {"cve": "cve", "kev": "kev", "epss": "epss", "ghsa": "ghsa", "hn": "news", "feed": "news",
                "nuclei_index": "coverage", "exploitdb": "coverage", "metasploit": "coverage",
                "et_rules": "coverage", "sigma_tar": ("coverage", "toolrule"),
-               "redhat_cve": "fix", "osv_distro": "fix", "gh_repos": "tool"}
+               "redhat_cve": ("fix", "rating"), "osv_distro": "fix", "gh_repos": "tool",
+               "github_advisory": "rating", "gh_poc": "poc"}
 
 _ROLES = ("backbone", "exploitation", "ecosystem", "trend", "vendor", "coverage", "fixes", "tooling")
 _REPO = re.compile(r"^[A-Za-z0-9][A-Za-z0-9-]{0,38}/[A-Za-z0-9._-]{1,100}$")
@@ -321,8 +322,48 @@ def _toolrule(obs, src):
     return {"type": "toolrule", "path": path, "kind": kind, "title": _s(obs.get("title"), 200), "src": src}
 
 
+_SEVERITIES = ("critical", "high", "medium", "low")
+_VECTOR = re.compile(r"^CVSS:[34]\.[01](/[A-Za-z]{1,3}:[A-Za-z]{1,2}){4,30}$")
+
+
+def _rating(obs, src):
+    """Someone's rating of how bad a CVE is: Red Hat's, or the maker's in a
+    GitHub advisory. A severity word and at most a score and a CVSS vector."""
+    by, severity = _enum(obs.get("by"), ("redhat", "github")), _enum(obs.get("severity"), _SEVERITIES)
+    if not by or not severity:
+        raise Invalid("bad rating")
+    score = obs.get("score")
+    ok = isinstance(score, (int, float)) and not isinstance(score, bool) and 0 <= score <= 10
+    vector, ident, repo = _s(obs.get("vector"), 160), _s(obs.get("ident"), 30), _s(obs.get("repo"), 140)
+    return {
+        "type": "rating",
+        "cve": _cve_id(obs.get("cve")),
+        "by": by,
+        "severity": severity,
+        "score": round(float(score), 1) if ok else None,
+        "vector": vector if _VECTOR.match(vector) else "",
+        "ident": ident if common.GHSA_RE.match(ident) else "",
+        "repo": repo if _REPO.match(repo) and repo.split("/", 1)[1] not in (".", "..") else "",
+        "src": src,
+    }
+
+
+def _poc(obs, src):
+    """A public repository named after a CVE. Its name must be a plain
+    owner/name, because a link may later be built from it; whether it holds
+    working attack code is not known."""
+    repo = obs.get("repo")
+    if not isinstance(repo, str) or not _REPO.match(repo) or repo.split("/", 1)[1] in (".", ".."):
+        raise Invalid("bad repository name")
+    stars, created = _count(obs.get("stars")), _ts(obs.get("created"))
+    if stars is None or not created:
+        raise Invalid("bad proof-of-concept entry")
+    return {"type": "poc", "cve": _cve_id(obs.get("cve")), "repo": repo, "desc": _s(obs.get("desc"), 200),
+            "stars": stars, "created": created[:10], "src": src}
+
+
 _VALIDATORS = {"cve": _cve, "kev": _kev, "epss": _epss, "ghsa": _ghsa, "news": _news, "coverage": _coverage,
-               "fix": _fix, "tool": _tool, "toolrule": _toolrule}
+               "fix": _fix, "tool": _tool, "toolrule": _toolrule, "rating": _rating, "poc": _poc}
 
 
 def validate(obs: Any, manifest: Optional[Dict[str, Dict[str, Any]]] = None) -> Dict[str, Any]:

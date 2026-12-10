@@ -584,6 +584,93 @@ def parse_redhat_cve(data: bytes, entry: Dict[str, Any]) -> List[Dict[str, Any]]
         if isinstance(item, dict):
             state = _RH_STATES.get(str(item.get("fix_state", "")).strip().lower(), "unknown")
             out.append(_fix(entry, cve, "redhat", item.get("product_name"), item.get("package_name"), "", state))
+    # Red Hat's own rating is a second opinion on how bad the bug is, and it
+    # often differs from the CVE record's (Ruby2Shell: 7.4 local there, Critical
+    # 9.8 network here).
+    severity = _RH_SEVERITY.get(str(doc.get("threat_severity", "")).strip().lower())
+    if severity:
+        cvss3 = doc.get("cvss3") if isinstance(doc.get("cvss3"), dict) else {}
+        out.append(_rating(entry, cve, "redhat", severity, cvss3.get("cvss3_base_score"),
+                           cvss3.get("cvss3_scoring_vector")))
+    return out
+
+
+# --- Ratings: how bad a bug is, according to someone other than the CVE record
+
+_RH_SEVERITY = {"critical": "critical", "important": "high", "moderate": "medium", "low": "low"}
+_GH_SEVERITY = {"critical": "critical", "high": "high", "medium": "medium", "moderate": "medium", "low": "low"}
+
+
+def _score(value: Any) -> Any:
+    try:
+        number = float(value)
+    except (TypeError, ValueError):
+        return None
+    return round(number, 1) if 0 <= number <= 10 else None
+
+
+def _rating(entry, cve, by, severity, score, vector, ident="", repo=""):
+    return {"type": "rating", "cve": str(cve).upper(), "by": by, "severity": severity, "score": _score(score),
+            "vector": T(vector, 160), "ident": T(ident, 30), "repo": T(repo, 140), "src": _src(entry)}
+
+
+def parse_github_advisory(data: bytes, entry: Dict[str, Any]) -> List[Dict[str, Any]]:
+    """An advisory a project published in its own GitHub repository. These
+    carry the maker's rating and often never reach GitHub's shared advisory
+    list (Ruby's are not there: Ruby itself is not a package)."""
+    doc = _load_json(data)
+    if not isinstance(doc, dict) or not isinstance(doc.get("ghsa_id"), str):
+        raise ValueError("not a GitHub advisory")
+    if doc.get("withdrawn_at") or doc.get("state") not in (None, "published"):
+        return []
+    severity = _GH_SEVERITY.get(str(doc.get("severity", "")).strip().lower())
+    if not severity:
+        return []
+    score, vector = None, ""
+    scored = doc.get("cvss_severities") if isinstance(doc.get("cvss_severities"), dict) else {}
+    for key in ("cvss_v4", "cvss_v3"):
+        item = scored.get(key) if isinstance(scored.get(key), dict) else {}
+        if _score(item.get("score")) is not None:
+            score, vector = item.get("score"), item.get("vector_string")
+    legacy = doc.get("cvss") if isinstance(doc.get("cvss"), dict) else {}
+    if score is None and _score(legacy.get("score")) is not None:
+        score, vector = legacy.get("score"), legacy.get("vector_string")
+    # The CVE this was looked up for. The advisory itself often has none yet.
+    cve = entry.get("hint", "")
+    repo = ""
+    match = re.match(r"^https://github\.com/([^/]+/[^/]+)/security/advisories/", str(doc.get("html_url", "")))
+    if match:
+        repo = match.group(1)
+    return [_rating(entry, cve, "github", severity, score, vector, doc["ghsa_id"], repo)]
+
+
+# --- Proof-of-concept repositories: GitHub repositories named after a CVE ----
+
+_CVE_IN_NAME = re.compile(r"(?<![A-Za-z0-9])CVE[-_](\d{4})[-_](\d{4,7})(?!\d)", re.IGNORECASE)
+MAX_CVES_PER_NAME = 3
+
+
+def parse_gh_poc(data: bytes, entry: Dict[str, Any]) -> List[Dict[str, Any]]:
+    """A repository search answer: one observation per CVE named in a
+    repository's name. Only front-page facts are kept; nothing is cloned or
+    read. Whether a repository really holds attack code is not known here."""
+    doc = _load_json(data)
+    items = doc.get("items") if isinstance(doc, dict) else None
+    if not isinstance(items, list):
+        raise ValueError("no items list in the search result")
+    out = []
+    for item in items[:MAX_SEARCH_ITEMS]:
+        if not isinstance(item, dict) or item.get("fork") is True or not isinstance(item.get("name"), str):
+            continue
+        cves = []
+        for match in _CVE_IN_NAME.finditer(item["name"]):
+            cve = "CVE-%s-%s" % match.groups()
+            if cve not in cves:
+                cves.append(cve)
+        for cve in cves[:MAX_CVES_PER_NAME]:
+            out.append({"type": "poc", "cve": cve, "repo": item.get("full_name"),
+                        "desc": T(item.get("description"), 200), "stars": item.get("stargazers_count"),
+                        "created": item.get("created_at"), "src": _src(entry)})
     return out
 
 
@@ -622,6 +709,7 @@ PARSERS: Dict[str, Callable[[bytes, Dict[str, Any]], List[Dict[str, Any]]]] = {
     "nuclei_index": parse_nuclei_index, "exploitdb": parse_exploitdb, "metasploit": parse_metasploit,
     "et_rules": parse_et_rules, "sigma_tar": parse_sigma_tar, "gh_repos": parse_gh_repos,
     "redhat_cve": parse_redhat_cve, "osv_distro": parse_osv_distro,
+    "github_advisory": parse_github_advisory, "gh_poc": parse_gh_poc,
 }
 
 

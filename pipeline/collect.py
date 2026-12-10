@@ -29,7 +29,8 @@ DUE_SLACK_SECONDS = 300
 MAX_RUN_BYTES = 600 * 1024 * 1024
 PARSERS = ("cve", "kev", "epss", "ghsa", "hn", "feed",
            "nuclei_index", "exploitdb", "metasploit", "et_rules", "sigma_tar", "gh_repos",
-           "redhat_cve", "osv_distro")
+           "redhat_cve", "osv_distro", "github_advisory", "gh_poc")
+KINDS = ("http", "cvelist_delta", "per_cve", "github_search", "github_advisory", "github_poc")
 NOT_TRACKED_REFRESH_DAYS = 14   # how soon to ask a vendor again about a CVE it had nothing on
 
 
@@ -37,6 +38,14 @@ MAX_SEARCHES = 40
 SEARCH_LABELS = ("new", "ai", "top")   # newly created, AI-driven, long-standing and popular
 SEARCH_PAUSE_SECONDS = 2.5             # GitHub allows 30 searches a minute
 _DAYS = re.compile(r"\{days:(\d{1,4})\}")
+
+# A CVE record's link to the advisory its maker published on GitHub. The API
+# address is rebuilt from the three checked parts, never copied from the link.
+_REPO_ADVISORY = re.compile(r"^https://github\.com/([A-Za-z0-9](?:[A-Za-z0-9-]{0,38}))/([A-Za-z0-9._-]{1,100})"
+                            r"/security/advisories/(GHSA(?:-[23456789cfghjmpqrvwx]{4}){3})/?$")
+ADVISORY_LINKS_PER_CVE = 2
+POC_PAGE_SIZE = 100
+MAX_SWEEP_DAYS = 10    # days of repository creation swept per run, so a backfill is spread out
 
 
 class FetchError(Exception):
@@ -73,10 +82,18 @@ def load_config(path: str) -> Dict[str, Any]:
         if not common.SOURCE_ID_RE.match(sid) or sid in seen:
             raise ValueError("bad or duplicate source id: %r" % (sid,))
         seen.add(sid)
-        if src.get("kind") not in ("http", "cvelist_delta", "per_cve", "github_search"):
+        if src.get("kind") not in KINDS:
             raise ValueError("%s: unknown kind" % sid)
-        if src["kind"] in ("http", "per_cve", "github_search") and src.get("parser") not in PARSERS:
+        if src["kind"] != "cvelist_delta" and src.get("parser") not in PARSERS:
             raise ValueError("%s: unknown parser" % sid)
+        if src["kind"] in ("github_advisory", "github_poc") and not str(src.get("url", "")).startswith(
+                "https://api.github.com/"):
+            raise ValueError("%s: url must be on https://api.github.com/" % sid)
+        if src["kind"] == "github_poc":
+            if (not isinstance(src.get("q"), str) or not 3 <= len(src["q"]) <= 100
+                    or not isinstance(src.get("backfill_days"), int) or not 1 <= src["backfill_days"] <= 60
+                    or not isinstance(src.get("pages"), int) or not 1 <= src["pages"] <= 10):
+                raise ValueError("%s: needs a q, backfill_days (1 to 60) and pages (1 to 10)" % sid)
         if src["kind"] == "github_search":
             queries = src.get("queries")
             if not isinstance(queries, list) or not 1 <= len(queries) <= MAX_SEARCHES:
@@ -381,55 +398,175 @@ def collect_github_search(src, fetcher, cursor, writer, cfg, now, pause=time.sle
             "detail": "%d of %d searches answered" % (answered, len(src["queries"]))}, None
 
 
-def collect_per_cve(src, fetcher, cursor, writer, cfg, now, enrich=()):
+def collect_per_cve(src, fetcher, cursor, writer, cfg, now, enrich=(), urls_for=None):
     """Fetch one small document per CVE from a vendor, for CVEs worth enriching.
 
     The cursor remembers when each CVE was last fetched: a CVE the vendor has
     data on is refreshed every few days (fix status changes), one it has
     nothing on is asked about again only after two weeks.
+
+    urls_for(cve) gives the addresses to ask; by default the source's
+    url_template. A CVE it gives none for is skipped and uses no slot.
+
+    Changing the source's "refetch" label asks again, once, about every CVE
+    already fetched: needed when the parser starts keeping something new from
+    documents it has already seen.
     """
     fetched = cursor.get("fetched") if isinstance(cursor.get("fetched"), dict) else {}
     fetched = dict(fetched)
+    redo = set(cursor.get("redo") if isinstance(cursor.get("redo"), list) else [])
+    label = src.get("refetch", "")
+    if label and cursor.get("refetch") != label:
+        redo = {cve for cve, day in fetched.items() if not str(day).startswith("none:")}
     today = common.ts(now)[:10]
+    if urls_for is None:
+        def urls_for(cve_id):
+            return [src["url_template"].replace("{cve}", cve_id)]   # the ID matched its pattern
 
     def stale(cve: str) -> bool:
+        if cve in redo:
+            return True
         last = str(fetched.get(cve, ""))
         days = NOT_TRACKED_REFRESH_DAYS if last.startswith("none:") else src.get("refresh_days", 3)
         return last.replace("none:", "") <= (now - dt.timedelta(days=days)).strftime("%Y-%m-%d")
 
-    todo = [cve for cve in enrich if isinstance(cve, str) and common.CVE_RE.match(cve) and stale(cve)]
-    todo = todo[: src.get("max_per_run", 120)]
+    todo = []
+    for cve in enrich:
+        if len(todo) >= src.get("max_per_run", 120):
+            break
+        if isinstance(cve, str) and common.CVE_RE.match(cve) and stale(cve):
+            urls = urls_for(cve)
+            if urls:
+                todo.append((cve, urls))
+
+    def remember() -> Dict[str, Any]:
+        keep = (now - dt.timedelta(days=45)).strftime("%Y-%m-%d")
+        kept = {cve: day for cve, day in fetched.items() if str(day).replace("none:", "") >= keep}
+        out: Dict[str, Any] = {"fetched": kept}
+        if label:
+            out.update({"refetch": label, "redo": sorted(redo & set(kept))})
+        return out
+
     if not todo:
-        return {"status": "unchanged", "items": 0}, None
+        changed = bool(label) and cursor.get("refetch") != label
+        return {"status": "unchanged", "items": 0}, (remember() if changed else None)
     fetched_at = common.ts(now)
 
-    def fetch(cve_id):
-        url = src["url_template"].replace("{cve}", cve_id)   # the ID matched its pattern
-        try:
-            return cve_id, url, fetcher.get(url, src.get("max_bytes", 5000000))[1], None
-        except FetchError as err:
-            return cve_id, url, None, str(err)
+    def fetch(job):
+        cve_id, urls = job
+        bodies, errors = [], []
+        for url in urls:
+            try:
+                bodies.append((url, fetcher.get(url, src.get("max_bytes", 5000000), auth=src.get("auth"))[1]))
+            except FetchError as err:
+                errors.append(str(err))
+        return cve_id, bodies, errors
 
     found, absent, failures = 0, 0, []
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
-        for cve_id, url, body, error in pool.map(fetch, todo):
-            if body is not None:
-                writer.add(src, src["parser"], url, body, fetched_at, hint=cve_id)
+        for cve_id, bodies, errors in pool.map(fetch, todo):
+            bodies = [(url, body) for url, body in bodies if body is not None]
+            if bodies:
+                for url, body in bodies:
+                    writer.add(src, src["parser"], url, body, fetched_at, hint=cve_id)
                 fetched[cve_id] = today
+                redo.discard(cve_id)
                 found += 1
-            elif error == "HTTP 404":
+            elif errors and all(error == "HTTP 404" for error in errors):
                 fetched[cve_id] = "none:" + today
+                redo.discard(cve_id)
                 absent += 1
             else:
-                failures.append("%s (%s)" % (cve_id, error))
+                failures.append("%s (%s)" % (cve_id, errors[0] if errors else "empty answer"))
     if not found and not absent:
         return {"status": "error", "items": 0,
                 "detail": "all %d lookups failed, e.g. %s" % (len(failures), failures[0])}, None
-    keep = (now - dt.timedelta(days=45)).strftime("%Y-%m-%d")
-    fetched = {cve: day for cve, day in fetched.items() if str(day).replace("none:", "") >= keep}
     report = {"status": "ok" if found else "unchanged", "items": found,
               "detail": ("%d found, %d not tracked by this vendor, %d failed" % (found, absent, len(failures)))}
-    return report, {"fetched": fetched}
+    return report, remember()
+
+
+def advisory_links(data_dir: str, cve_id: str) -> List[str]:
+    """API addresses of the GitHub advisories a stored CVE record links to.
+
+    The record was validated when it was stored. Only links of the exact form
+    github.com/<owner>/<repo>/security/advisories/<GHSA> are used, and the
+    address asked is rebuilt from those three checked parts.
+    """
+    try:
+        path = os.path.join(data_dir, common.cve_relpath(cve_id))
+    except ValueError:
+        return []
+    record = common.read_json(path, {})
+    refs = record.get("references") if isinstance(record, dict) else None
+    out = []
+    for ref in (refs if isinstance(refs, list) else [])[:200]:
+        match = _REPO_ADVISORY.match(ref) if isinstance(ref, str) else None
+        if match and match.group(2) not in (".", ".."):
+            url = "https://api.github.com/repos/%s/%s/security-advisories/%s" % match.groups()
+            if url not in out:
+                out.append(url)
+    return out[:ADVISORY_LINKS_PER_CVE]
+
+
+def collect_github_poc(src, fetcher, cursor, writer, cfg, now, pause=time.sleep):
+    """Sweep GitHub, one day of repository creation at a time, for repositories
+    whose name contains a CVE ID: people publish proof-of-concept code under
+    such names. Only the search answer is stored; no repository is opened.
+
+    The cursor holds the first day still to sweep. A new source starts
+    backfill_days back and catches up MAX_SWEEP_DAYS per run; once current,
+    each run sweeps yesterday and today, because search indexes new
+    repositories with a delay. A day busier than the pages allow loses its
+    least recently updated repositories.
+
+    The answer is read for one thing only, the number of results on a page,
+    to know whether there is a next page.
+    """
+    today = now.date()
+    oldest = today - dt.timedelta(days=src["backfill_days"])
+    start = common.parse_ts(cursor.get("from"))
+    start = max(start.date() if start else oldest, oldest)
+    start = min(start, today)
+    days = [start + dt.timedelta(days=n) for n in range((today - start).days + 1)][:MAX_SWEEP_DAYS]
+    fetched_at = common.ts(now)
+    searches, stored, failed_day = 0, 0, None
+    for day in days:
+        stamp = day.strftime("%Y-%m-%d")
+        for page in range(1, src["pages"] + 1):
+            url = "%s?q=%s&sort=updated&order=desc&per_page=%d&page=%d" % (
+                src["url"], urllib.parse.quote("%s created:%s" % (src["q"], stamp), safe=""), POC_PAGE_SIZE, page)
+            if searches:
+                pause(SEARCH_PAUSE_SECONDS)
+            searches += 1
+            try:
+                body = fetcher.get(url, src.get("max_bytes", 5000000), auth=src.get("auth"))[1]
+            except FetchError as err:
+                failed_day = (day, str(err))
+                break
+            if body is None:
+                break
+            writer.add(src, src["parser"], url, body, fetched_at, hint=stamp)
+            stored += 1
+            try:
+                items = json.loads(body.decode("utf-8", "replace")).get("items")
+            except (ValueError, AttributeError):
+                items = None
+            if not isinstance(items, list) or len(items) < POC_PAGE_SIZE:
+                break
+        if failed_day:
+            break
+    if failed_day and not stored:
+        return {"status": "error", "items": 0,
+                "detail": "search for repositories created %s failed: %s" % (failed_day[0], failed_day[1])}, None
+    if failed_day:
+        resume = failed_day[0]
+    elif days and days[-1] >= today:
+        resume = today - dt.timedelta(days=1)
+    else:
+        resume = days[-1] + dt.timedelta(days=1)
+    detail = "%d pages for %d days of new repositories, %s to %s" % (stored, len(days), days[0], days[-1])
+    return {"status": "ok", "items": stored, "detail": detail}, {"from": resume.strftime("%Y-%m-%dT00:00:00Z")}
 
 
 def run(cfg, state_dir, out_dir, token=None, only=None, now=None, fetcher=None):
@@ -445,7 +582,8 @@ def run(cfg, state_dir, out_dir, token=None, only=None, now=None, fetcher=None):
     enrich = common.read_json(os.path.join(state_dir, "enrich.json"), {})
     enrich = enrich if isinstance(enrich, dict) else {}
     # Known-exploited CVEs first, then the most recently named, then the newest numbers.
-    kev = common.read_json(os.path.join(os.path.dirname(os.path.abspath(state_dir)), "kev.json"), {})
+    data_dir = os.path.dirname(os.path.abspath(state_dir))
+    kev = common.read_json(os.path.join(data_dir, "kev.json"), {})
     kev = kev if isinstance(kev, dict) else {}
     to_enrich = sorted(enrich, key=lambda cve: (cve in kev, str(enrich[cve]), cve), reverse=True)
     fetcher = fetcher or Fetcher(cfg, token=token)
@@ -464,6 +602,12 @@ def run(cfg, state_dir, out_dir, token=None, only=None, now=None, fetcher=None):
             elif src["kind"] == "per_cve":
                 entry, cursor = collect_per_cve(src, fetcher, cursors.get(sid) or {}, writer, cfg, now,
                                                 enrich=to_enrich)
+            elif src["kind"] == "github_advisory":
+                entry, cursor = collect_per_cve(src, fetcher, cursors.get(sid) or {}, writer, cfg, now,
+                                                enrich=to_enrich,
+                                                urls_for=lambda cve: advisory_links(data_dir, cve))
+            elif src["kind"] == "github_poc":
+                entry, cursor = collect_github_poc(src, fetcher, cursors.get(sid) or {}, writer, cfg, now)
             elif src["kind"] == "github_search":
                 entry, cursor = collect_github_search(src, fetcher, cursors.get(sid) or {}, writer, cfg, now)
             else:

@@ -175,7 +175,7 @@
 
     {
       "id": "fix-redhat", "kind": "per_cve", "parser": "redhat_cve", "role": "fixes", "every_minutes": 60,
-      "max_per_run": 120, "refresh_days": 3,
+      "max_per_run": 120, "refresh_days": 3, "refetch": "2026-12-10 ratings",
       "url_template": "https://access.redhat.com/hydra/rest/securitydata/cve/{cve}.json"
     },
     {
@@ -187,6 +187,16 @@
       "id": "fix-ubuntu", "kind": "per_cve", "parser": "osv_distro", "role": "fixes", "every_minutes": 60,
       "max_per_run": 120, "refresh_days": 3,
       "url_template": "https://api.osv.dev/v1/vulns/UBUNTU-{cve}"
+    },
+    {
+      "id": "gh-advisory", "kind": "github_advisory", "parser": "github_advisory", "role": "ecosystem",
+      "every_minutes": 60, "max_per_run": 60, "refresh_days": 7, "auth": "github",
+      "url": "https://api.github.com/repos"
+    },
+    {
+      "id": "gh-poc", "kind": "github_poc", "parser": "gh_poc", "role": "coverage", "every_minutes": 60,
+      "auth": "github", "url": "https://api.github.com/search/repositories",
+      "q": "cve in:name", "backfill_days": 30, "pages": 5
     },
     {
       "id": "gh-tools", "kind": "github_search", "parser": "gh_repos", "role": "tooling", "every_minutes": 360,

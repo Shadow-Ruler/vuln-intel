@@ -751,7 +751,8 @@ class FixTests(unittest.TestCase):
         item = entry(source="fix", parser=parser, data=data)
         manifest = {item["sha256"]: item}
         out = [validate.validate(obs, manifest) for obs in parse.PARSERS[parser](data, item)]
-        return [(o["vendor"], o["product"], o["package"], o["fixed"], o["state"], o["advisory"]) for o in out]
+        return [(o["vendor"], o["product"], o["package"], o["fixed"], o["state"], o["advisory"])
+                for o in out if o["type"] == "fix"]
 
     def test_red_hat(self):
         self.assertEqual(self.check("redhat_cve", REDHAT_DOC), [
@@ -876,6 +877,251 @@ class FixTests(unittest.TestCase):
         kinds = {s["id"]: s["kind"] for s in cfg["sources"]}
         self.assertEqual({k for k, v in kinds.items() if v == "per_cve"}, {"fix-redhat", "fix-debian", "fix-ubuntu"})
         self.assertIn("api.osv.dev", collect.allowed_hosts(cfg))
+
+    def test_a_new_refetch_label_asks_again_once_about_everything(self):
+        class Fetcher:
+            def __init__(self):
+                self.calls = []
+
+            def get(self, url, max_bytes, etag=None, auth=None, any_https_redirect=False):
+                self.calls.append(url)
+                if url.endswith("CVE-2099-0002.json"):
+                    raise collect.FetchError("HTTP 404")
+                return 200, fx.dumps(REDHAT_DOC), None
+
+        src = {"id": "fix-redhat", "kind": "per_cve", "parser": "redhat_cve", "every_minutes": 60, "max_per_run": 1,
+               "refresh_days": 3, "refetch": "ratings", "url_template": "https://vendor.example/{cve}.json"}
+        cursor = {"fetched": {"CVE-2099-0001": "2099-01-03", "CVE-2099-0002": "none:2099-01-03",
+                              "CVE-2099-0003": "2099-01-04"}}
+        names = ["CVE-2099-0001", "CVE-2099-0002", "CVE-2099-0003"]
+        with tempfile.TemporaryDirectory() as tmp:
+            fetcher, writer = Fetcher(), collect.RawWriter(tmp)
+            # Fresh by date, but fetched before the parser kept ratings: asked again,
+            # one slot per run. "Vendor has nothing" is not asked again early.
+            _, cursor = collect.collect_per_cve(src, fetcher, cursor, writer, CONFIG, NOW, enrich=names)
+            self.assertEqual(fetcher.calls, ["https://vendor.example/CVE-2099-0001.json"])
+            self.assertEqual((cursor["refetch"], cursor["redo"]), ("ratings", ["CVE-2099-0003"]))
+            _, cursor = collect.collect_per_cve(src, fetcher, cursor, writer, CONFIG, NOW, enrich=names)
+            self.assertEqual(fetcher.calls[-1], "https://vendor.example/CVE-2099-0003.json")
+            self.assertEqual(cursor["redo"], [])
+            fetcher.calls.clear()
+            report, unchanged = collect.collect_per_cve(src, fetcher, cursor, writer, CONFIG, NOW, enrich=names)
+            self.assertEqual((fetcher.calls, report["status"], unchanged), ([], "unchanged", None))
+
+
+RUBY_ADVISORY = {
+    "ghsa_id": "GHSA-34m4-m9fh-gqp5", "cve_id": None, "severity": "critical", "state": "published",
+    "summary": "Heap buffer overflow in case conversion of strings",
+    "html_url": "https://github.com/ruby/ruby/security/advisories/GHSA-34m4-m9fh-gqp5",
+    "cvss_severities": {"cvss_v3": {"score": None, "vector_string": None},
+                        "cvss_v4": {"score": None, "vector_string": None}},
+    "published_at": "2026-11-19T00:13:57Z", "withdrawn_at": None,
+}
+POC_SEARCH = {"total_count": 6, "items": [
+    {"name": "CVE-2026-132825", "full_name": "evenomn/CVE-2026-132825", "description": "PoC for CVE-2026-132825",
+     "stargazers_count": 1, "created_at": "2026-11-20T00:25:42Z", "fork": False},
+    {"name": "cve_2026_132825-poc", "full_name": "hackpatato/cve_2026_132825-poc", "description": None,
+     "stargazers_count": 0, "created_at": "2026-11-20T16:02:59Z"},
+    {"name": "CVE-2026-132825", "full_name": "someone/CVE-2026-132825", "fork": True,
+     "stargazers_count": 0, "created_at": "2026-11-21T00:00:00Z"},
+    {"name": "CVE-2026-1111-and-CVE-2026-2222", "full_name": "acme/CVE-2026-1111-and-CVE-2026-2222",
+     "stargazers_count": 3, "created_at": "2026-11-21T00:00:00Z"},
+    {"name": "cve-check", "full_name": "acme/cve-check", "stargazers_count": 9, "created_at": "2026-11-21T00:00:00Z"},
+    {"name": "CVE-2026-3333", "full_name": "../../CVE-2026-3333", "stargazers_count": 0,
+     "created_at": "2026-11-21T00:00:00Z"},
+    "not an object",
+]}
+
+
+class SecondOpinionTests(unittest.TestCase):
+    """How bad a bug is according to someone other than the CVE record, and
+    public repositories named after it."""
+
+    def run_parser(self, parser, doc, hint=""):
+        data = fx.dumps(doc)
+        item = dict(entry(source="s", parser=parser, data=data), hint=hint)
+        manifest = {item["sha256"]: item}
+        out = []
+        for obs in parse.PARSERS[parser](data, item):
+            try:
+                out.append(validate.validate(obs, manifest))
+            except validate.Invalid:
+                out.append("rejected")
+        return out
+
+    def test_red_hat_rating_is_kept_with_the_fixes(self):
+        ratings = [o for o in self.run_parser("redhat_cve", REDHAT_DOC) if o["type"] == "rating"]
+        self.assertEqual([(o["by"], o["severity"], o["score"]) for o in ratings], [("redhat", "high", None)])
+        ruby = dict(REDHAT_DOC, name="CVE-2026-132825", threat_severity="Critical",
+                    cvss3={"cvss3_base_score": "9.8", "status": "verified",
+                           "cvss3_scoring_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"})
+        rating = [o for o in self.run_parser("redhat_cve", ruby) if o["type"] == "rating"][0]
+        self.assertEqual((rating["cve"], rating["severity"], rating["score"], rating["vector"]),
+                         ("CVE-2026-132825", "critical", 9.8, "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"))
+        odd = dict(ruby, cvss3={"cvss3_base_score": "99", "cvss3_scoring_vector": "<script>"})
+        rating = [o for o in self.run_parser("redhat_cve", odd) if o["type"] == "rating"][0]
+        self.assertEqual((rating["score"], rating["vector"]), (None, ""))
+        unrated = [o for o in self.run_parser("redhat_cve", dict(REDHAT_DOC, threat_severity="Spicy"))
+                   if o["type"] == "rating"]
+        self.assertEqual(unrated, [])
+
+    def test_the_makers_github_advisory_gives_its_rating(self):
+        out = self.run_parser("github_advisory", RUBY_ADVISORY, hint="CVE-2026-132825")
+        self.assertEqual([(o["cve"], o["by"], o["severity"], o["score"], o["ident"], o["repo"]) for o in out],
+                         [("CVE-2026-132825", "github", "critical", None, "GHSA-34m4-m9fh-gqp5", "ruby/ruby")])
+        scored = dict(RUBY_ADVISORY, severity="high", cvss_severities={
+            "cvss_v3": {"score": 8.1, "vector_string": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"}})
+        self.assertEqual(self.run_parser("github_advisory", scored, hint="CVE-2026-132825")[0]["score"], 8.1)
+        self.assertEqual(self.run_parser("github_advisory", dict(RUBY_ADVISORY, withdrawn_at="2026-11-20"),
+                                         hint="CVE-2026-132825"), [])
+        with self.assertRaises(ValueError):
+            parse.parse_github_advisory(b"[]", entry(parser="github_advisory"))
+
+    def test_advisory_links_are_rebuilt_from_checked_parts_of_the_stored_record(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            data = os.path.join(tmp, "data")
+            common.write_json_atomic(os.path.join(data, common.cve_relpath("CVE-2026-132825")), {"references": [
+                "https://news.ycombinator.com/item?id=50554038",
+                "https://github.com/ruby/ruby/security/advisories/GHSA-34m4-m9fh-gqp5",
+                "https://github.com/ruby/ruby/security/advisories/GHSA-34m4-m9fh-gqp5/",
+                "http://github.com/ruby/ruby/security/advisories/GHSA-2222-3333-4444",
+                "https://github.com/ruby/../security/advisories/GHSA-2222-3333-4444",
+                "https://github.com/ruby/ruby/security/advisories/GHSA-2222-3333-4444?x=https://evil.example",
+                "https://github.com.evil.example/a/b/security/advisories/GHSA-2222-3333-4444",
+            ]})
+            common.write_json_atomic(os.path.join(data, common.cve_relpath("CVE-2026-0001")), {"references": []})
+            self.assertEqual(collect.advisory_links(data, "CVE-2026-132825"), [
+                "https://api.github.com/repos/ruby/ruby/security-advisories/GHSA-34m4-m9fh-gqp5"])
+            self.assertEqual(collect.advisory_links(data, "CVE-2026-0001"), [])
+            self.assertEqual(collect.advisory_links(data, "not-a-cve"), [])
+
+            class Fetcher:
+                calls = []
+
+                def get(self, url, max_bytes, etag=None, auth=None, any_https_redirect=False):
+                    self.calls.append((url, auth))
+                    return 200, fx.dumps(RUBY_ADVISORY), None
+
+            cfg = {"sources": [{"id": "gh-advisory", "kind": "github_advisory", "parser": "github_advisory",
+                                "every_minutes": 60, "max_per_run": 1, "auth": "github",
+                                "url": "https://api.github.com/repos"}]}
+            common.write_json_atomic(os.path.join(data, "state", "enrich.json"),
+                                     {"CVE-2026-0001": "2026-12-10", "CVE-2026-132825": "2026-12-01"})
+            fetcher = Fetcher()
+            report = collect.run(cfg, os.path.join(data, "state"), os.path.join(tmp, "out"), now=NOW, fetcher=fetcher)
+            # The CVE whose record links no advisory is not asked about and takes no slot.
+            self.assertEqual(fetcher.calls, [
+                ("https://api.github.com/repos/ruby/ruby/security-advisories/GHSA-34m4-m9fh-gqp5", "github")])
+            self.assertEqual(report["cursors"]["gh-advisory"], {"fetched": {"CVE-2026-132825": "2099-01-04"}})
+
+    def test_repositories_named_after_a_cve_become_proof_of_concept_leads(self):
+        out = self.run_parser("gh_poc", POC_SEARCH)
+        kept = [(o["cve"], o["repo"], o["created"], o["stars"]) for o in out if o != "rejected"]
+        self.assertEqual(kept, [
+            ("CVE-2026-132825", "evenomn/CVE-2026-132825", "2026-11-20", 1),
+            ("CVE-2026-132825", "hackpatato/cve_2026_132825-poc", "2026-11-20", 0),
+            ("CVE-2026-1111", "acme/CVE-2026-1111-and-CVE-2026-2222", "2026-11-21", 3),
+            ("CVE-2026-2222", "acme/CVE-2026-1111-and-CVE-2026-2222", "2026-11-21", 3),
+        ])
+        self.assertEqual(out.count("rejected"), 1)   # the repository name that is a path
+        self.assertEqual(self.run_parser("gh_poc", {"total_count": 0, "items": []}), [])
+        with self.assertRaises(ValueError):
+            parse.parse_gh_poc(b"{}", entry(parser="gh_poc"))
+
+    def test_the_sweep_backfills_a_day_at_a_time_then_keeps_up(self):
+        full = fx.dumps({"items": [{"name": "x"}] * collect.POC_PAGE_SIZE})
+
+        class Fetcher:
+            def __init__(self, broken_day=""):
+                self.urls, self.broken_day = [], broken_day
+
+            def get(self, url, max_bytes, etag=None, auth=None, any_https_redirect=False):
+                self.urls.append((url, auth))
+                if self.broken_day and self.broken_day in url:
+                    raise collect.FetchError("HTTP 403")
+                busy = "created%3A2099-01-02" in url and url.endswith("page=1")
+                return 200, full if busy else b'{"items": []}', None
+
+        src = {"id": "gh-poc", "kind": "github_poc", "parser": "gh_poc", "every_minutes": 60, "auth": "github",
+               "url": "https://api.github.com/search/repositories", "q": "cve in:name", "backfill_days": 3,
+               "pages": 5}
+        pauses = []
+        with tempfile.TemporaryDirectory() as tmp:
+            fetcher, writer = Fetcher(), collect.RawWriter(tmp)
+            report, cursor = collect.collect_github_poc(src, fetcher, {}, writer, CONFIG, NOW, pause=pauses.append)
+            self.assertEqual(fetcher.urls[0], (
+                "https://api.github.com/search/repositories?q=cve%20in%3Aname%20created%3A2099-01-01"
+                "&sort=updated&order=desc&per_page=100&page=1", "github"))
+            # A full page asks for the next one; a short page ends the day.
+            self.assertEqual([u.split("created%3A")[1][:10] + u[-7:] for u, _ in fetcher.urls], [
+                "2099-01-01&page=1", "2099-01-02&page=1", "2099-01-02&page=2", "2099-01-03&page=1",
+                "2099-01-04&page=1"])
+            self.assertEqual(pauses, [collect.SEARCH_PAUSE_SECONDS] * 4)
+            self.assertEqual([e["hint"] for e in writer.entries][:2], ["2099-01-01", "2099-01-02"])
+            self.assertEqual((report["status"], report["items"]), ("ok", 5))
+            self.assertEqual(cursor, {"from": "2099-01-03T00:00:00Z"})   # yesterday: search indexes late
+
+            fetcher = Fetcher()
+            collect.collect_github_poc(src, fetcher, cursor, writer, CONFIG, NOW, pause=pauses.append)
+            self.assertEqual(len(fetcher.urls), 2)
+
+            fetcher = Fetcher(broken_day="created%3A2099-01-03")
+            report, cursor = collect.collect_github_poc(src, fetcher, {}, writer, CONFIG, NOW, pause=pauses.append)
+            self.assertEqual((report["status"], cursor), ("ok", {"from": "2099-01-03T00:00:00Z"}))
+            report, cursor = collect.collect_github_poc(src, Fetcher(broken_day="created"), {}, writer, CONFIG, NOW,
+                                                        pause=pauses.append)
+            self.assertEqual((report["status"], cursor), ("error", None))
+
+            # A long backfill is spread over runs.
+            fetcher = Fetcher()
+            _, cursor = collect.collect_github_poc(dict(src, backfill_days=30), fetcher, {}, writer, CONFIG, NOW,
+                                                   pause=pauses.append)
+            self.assertEqual(cursor, {"from": "2098-12-15T00:00:00Z"})
+            self.assertEqual(len({u.split("created%3A")[1][:10] for u, _ in fetcher.urls}), collect.MAX_SWEEP_DAYS)
+
+    def test_new_kinds_are_checked(self):
+        base = {"id": "gh-poc", "kind": "github_poc", "parser": "gh_poc", "every_minutes": 60,
+                "url": "https://api.github.com/search/repositories", "q": "cve in:name", "backfill_days": 30,
+                "pages": 5}
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "s.json")
+            for bad in (dict(base, pages=0), dict(base, backfill_days=365), dict(base, q=""),
+                        dict(base, url="https://evil.example/search"),
+                        {"id": "gh-advisory", "kind": "github_advisory", "parser": "github_advisory",
+                         "every_minutes": 60, "url": "https://evil.example/repos"}):
+                with open(path, "w") as handle:
+                    json.dump({"sources": [bad]}, handle)
+                with self.assertRaises(ValueError):
+                    collect.load_config(path)
+        cfg = collect.load_config(os.path.join(os.path.dirname(__file__), "..", "config", "sources.json"))
+        kinds = {s["id"]: s for s in cfg["sources"]}
+        self.assertEqual((kinds["gh-advisory"]["kind"], kinds["gh-poc"]["kind"]), ("github_advisory", "github_poc"))
+        self.assertTrue(kinds["fix-redhat"].get("refetch"))
+
+    def test_store_keeps_each_raters_latest_word_and_adds_up_repositories(self):
+        def rating(by, severity, score=None):
+            return {"type": "rating", "cve": "CVE-2026-132825", "by": by, "severity": severity, "score": score,
+                    "vector": "", "ident": "", "repo": ""}
+
+        def poc(repo, created, stars=0):
+            return {"type": "poc", "cve": "CVE-2026-132825", "repo": repo, "desc": "", "stars": stars,
+                    "created": created}
+
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "signals", "2026", "132xxx", "CVE-2026-132825.json")
+            stats = store.apply(tmp, [rating("redhat", "high"), poc("a/CVE-2026-132825", "2026-11-20")], NOW)
+            self.assertEqual(stats["signal"], 1)
+            stats = store.apply(tmp, [rating("redhat", "critical", 9.8), rating("github", "critical"),
+                                      poc("b/CVE-2026-132825", "2026-11-24", 2)], NOW)
+            record = common.read_json(path, {})
+            self.assertEqual(record["ratings"]["redhat"]["severity"], "critical")
+            self.assertEqual(sorted(record["ratings"]), ["github", "redhat"])
+            self.assertEqual(record["poc"], {"a/CVE-2026-132825": ["2026-11-20", 0],
+                                             "b/CVE-2026-132825": ["2026-11-24", 2]})
+            self.assertNotIn("signal", store.apply(tmp, [rating("github", "critical")], NOW))   # nothing new
+            many = [poc("o%d/CVE-2026-132825" % n, "2026-11-%02d" % (n % 28 + 1)) for n in range(40)]
+            store.apply(tmp, many, NOW)
+            self.assertEqual(len(common.read_json(path, {})["poc"]), store.POC_PER_CVE)
 
 
 SEARCH_RESULT = {"total_count": 5, "incomplete_results": False, "items": [

@@ -49,6 +49,10 @@ Listed in `config/sources.json`, each with its own interval. A source is fetched
 
 - **Fixed versions:** for each CVE named in news or newly added to KEV, Red Hat's security data API and the per-CVE OSV records that Debian and Ubuntu publish. Known-exploited CVEs are asked about first, 120 per vendor per hour.
 
+- **Second opinions:** how bad a bug is, according to someone other than the CVE record. Red Hat's rating comes with its fix data. `gh-advisory` reads the advisory a project published in its own GitHub repository when the CVE record links to one (these often never reach the shared GitHub Advisory Database: Ruby's are not there, because Ruby itself is not a package). `gh-poc` searches GitHub hourly for new repositories whose name contains a CVE ID, the usual place people publish proof-of-concept code; a new source first goes back 30 days. Only the repository's name, description, stars and creation date are kept; nothing is cloned or opened, and many such repositories are fake or carry malware. Both are stored in `signals/`.
+
+  Why: Ruby2Shell (CVE-2026-132825) was rated 7.4 "local, hard to exploit" in its CVE record, while Ruby's own advisory and Red Hat rated it critical (Red Hat: 9.8, network), and four proof-of-concept repositories appeared within five days. The pipeline saw none of that.
+
 Linux kernel CVEs arrive through the CVE list itself, where the kernel project publishes them. Juniper, F5, VMware and SonicWall publish no machine-readable feed; their bugs still arrive through the CVE list and the news sources.
 
 To add a feed, add an entry with `"kind": "http"` and `"parser": "feed"` (RSS 2.0, Atom and RDF all work). The collector only contacts hosts that appear in this file, and refuses redirects to any other host. The one exception is a source marked `"redirects": "any-https"` (EPSS, which is served through a redirect to a CDN).
@@ -75,6 +79,7 @@ state/wanted.json               CVE records to backfill, and CVEs confirmed unpu
 coverage/<kind>.json            public rules and exploits per CVE: [identifier, title, note]
 coverage/recent.json            CVEs that recently gained their first rule or exploit
 fixes/<year>/<n>xxx/<CVE>.json  fixed package versions per vendor
+signals/<year>/<n>xxx/<CVE>.json  ratings by Red Hat and the maker's GitHub advisory; repositories named after the CVE
 state/enrich.json               CVEs worth asking vendors about, and when each was last named
 tools/repos.json                public repositories that describe themselves as attack tools
 tools/sigma-rules.json          public Sigma rules written for a named tool: path -> [kind, title]
