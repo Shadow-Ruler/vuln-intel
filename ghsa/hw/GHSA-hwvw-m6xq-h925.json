@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-10T01:24:50Z",
+ "id": "GHSA-hwvw-m6xq-h925",
+ "packages": [
+  {
+   "ecosystem": "nuget",
+   "name": "System.Net.Http.WinHttpHandler",
+   "patched": "10.0.16",
+   "range": ">= 10.0.0, <= 10.0.15"
+  }
+ ],
+ "published": "2026-12-08T18:36:55Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-10T01:23:59Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "b43caec1fa21f0f4ae497f77ed8aebb9b94858d49e420c14950842034ea6b2e9",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Duplicate Advisory: Microsoft Security Advisory CVE-2026-133287 - .NET Information Disclosure Vulnerability",
+ "type": "ghsa",
+ "updated": "2026-12-10T00:28:46Z",
+ "withdrawn": true
+}

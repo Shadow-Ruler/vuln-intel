@@ -1,0 +1,87 @@
+{
+ "cve": "CVE-2026-136572",
+ "first_seen": "2026-12-10T01:24:50Z",
+ "id": "GHSA-xvjv-g278-r2pg",
+ "packages": [
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.win-arm64",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.win-x64",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.win-x86",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.linux-arm",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.linux-arm64",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.linux-musl-arm",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.linux-musl-arm64",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.linux-musl-x64",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.linux-x64",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.osx-arm64",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.osx-x64",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  }
+ ],
+ "published": "2026-12-10T00:27:26Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-10T01:23:59Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "b43caec1fa21f0f4ae497f77ed8aebb9b94858d49e420c14950842034ea6b2e9",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Microsoft Security Advisory CVE-2026-136572 - ASP.NET Core Denial of Service Vulnerability",
+ "type": "ghsa",
+ "updated": "2026-12-10T00:27:31Z",
+ "withdrawn": false
+}
