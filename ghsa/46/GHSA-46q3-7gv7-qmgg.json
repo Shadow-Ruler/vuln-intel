@@ -1,0 +1,39 @@
+{
+ "cve": "CVE-2026-47242",
+ "first_seen": "2026-12-10T23:15:41Z",
+ "id": "GHSA-46q3-7gv7-qmgg",
+ "packages": [
+  {
+   "ecosystem": "rubygems",
+   "name": "net-imap",
+   "patched": "0.6.4.1",
+   "range": ">= 0.6.0, <= 0.6.4"
+  },
+  {
+   "ecosystem": "rubygems",
+   "name": "net-imap",
+   "patched": "0.5.15",
+   "range": ">= 0.5.0, <= 0.5.14"
+  },
+  {
+   "ecosystem": "rubygems",
+   "name": "net-imap",
+   "patched": "0.4.25",
+   "range": "< 0.4.25"
+  }
+ ],
+ "published": "2026-06-09T20:31:52Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-10T23:14:51Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "b0a87b0b3ed4ac2d2d94f92cda1f9a93ef8dd28a9f0c0b47469a1a7ac3ee19c6",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Net::IMAP: Command Injection via ID command argument",
+ "type": "ghsa",
+ "updated": "2026-12-10T22:27:01Z",
+ "withdrawn": false
+}

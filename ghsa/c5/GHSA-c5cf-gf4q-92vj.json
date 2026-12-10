@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-126835",
+ "first_seen": "2026-12-10T23:15:41Z",
+ "id": "GHSA-c5cf-gf4q-92vj",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "mongodb",
+   "patched": "7.9.0",
+   "range": ">= 6.7.0, < 7.9.0"
+  }
+ ],
+ "published": "2026-12-10T23:11:32Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-10T23:14:51Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "b0a87b0b3ed4ac2d2d94f92cda1f9a93ef8dd28a9f0c0b47469a1a7ac3ee19c6",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "MongoDB Node.js Driver: OIDC ENVIRONMENT confusion bypasses ALLOWED_HOSTS and leaks human-callback bearer tokens",
+ "type": "ghsa",
+ "updated": "2026-12-10T23:11:37Z",
+ "withdrawn": false
+}
