@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-18948",
+ "first_seen": "2026-12-10T07:06:45Z",
+ "id": "GHSA-gg2p-37pv-v7fq",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "feast",
+   "patched": "0.67.0",
+   "range": "< 0.67.0"
+  }
+ ],
+ "published": "2026-08-10T21:32:07Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-10T07:05:24Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "40938182a47b1e1b1b39e535fd58d2b51e79e7317a88afe40b934a2776f6d59f",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Feast vulnerable to arbitrary code execution via unsafe deserialization of dill-serialized UDFs",
+ "type": "ghsa",
+ "updated": "2026-12-10T06:30:27Z",
+ "withdrawn": false
+}

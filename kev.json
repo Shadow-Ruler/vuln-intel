@@ -14579,6 +14579,15 @@
   "ransomware": "Unknown",
   "vendor": "Apache"
  },
+ "CVE-2026-131530": {
+  "date_added": "2026-12-09",
+  "due_date": "2026-12-12",
+  "first_seen": "2026-12-10T07:06:45Z",
+  "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+  "product": "Secure Email Gateway",
+  "ransomware": "Unknown",
+  "vendor": "Cisco"
+ },
  "CVE-2026-131914": {
   "date_added": "2026-11-24",
   "due_date": "2026-11-27",
@@ -14705,6 +14714,24 @@
   "ransomware": "Unknown",
   "vendor": "Microsoft"
  },
+ "CVE-2026-142748": {
+  "date_added": "2026-12-09",
+  "due_date": "2026-12-12",
+  "first_seen": "2026-12-10T07:06:45Z",
+  "name": "Microsoft .NET Framework Code Injection Vulnerability",
+  "product": ".NET Framework",
+  "ransomware": "Unknown",
+  "vendor": "Microsoft"
+ },
+ "CVE-2026-144435": {
+  "date_added": "2026-12-09",
+  "due_date": "2026-12-23",
+  "first_seen": "2026-12-10T07:06:45Z",
+  "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+  "product": "AI Guardrails and Red Team",
+  "ransomware": "Unknown",
+  "vendor": "F5"
+ },
  "CVE-2026-145693": {
   "date_added": "2026-12-07",
   "due_date": "2026-12-10",
@@ -14713,6 +14740,15 @@
   "product": "Exchange Server",
   "ransomware": "Unknown",
   "vendor": "Microsoft"
+ },
+ "CVE-2026-145717": {
+  "date_added": "2026-12-09",
+  "due_date": "2026-12-12",
+  "first_seen": "2026-12-10T07:06:45Z",
+  "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+  "product": "BIG-IP APM",
+  "ransomware": "Unknown",
+  "vendor": "F5"
  },
  "CVE-2026-15409": {
   "date_added": "2026-07-14",
@@ -15091,6 +15127,15 @@
   "product": "SmarterMail",
   "ransomware": "Known",
   "vendor": "SmarterTools"
+ },
+ "CVE-2026-23871": {
+  "date_added": "2026-12-09",
+  "due_date": "2026-12-23",
+  "first_seen": "2026-12-10T07:06:45Z",
+  "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+  "product": "WhatsApp",
+  "ransomware": "Unknown",
+  "vendor": "Meta Platforms"
  },
  "CVE-2026-24061": {
   "date_added": "2026-01-26",
@@ -15604,6 +15649,15 @@
   "product": "Dawn",
   "ransomware": "Unknown",
   "vendor": "Google"
+ },
+ "CVE-2026-52910": {
+  "date_added": "2026-12-09",
+  "due_date": "2026-12-12",
+  "first_seen": "2026-12-10T07:06:45Z",
+  "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+  "product": "Kernel",
+  "ransomware": "Unknown",
+  "vendor": "Linux"
  },
  "CVE-2026-53266": {
   "date_added": "2026-09-18",
