@@ -190,6 +190,16 @@
    "role": "vendor",
    "status": "ok"
   },
+  "gh-advisory": {
+   "consecutive_errors": 0,
+   "detail": "60 found, 0 not tracked by this vendor, 0 failed",
+   "every_minutes": 60,
+   "last_attempt": "2026-12-10T13:22:28Z",
+   "last_change": "2026-12-10T13:22:28Z",
+   "last_ok": "2026-12-10T13:22:28Z",
+   "role": "ecosystem",
+   "status": "ok"
+  },
   "gh-poc": {
    "consecutive_errors": 0,
    "detail": "11 pages for 10 days of new repositories, 2026-11-10 to 2026-11-19",
@@ -441,5 +451,5 @@
    "status": "ok"
   }
  },
- "updated": "2026-12-10T13:21:04Z"
+ "updated": "2026-12-10T13:23:12Z"
 }
