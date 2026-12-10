@@ -1,0 +1,39 @@
+{
+ "cve": "CVE-2026-47241",
+ "first_seen": "2026-12-10T22:18:56Z",
+ "id": "GHSA-c4fp-cxrr-mj66",
+ "packages": [
+  {
+   "ecosystem": "rubygems",
+   "name": "net-imap",
+   "patched": "0.6.4.1",
+   "range": ">= 0.6.0, <= 0.6.4"
+  },
+  {
+   "ecosystem": "rubygems",
+   "name": "net-imap",
+   "patched": "0.5.15",
+   "range": ">= 0.5.0, <= 0.5.14"
+  },
+  {
+   "ecosystem": "rubygems",
+   "name": "net-imap",
+   "patched": "0.4.25",
+   "range": "< 0.4.25"
+  }
+ ],
+ "published": "2026-06-09T18:36:11Z",
+ "severity": "low",
+ "src": {
+  "fetched_at": "2026-12-10T22:18:01Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "573322b5731d6c55f48af30bd03d95eb71305963a250b9e84303b50508caf062",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Net::IMAP: Denial of Service via incomplete raw argument validation",
+ "type": "ghsa",
+ "updated": "2026-12-10T22:02:01Z",
+ "withdrawn": false
+}
