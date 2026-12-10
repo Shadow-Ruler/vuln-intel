@@ -1,0 +1,153 @@
+{
+ "cve": "CVE-2026-133299",
+ "first_seen": "2026-12-10T02:21:47Z",
+ "id": "GHSA-47mj-p88x-hjwc",
+ "packages": [
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.win-arm64",
+   "patched": "10.0.16",
+   "range": ">= 10.0.0, < 10.0.16"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.win-x64",
+   "patched": "10.0.16",
+   "range": ">= 10.0.0, < 10.0.16"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.win-x86",
+   "patched": "10.0.16",
+   "range": ">= 10.0.0, < 10.0.16"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.linux-arm",
+   "patched": "10.0.16",
+   "range": ">= 10.0.0, < 10.0.16"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.linux-arm64",
+   "patched": "10.0.16",
+   "range": ">= 10.0.0, < 10.0.16"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.linux-musl-arm",
+   "patched": "10.0.16",
+   "range": ">= 10.0.0, < 10.0.16"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.linux-musl-arm64",
+   "patched": "10.0.16",
+   "range": ">= 10.0.0, < 10.0.16"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.linux-musl-x64",
+   "patched": "10.0.16",
+   "range": ">= 10.0.0, < 10.0.16"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.linux-x64",
+   "patched": "10.0.16",
+   "range": ">= 10.0.0, < 10.0.16"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.osx-arm64",
+   "patched": "10.0.16",
+   "range": ">= 10.0.0, < 10.0.16"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.osx-x64",
+   "patched": "10.0.16",
+   "range": ">= 10.0.0, < 10.0.16"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.win-arm64",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.win-x64",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.win-x86",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.linux-arm",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.linux-arm64",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.linux-musl-arm",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.linux-musl-arm64",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.linux-musl-x64",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.linux-x64",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.osx-arm64",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.osx-x64",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  }
+ ],
+ "published": "2026-12-10T01:38:03Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-10T02:20:56Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "add99fb3f9bf51d34da2ffb5a2e13cab5666fa69e17a64f22d3b62436e5be187",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Microsoft Security Advisory CVE-2026-133299 - ASP.NET Core Denial of Service Vulnerability",
+ "type": "ghsa",
+ "updated": "2026-12-10T01:38:09Z",
+ "withdrawn": false
+}
