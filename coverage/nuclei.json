@@ -3471,6 +3471,7 @@
 "CVE-2024-45388":[["http/cves/2024/CVE-2024-45388.yaml","Hoverfly < 1.10.3 - Arbitrary File Read","high"]],
 "CVE-2024-45440":[["http/cves/2024/CVE-2024-45440.yaml","Drupal 11.x-dev - Full Path Disclosure","medium"]],
 "CVE-2024-45488":[["http/cves/2024/CVE-2024-45488.yaml","SafeGuard for Privileged Passwords < 7.5.2 - Authentication Bypass","critical"]],
+"CVE-2024-45506":[["http/cves/2024/CVE-2024-45506.yaml","HAProxy - Denial of Service","high"]],
 "CVE-2024-45507":[["http/cves/2024/CVE-2024-45507.yaml","Apache OFBiz - Remote Code Execution","critical"]],
 "CVE-2024-45519":[["javascript/cves/2024/CVE-2024-45519.yaml","Zimbra Collaboration Suite < 9.0.0 - Remote Code Execution","critical"]],
 "CVE-2024-45591":[["http/cves/2024/CVE-2024-45591.yaml","XWiki Platform - Unauthorized Document History Access","medium"]],
