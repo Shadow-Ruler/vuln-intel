@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-10T00:27:57Z",
+ "id": "GHSA-gxr8-rrgx-433v",
+ "packages": [
+  {
+   "ecosystem": "nuget",
+   "name": "System.Security.Cryptography.Cose",
+   "patched": "10.0.16",
+   "range": ">= 10.0.0, <= 10.0.15"
+  }
+ ],
+ "published": "2026-12-08T18:36:54Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-10T00:26:57Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "d7b5d761daa1d6aac650329835cbf6cf0bf9a3661fb67db47a49780f45c7e64a",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Duplicate Advisory: Microsoft Security Advisory CVE-2026-133286 - .NET Denial of Service Vulnerability",
+ "type": "ghsa",
+ "updated": "2026-12-10T00:09:11Z",
+ "withdrawn": true
+}

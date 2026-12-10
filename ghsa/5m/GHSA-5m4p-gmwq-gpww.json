@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-140253",
+ "first_seen": "2026-12-10T00:27:57Z",
+ "id": "GHSA-5m4p-gmwq-gpww",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "nesbot/carbon",
+   "patched": "3.15.2",
+   "range": ">= 1.25.0, <= 3.15.1"
+  }
+ ],
+ "published": "2026-12-10T00:02:32Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-10T00:26:57Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "d7b5d761daa1d6aac650329835cbf6cf0bf9a3661fb67db47a49780f45c7e64a",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Carbon: CarbonInterval::fromString() takes quadratic time in the number of parts (CPU exhaustion from a long duration string)",
+ "type": "ghsa",
+ "updated": "2026-12-10T00:03:04Z",
+ "withdrawn": false
+}

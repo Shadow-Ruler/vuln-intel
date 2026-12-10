@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-141401",
+ "first_seen": "2026-12-10T00:27:57Z",
+ "id": "GHSA-4x64-245j-54h4",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "css-what",
+   "patched": "8.1.0",
+   "range": ">= 3.0.0, < 8.1.0"
+  }
+ ],
+ "published": "2026-12-10T00:04:39Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-10T00:26:57Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "d7b5d761daa1d6aac650329835cbf6cf0bf9a3661fb67db47a49780f45c7e64a",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers)",
+ "type": "ghsa",
+ "updated": "2026-12-10T00:04:43Z",
+ "withdrawn": false
+}

@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-133286",
+ "first_seen": "2026-12-10T00:27:57Z",
+ "id": "GHSA-8r59-977p-9r4v",
+ "packages": [
+  {
+   "ecosystem": "nuget",
+   "name": "System.Security.Cryptography.Cose",
+   "patched": "10.0.16",
+   "range": ">= 10.0.0, < 10.0.16"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "System.Security.Cryptography.Cose",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  }
+ ],
+ "published": "2026-12-10T00:09:27Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-10T00:26:57Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "d7b5d761daa1d6aac650329835cbf6cf0bf9a3661fb67db47a49780f45c7e64a",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Microsoft Security Advisory CVE-2026-133286 - .NET Denial of Service Vulnerability",
+ "type": "ghsa",
+ "updated": "2026-12-10T00:09:31Z",
+ "withdrawn": false
+}
