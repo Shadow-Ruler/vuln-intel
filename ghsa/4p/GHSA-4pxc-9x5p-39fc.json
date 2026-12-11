@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-95857",
+ "first_seen": "2026-12-11T22:59:23Z",
+ "id": "GHSA-4pxc-9x5p-39fc",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "@circleci/mcp-server-circleci",
+   "patched": "0.19.1",
+   "range": "< 0.19.1"
+  }
+ ],
+ "published": "2026-12-11T22:23:03Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-11T22:58:43Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "f77c4fc981de218097dba253fcd2ace69bcdfce27976a2694066b5b32fa290a3",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "CircleCI MCP Server: Path Traversal / Arbitrary File Write",
+ "type": "ghsa",
+ "updated": "2026-12-11T22:23:05Z",
+ "withdrawn": false
+}

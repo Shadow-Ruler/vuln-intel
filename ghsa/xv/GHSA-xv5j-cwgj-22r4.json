@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-95858",
+ "first_seen": "2026-12-11T22:59:23Z",
+ "id": "GHSA-xv5j-cwgj-22r4",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "@circleci/mcp-server-circleci",
+   "patched": "0.19.2",
+   "range": ">= 0.16.1, <= 0.19.1"
+  }
+ ],
+ "published": "2026-12-11T22:26:20Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-11T22:58:43Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "f77c4fc981de218097dba253fcd2ace69bcdfce27976a2694066b5b32fa290a3",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when request auth is disabled (Host/Origin bypass)",
+ "type": "ghsa",
+ "updated": "2026-12-11T22:26:22Z",
+ "withdrawn": false
+}

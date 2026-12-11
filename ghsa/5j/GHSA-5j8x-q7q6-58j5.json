@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-87001",
+ "first_seen": "2026-12-11T22:59:23Z",
+ "id": "GHSA-5j8x-q7q6-58j5",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "openlore",
+   "patched": "2.1.8",
+   "range": "<= 2.1.7"
+  }
+ ],
+ "published": "2026-12-11T22:19:34Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-11T22:58:43Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "f77c4fc981de218097dba253fcd2ace69bcdfce27976a2694066b5b32fa290a3",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "OpenLore: Path Traversal in OpenLore Spec-Generation Writer via Unsanitized LLM-Derived domain Field",
+ "type": "ghsa",
+ "updated": "2026-12-11T22:19:40Z",
+ "withdrawn": false
+}

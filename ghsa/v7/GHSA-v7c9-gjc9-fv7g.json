@@ -6,22 +6,22 @@
   {
    "ecosystem": "composer",
    "name": "tastyigniter/ti-ext-payregister",
-   "patched": "",
-   "range": ">= 4.0.0, < 4.3.1"
+   "patched": "4.1.2",
+   "range": ">= 4.0.0, < 4.1.2"
   }
  ],
  "published": "2026-12-03T00:38:15Z",
  "severity": "high",
  "src": {
-  "fetched_at": "2026-12-04T21:52:47Z",
+  "fetched_at": "2026-12-11T22:58:43Z",
   "origin": "ghsa",
   "role": "ecosystem",
-  "sha256": "ccaafa1e3c29ebc31a5b5398f2aa32e4e2b1f6d72cb0f93f5b4fcee037a004d1",
+  "sha256": "f77c4fc981de218097dba253fcd2ace69bcdfce27976a2694066b5b32fa290a3",
   "source": "ghsa",
   "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
  },
  "summary": "TastyIgniter: Forged Webhook Payload Leads to Order Fraud Without Payment",
  "type": "ghsa",
- "updated": "2026-12-03T00:38:16Z",
+ "updated": "2026-12-11T22:57:36Z",
  "withdrawn": false
 }

@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-11T22:59:23Z",
+ "id": "GHSA-g5c8-w9fp-h5vm",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "convex-helpers",
+   "patched": "0.1.127",
+   "range": ">= 0.1.64, < 0.1.127"
+  }
+ ],
+ "published": "2026-12-11T22:28:20Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-11T22:58:43Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "f77c4fc981de218097dba253fcd2ace69bcdfce27976a2694066b5b32fa290a3",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "convex-helpers stream and paginator cursors can bypass index range constraints",
+ "type": "ghsa",
+ "updated": "2026-12-11T22:28:22Z",
+ "withdrawn": false
+}

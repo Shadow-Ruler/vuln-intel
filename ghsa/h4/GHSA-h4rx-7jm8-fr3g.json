@@ -1,0 +1,63 @@
+{
+ "cve": "CVE-2026-149199",
+ "first_seen": "2026-12-11T22:59:23Z",
+ "id": "GHSA-h4rx-7jm8-fr3g",
+ "packages": [
+  {
+   "ecosystem": "nuget",
+   "name": "CliInvoke",
+   "patched": "2.10.8",
+   "range": "= 2.8.5"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "CliInvoke",
+   "patched": "2.10.8",
+   "range": "= 2.9.4"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "CliInvoke",
+   "patched": "2.10.8",
+   "range": ">= 2.10.5, <= 2.10.7"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "CliInvoke",
+   "patched": "2.11.5",
+   "range": ">= 2.11.0, <= 2.11.4"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "CliInvoke",
+   "patched": "3.0.3",
+   "range": ">= 3.0.0-beta.2, <= 3.0.2"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "CliInvoke",
+   "patched": "3.1.0-beta.2",
+   "range": ">= 3.1.0-alpha.1, <= 3.1.0-beta.1"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "AlastairLundy.CliInvoke",
+   "patched": "",
+   "range": "= 2.0.2"
+  }
+ ],
+ "published": "2026-12-11T22:31:31Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-11T22:58:43Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "f77c4fc981de218097dba253fcd2ace69bcdfce27976a2694066b5b32fa290a3",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "CliInvoke has argument injection via missing option terminator in RunnerConfigurationFactory non-shell branch",
+ "type": "ghsa",
+ "updated": "2026-12-11T22:31:38Z",
+ "withdrawn": false
+}
