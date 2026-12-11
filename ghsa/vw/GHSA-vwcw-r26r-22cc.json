@@ -1,5 +1,5 @@
 {
- "cve": "",
+ "cve": "CVE-2026-149038",
  "first_seen": "2026-12-09T01:39:26Z",
  "id": "GHSA-vwcw-r26r-22cc",
  "packages": [
@@ -19,15 +19,15 @@
  "published": "2026-12-09T00:46:30Z",
  "severity": "high",
  "src": {
-  "fetched_at": "2026-12-10T00:26:57Z",
+  "fetched_at": "2026-12-11T22:02:03Z",
   "origin": "ghsa",
   "role": "ecosystem",
-  "sha256": "d7b5d761daa1d6aac650329835cbf6cf0bf9a3661fb67db47a49780f45c7e64a",
+  "sha256": "6a8bc2e4b9b03192de9f85b9b14a6214ffc4e2e8696809a3917f062bb9db2fda",
   "source": "ghsa",
   "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
  },
  "summary": "Delegated django CMS administrators can take over superuser accounts",
  "type": "ghsa",
- "updated": "2026-12-09T00:46:33Z",
+ "updated": "2026-12-11T21:22:04Z",
  "withdrawn": false
 }

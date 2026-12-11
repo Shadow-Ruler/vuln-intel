@@ -370,8 +370,9 @@
   "status": "missing"
  },
  "CVE-2026-149744": {
+  "checked": "2026-12-11T22:02:54Z",
   "since": "2026-12-11T21:05:58Z",
-  "status": "pending"
+  "status": "missing"
  },
  "CVE-2026-18724": {
   "checked": "2026-12-07T20:12:58Z",
