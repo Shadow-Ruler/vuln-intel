@@ -89,26 +89,6 @@
   "since": "2026-12-10T00:27:57Z",
   "status": "missing"
  },
- "CVE-2026-126927": {
-  "checked": "2026-12-10T17:34:56Z",
-  "since": "2026-12-10T16:36:28Z",
-  "status": "missing"
- },
- "CVE-2026-126928": {
-  "checked": "2026-12-10T17:34:56Z",
-  "since": "2026-12-10T16:36:28Z",
-  "status": "missing"
- },
- "CVE-2026-126929": {
-  "checked": "2026-12-10T17:34:56Z",
-  "since": "2026-12-10T16:36:28Z",
-  "status": "missing"
- },
- "CVE-2026-126930": {
-  "checked": "2026-12-10T17:34:56Z",
-  "since": "2026-12-10T16:36:28Z",
-  "status": "missing"
- },
  "CVE-2026-127759": {
   "checked": "2026-12-04T01:00:36Z",
   "since": "2026-12-04T00:02:53Z",
@@ -180,11 +160,25 @@
   "status": "missing"
  },
  "CVE-2026-148997": {
+  "checked": "2026-12-11T18:14:45Z",
   "since": "2026-12-11T17:46:22Z",
-  "status": "pending"
+  "status": "missing"
  },
  "CVE-2026-149049": {
+  "checked": "2026-12-11T18:14:45Z",
   "since": "2026-12-11T17:46:22Z",
+  "status": "missing"
+ },
+ "CVE-2026-149050": {
+  "since": "2026-12-11T18:14:45Z",
+  "status": "pending"
+ },
+ "CVE-2026-149053": {
+  "since": "2026-12-11T18:14:45Z",
+  "status": "pending"
+ },
+ "CVE-2026-149058": {
+  "since": "2026-12-11T18:14:45Z",
   "status": "pending"
  },
  "CVE-2026-149719": {
@@ -433,8 +427,9 @@
   "status": "missing"
  },
  "CVE-2026-79062": {
+  "checked": "2026-12-11T18:14:45Z",
   "since": "2026-12-11T17:46:22Z",
-  "status": "pending"
+  "status": "missing"
  },
  "CVE-2026-82373": {
   "checked": "2026-12-01T02:37:45Z",

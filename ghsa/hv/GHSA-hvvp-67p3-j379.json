@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-67532",
+ "first_seen": "2026-12-11T18:14:45Z",
+ "id": "GHSA-hvvp-67p3-j379",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "@frontmcp/auth",
+   "patched": "1.5.4",
+   "range": "< 1.5.4"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@frontmcp/sdk",
+   "patched": "1.5.4",
+   "range": "< 1.5.4"
+  }
+ ],
+ "published": "2026-12-11T17:53:21Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-11T18:14:01Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "8189b5e60ea2e46aae33630399c2e47a82fe549cbc736b23bc79ec15443aa4f3",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "FrontMCP: Transparent JWT Issuer and Audience Validation Bypass in `@frontmcp/auth` and `@frontmcp/sdk`",
+ "type": "ghsa",
+ "updated": "2026-12-11T17:53:24Z",
+ "withdrawn": false
+}

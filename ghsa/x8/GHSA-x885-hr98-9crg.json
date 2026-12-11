@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-85991",
+ "first_seen": "2026-12-11T18:14:45Z",
+ "id": "GHSA-x885-hr98-9crg",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/vshulcz/deja-vu",
+   "patched": "0.13.0",
+   "range": "<= 0.12.0"
+  }
+ ],
+ "published": "2026-12-11T17:49:50Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-11T18:14:01Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "8189b5e60ea2e46aae33630399c2e47a82fe549cbc736b23bc79ec15443aa4f3",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "deja-vu: Agent config backups can expose credentials and crafted session IDs can alter resume commands",
+ "type": "ghsa",
+ "updated": "2026-12-11T17:49:52Z",
+ "withdrawn": false
+}

@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-85710",
+ "first_seen": "2026-12-11T18:14:45Z",
+ "id": "GHSA-qh3v-q696-68m4",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "middleware-if-unless",
+   "patched": "1.6.1",
+   "range": "= 1.6.0"
+  }
+ ],
+ "published": "2026-12-11T17:59:31Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-11T18:14:01Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "8189b5e60ea2e46aae33630399c2e47a82fe549cbc736b23bc79ec15443aa4f3",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "middleware-if-unless: Route Cache Collision Enables Authentication Middleware Bypass",
+ "type": "ghsa",
+ "updated": "2026-12-11T17:59:36Z",
+ "withdrawn": false
+}
