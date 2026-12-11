@@ -1,0 +1,93 @@
+{
+ "cve": "CVE-2026-133290",
+ "first_seen": "2026-12-11T00:12:56Z",
+ "id": "GHSA-h75v-rcgg-854x",
+ "packages": [
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.linux-arm",
+   "patched": "10.0.16",
+   "range": ">= 10.0.0, <= 10.0.15"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.linux-arm64",
+   "patched": "10.0.16",
+   "range": ">= 10.0.0, <= 10.0.15"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.linux-musl-arm",
+   "patched": "10.0.16",
+   "range": ">= 10.0.0, <= 10.0.15"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.linux-musl-arm64",
+   "patched": "10.0.16",
+   "range": ">= 10.0.0, <= 10.0.15"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.linux-musl-x64",
+   "patched": "10.0.16",
+   "range": ">= 10.0.0, <= 10.0.15"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.linux-x64",
+   "patched": "10.0.16",
+   "range": ">= 10.0.0, <= 10.0.15"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.linux-arm",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.linux-arm64",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.linux-musl-arm",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.linux-musl-arm64",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.linux-musl-x64",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.linux-x64",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  }
+ ],
+ "published": "2026-12-11T00:06:57Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-11T00:11:54Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "f737092f73fd7e542e6247bce33f427fd46c960d9607a0ed1120d15620f9ec92",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Microsoft Security Advisory CVE-2026-133290 - ASP.NET Core Elevation of Privilege Vulnerability",
+ "type": "ghsa",
+ "updated": "2026-12-11T00:07:02Z",
+ "withdrawn": false
+}

@@ -14219,6 +14219,15 @@
   "ransomware": "Unknown",
   "vendor": "Palo Alto Networks"
  },
+ "CVE-2026-0342": {
+  "date_added": "2026-12-10",
+  "due_date": "2026-12-24",
+  "first_seen": "2026-12-11T00:12:56Z",
+  "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+  "product": "PAN-OS",
+  "ransomware": "Unknown",
+  "vendor": "Palo Alto Networks"
+ },
  "CVE-2026-0770": {
   "date_added": "2026-07-21",
   "due_date": "2026-07-24",
@@ -14317,6 +14326,15 @@
   "product": "Sentry",
   "ransomware": "Unknown",
   "vendor": "Ivanti"
+ },
+ "CVE-2026-105519": {
+  "date_added": "2026-12-10",
+  "due_date": "2026-12-13",
+  "first_seen": "2026-12-11T00:12:56Z",
+  "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+  "product": "Windows",
+  "ransomware": "Unknown",
+  "vendor": "Microsoft"
  },
  "CVE-2026-106931": {
   "date_added": "2026-10-20",
@@ -14705,6 +14723,15 @@
   "ransomware": "Unknown",
   "vendor": "Drupal"
  },
+ "CVE-2026-136858": {
+  "date_added": "2026-12-10",
+  "due_date": "2026-12-13",
+  "first_seen": "2026-12-11T00:12:56Z",
+  "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+  "product": "TeamCity",
+  "ransomware": "Unknown",
+  "vendor": "JetBrains"
+ },
  "CVE-2026-139934": {
   "date_added": "2026-12-04",
   "due_date": "2026-12-07",
@@ -14720,7 +14747,7 @@
   "first_seen": "2026-12-10T07:06:45Z",
   "name": "Microsoft .NET Framework Code Injection Vulnerability",
   "product": ".NET Framework",
-  "ransomware": "Unknown",
+  "ransomware": "Known",
   "vendor": "Microsoft"
  },
  "CVE-2026-144435": {
@@ -14749,6 +14776,15 @@
   "product": "BIG-IP APM",
   "ransomware": "Unknown",
   "vendor": "F5"
+ },
+ "CVE-2026-147577": {
+  "date_added": "2026-12-10",
+  "due_date": "2026-12-13",
+  "first_seen": "2026-12-11T00:12:56Z",
+  "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+  "product": "FortiAnalyzer and FortiManager",
+  "ransomware": "Unknown",
+  "vendor": "Fortinet"
  },
  "CVE-2026-15409": {
   "date_added": "2026-07-14",
