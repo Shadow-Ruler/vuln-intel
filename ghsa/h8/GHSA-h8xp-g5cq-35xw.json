@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-85273",
+ "first_seen": "2026-12-11T01:10:57Z",
+ "id": "GHSA-h8xp-g5cq-35xw",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "braintrust",
+   "patched": "3.23.1",
+   "range": ">= 0.4.0, < 3.23.1"
+  }
+ ],
+ "published": "2026-12-11T00:35:49Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-11T01:09:03Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "836c8b311ba58d5257bbd0171619592e865fad753ed3a9592b205a9ffc80a351",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Braintrust: Claude Agent SDK instrumentation may record API keys in Braintrust trace metadata",
+ "type": "ghsa",
+ "updated": "2026-12-11T00:35:52Z",
+ "withdrawn": false
+}

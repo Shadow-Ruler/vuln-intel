@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-62358",
+ "first_seen": "2026-12-11T01:10:57Z",
+ "id": "GHSA-2c7x-4vwq-c58v",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "de.tk.opensource:secon-tool",
+   "patched": "1.2.2",
+   "range": "< 1.2.2"
+  }
+ ],
+ "published": "2026-12-11T00:22:27Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-11T01:09:03Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "836c8b311ba58d5257bbd0171619592e865fad753ed3a9592b205a9ffc80a351",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "secon-tool: Signature Verification Bypass via Unsigned CMS Message",
+ "type": "ghsa",
+ "updated": "2026-12-11T00:22:30Z",
+ "withdrawn": false
+}

@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-81191",
+ "first_seen": "2026-12-11T01:10:57Z",
+ "id": "GHSA-mq5m-fmj8-28hr",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "io.micronaut.grpc:micronaut-protobuff-json-support",
+   "patched": "4.13.0",
+   "range": ">= 4.11.0, < 4.13.0"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "io.micronaut.grpc:micronaut-protobuff-json-support",
+   "patched": "5.0.1",
+   "range": ">= 5.0.0-M1, < 5.0.1"
+  }
+ ],
+ "published": "2026-12-11T00:26:08Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-11T01:09:03Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "836c8b311ba58d5257bbd0171619592e865fad753ed3a9592b205a9ffc80a351",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Micronaut gRPC JSON proxy aggregates unbounded server-streaming responses into memory",
+ "type": "ghsa",
+ "updated": "2026-12-11T00:26:11Z",
+ "withdrawn": false
+}

@@ -1,0 +1,93 @@
+{
+ "cve": "CVE-2026-133301",
+ "first_seen": "2026-12-11T01:10:57Z",
+ "id": "GHSA-jwwr-vjj5-fwh3",
+ "packages": [
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.linux-arm",
+   "patched": "10.0.16",
+   "range": ">= 10.0.0, < 10.0.16"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.linux-arm64",
+   "patched": "10.0.16",
+   "range": ">= 10.0.0, < 10.0.16"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.linux-musl-arm",
+   "patched": "10.0.16",
+   "range": ">= 10.0.0, < 10.0.16"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.linux-musl-arm64",
+   "patched": "10.0.16",
+   "range": ">= 10.0.0, < 10.0.16"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.linux-musl-x64",
+   "patched": "10.0.16",
+   "range": ">= 10.0.0, < 10.0.16"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.linux-x64",
+   "patched": "10.0.16",
+   "range": ">= 10.0.0, < 10.0.16"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.linux-arm",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.linux-arm64",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.linux-musl-arm",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.linux-musl-arm64",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.linux-musl-x64",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.linux-x64",
+   "patched": "11.0.1",
+   "range": "= 11.0.0"
+  }
+ ],
+ "published": "2026-12-11T00:17:32Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-11T01:09:03Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "836c8b311ba58d5257bbd0171619592e865fad753ed3a9592b205a9ffc80a351",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Microsoft Security Advisory CVE-2026-133301 - .NET Security Feature Bypass Vulnerability",
+ "type": "ghsa",
+ "updated": "2026-12-11T00:17:36Z",
+ "withdrawn": false
+}

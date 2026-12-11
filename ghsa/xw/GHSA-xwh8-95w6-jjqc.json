@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-77515",
+ "first_seen": "2026-12-11T01:10:57Z",
+ "id": "GHSA-xwh8-95w6-jjqc",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "riari/laravel-forum",
+   "patched": "7.0.4",
+   "range": ">= 7.0.3, < 7.0.4"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "riari/laravel-forum",
+   "patched": "8.0.2",
+   "range": ">= 8.0.0, < 8.0.2"
+  }
+ ],
+ "published": "2026-12-11T00:20:24Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-11T01:09:03Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "836c8b311ba58d5257bbd0171619592e865fad753ed3a9592b205a9ffc80a351",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Laravel Forum: Stored XSS in Pending Approval queue (blade-tailwind preset)",
+ "type": "ghsa",
+ "updated": "2026-12-11T00:20:27Z",
+ "withdrawn": false
+}

@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-63631",
+ "first_seen": "2026-12-11T01:10:57Z",
+ "id": "GHSA-r7g8-78wq-m666",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/kubeflow/hub",
+   "patched": "0.3.11",
+   "range": "< 0.3.11"
+  }
+ ],
+ "published": "2026-12-11T00:34:16Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-11T01:09:03Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "836c8b311ba58d5257bbd0171619592e865fad753ed3a9592b205a9ffc80a351",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Kubeflow Model Registry allows cross-tenant access through an overly broad Istio authorization policy",
+ "type": "ghsa",
+ "updated": "2026-12-11T00:34:22Z",
+ "withdrawn": false
+}

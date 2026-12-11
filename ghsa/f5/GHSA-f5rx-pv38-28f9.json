@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-63185",
+ "first_seen": "2026-12-11T01:10:57Z",
+ "id": "GHSA-f5rx-pv38-28f9",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "bracex",
+   "patched": "3.0",
+   "range": "< 3.0"
+  }
+ ],
+ "published": "2026-12-11T00:33:22Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-11T01:09:03Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "836c8b311ba58d5257bbd0171619592e865fad753ed3a9592b205a9ffc80a351",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Bracex: Denial of Service via Exponential-Time Backtracking on Unbalanced Braces",
+ "type": "ghsa",
+ "updated": "2026-12-11T00:33:24Z",
+ "withdrawn": false
+}

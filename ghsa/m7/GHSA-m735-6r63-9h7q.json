@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-82400",
+ "first_seen": "2026-12-11T01:10:57Z",
+ "id": "GHSA-m735-6r63-9h7q",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "@opena2a/aim-sdk",
+   "patched": "1.0.3",
+   "range": ">= 1.0.0, < 1.0.3"
+  }
+ ],
+ "published": "2026-12-11T00:32:17Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-11T01:09:03Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "836c8b311ba58d5257bbd0171619592e865fad753ed3a9592b205a9ffc80a351",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "OpenA2A AIM: Delegation verification does not enforce the signed expiry window (expired delegations verify as valid)",
+ "type": "ghsa",
+ "updated": "2026-12-11T00:32:20Z",
+ "withdrawn": false
+}

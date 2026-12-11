@@ -1,0 +1,39 @@
+{
+ "cve": "CVE-2026-77624",
+ "first_seen": "2026-12-11T01:10:57Z",
+ "id": "GHSA-xx8h-gw9m-m95p",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/akuity/kargo",
+   "patched": "1.9.10",
+   "range": ">= 0.1.0, < 1.9.10"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/akuity/kargo",
+   "patched": "1.10.9",
+   "range": ">= 1.10.0, < 1.10.9"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/akuity/kargo",
+   "patched": "1.11.12",
+   "range": ">= 1.11.0, < 1.11.12"
+  }
+ ],
+ "published": "2026-12-11T00:25:37Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-11T01:09:03Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "836c8b311ba58d5257bbd0171619592e865fad753ed3a9592b205a9ffc80a351",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Kargo: Privilege escalation via Generic Resource Creation API Endpoints",
+ "type": "ghsa",
+ "updated": "2026-12-11T00:25:43Z",
+ "withdrawn": false
+}

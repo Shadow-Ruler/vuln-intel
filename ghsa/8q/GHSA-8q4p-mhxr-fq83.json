@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-85989",
+ "first_seen": "2026-12-11T01:10:57Z",
+ "id": "GHSA-8q4p-mhxr-fq83",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "@tinyhttp/res",
+   "patched": "2.2.13",
+   "range": ">= 2.2.11, < 2.2.13"
+  }
+ ],
+ "published": "2026-12-11T00:38:47Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-11T01:09:03Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "836c8b311ba58d5257bbd0171619592e865fad753ed3a9592b205a9ffc80a351",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "tinyhttp: Open Redirect via Backslash Preservation in @tinyhttp/res",
+ "type": "ghsa",
+ "updated": "2026-12-11T00:38:52Z",
+ "withdrawn": false
+}

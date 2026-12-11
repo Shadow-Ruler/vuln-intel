@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-11T01:10:57Z",
+ "id": "GHSA-h489-v54c-63f6",
+ "packages": [
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.linux-arm",
+   "patched": "10.0.16",
+   "range": ">= 10.0.0, <= 10.0.15"
+  }
+ ],
+ "published": "2026-12-08T18:36:55Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-11T01:09:03Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "836c8b311ba58d5257bbd0171619592e865fad753ed3a9592b205a9ffc80a351",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Duplicate Advisory: Microsoft Security Advisory CVE-2026-133284 - .NET Security Feature Bypass Vulnerability",
+ "type": "ghsa",
+ "updated": "2026-12-11T00:15:47Z",
+ "withdrawn": true
+}

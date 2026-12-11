@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-62678",
+ "first_seen": "2026-12-11T01:10:57Z",
+ "id": "GHSA-33x2-jv8j-4cxv",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "kanban",
+   "patched": "0.1.66",
+   "range": "<= 0.1.65"
+  }
+ ],
+ "published": "2026-12-11T00:24:15Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-11T01:09:03Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "836c8b311ba58d5257bbd0171619592e865fad753ed3a9592b205a9ffc80a351",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Kanban: Command Execution via `runCommand` API is possible through DNS Rebinding",
+ "type": "ghsa",
+ "updated": "2026-12-11T00:24:18Z",
+ "withdrawn": false
+}

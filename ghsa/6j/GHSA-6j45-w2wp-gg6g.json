@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-85722",
+ "first_seen": "2026-12-11T01:10:57Z",
+ "id": "GHSA-6j45-w2wp-gg6g",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "@tinyhttp/send",
+   "patched": "2.2.6",
+   "range": "< 2.2.6"
+  }
+ ],
+ "published": "2026-12-11T00:37:22Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-11T01:09:03Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "836c8b311ba58d5257bbd0171619592e865fad753ed3a9592b205a9ffc80a351",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "tinyhttp: Path Traversal in `res.sendFile()` and `res.download()` when `root` option is not specified.",
+ "type": "ghsa",
+ "updated": "2026-12-11T00:37:26Z",
+ "withdrawn": false
+}

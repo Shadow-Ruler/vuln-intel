@@ -1,0 +1,45 @@
+{
+ "cve": "CVE-2026-77402",
+ "first_seen": "2026-12-11T01:10:57Z",
+ "id": "GHSA-c84m-p8px-4wpx",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "spiral/framework",
+   "patched": "3.13.1",
+   "range": "< 3.13.1"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "spiral/framework",
+   "patched": "3.17.1",
+   "range": ">= 3.14.0, < 3.17.1"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "spiral/session",
+   "patched": "3.13.1",
+   "range": "< 3.13.1"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "spiral/session",
+   "patched": "3.17.1",
+   "range": ">= 3.14.0, < 3.17.1"
+  }
+ ],
+ "published": "2026-12-11T00:27:41Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-11T01:09:03Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "836c8b311ba58d5257bbd0171619592e865fad753ed3a9592b205a9ffc80a351",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Spiral Framework: Session id path traversal in spiral/session leading to arbitrary file write",
+ "type": "ghsa",
+ "updated": "2026-12-11T00:27:44Z",
+ "withdrawn": false
+}

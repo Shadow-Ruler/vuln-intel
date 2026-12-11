@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-62981",
+ "first_seen": "2026-12-11T01:10:57Z",
+ "id": "GHSA-q3p5-v4g2-85hm",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "bracex",
+   "patched": "2.7",
+   "range": "<= 2.6"
+  }
+ ],
+ "published": "2026-12-11T00:29:07Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-11T01:09:03Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "836c8b311ba58d5257bbd0171619592e865fad753ed3a9592b205a9ffc80a351",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Bracex: Denial of Service via Omission of Empty Comma-Slot Counting",
+ "type": "ghsa",
+ "updated": "2026-12-11T00:29:10Z",
+ "withdrawn": false
+}
