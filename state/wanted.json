@@ -235,16 +235,19 @@
   "status": "missing"
  },
  "CVE-2026-142566": {
+  "checked": "2026-12-11T23:56:21Z",
   "since": "2026-12-11T23:27:53Z",
-  "status": "pending"
+  "status": "missing"
  },
  "CVE-2026-142567": {
+  "checked": "2026-12-11T23:56:21Z",
   "since": "2026-12-11T23:27:53Z",
-  "status": "pending"
+  "status": "missing"
  },
  "CVE-2026-142568": {
+  "checked": "2026-12-11T23:56:21Z",
   "since": "2026-12-11T23:27:53Z",
-  "status": "pending"
+  "status": "missing"
  },
  "CVE-2026-145151": {
   "checked": "2026-12-11T19:11:47Z",

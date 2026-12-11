@@ -1,0 +1,33 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-11T23:56:21Z",
+ "id": "GHSA-xgcf-vwwf-555c",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "@wbce-d9/api",
+   "patched": "12.9.1",
+   "range": "<= 12.9.0"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@wbce-d9/directus9",
+   "patched": "12.0.29",
+   "range": "<= 12.0.28"
+  }
+ ],
+ "published": "2026-12-11T23:55:22Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-11T23:55:42Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "f342ef7a16763486d5d43bc4ca437967d05af75c4daa049e745321e6fdedd6c7",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "d9: Directus GraphQL Field Duplication Denial of Service",
+ "type": "ghsa",
+ "updated": "2026-12-11T23:55:24Z",
+ "withdrawn": false
+}
