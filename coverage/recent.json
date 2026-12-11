@@ -4,6 +4,7 @@
 "CVE-2005-1921":{"kinds":["nuclei"],"day":"2026-12-08"},
 "CVE-2006-3945":{"kinds":["exploitdb"],"day":"2026-12-10","first_exploit":true},
 "CVE-2006-7067":{"kinds":["exploitdb"],"day":"2026-12-10","first_exploit":true},
+"CVE-2017-20292":{"kinds":["exploitdb"],"day":"2026-12-11","first_exploit":true},
 "CVE-2017-7529":{"kinds":["nuclei"],"day":"2026-12-07"},
 "CVE-2018-14667":{"kinds":["nuclei"],"day":"2026-12-02"},
 "CVE-2018-25270":{"kinds":["exploitdb","nuclei"],"day":"2026-12-02"},
