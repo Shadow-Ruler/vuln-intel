@@ -8,11 +8,11 @@
   "sha256": "b0e3c70a70da459b1e07bd67bd8178ea558aac4963f81ceaac991ba7243005a2"
  },
  "archlinux": {
-  "sha256": "8ba6b1bfbdcdb7153d6759e51bfbad7d245a38759d399a7d685c84682a87b0ad"
+  "sha256": "fb968759720d7a1249a5a4cd87dfcb40b12b0982b7b20cad2f85287b6a1cfd89"
  },
  "bleepingcomputer": {
-  "etag": "6d9b3cd1d4c590ad597e25259d1de30a",
-  "sha256": "9c191a51c22fe45a1b40ce533135556808528dda0ad2f4597a23e29b45fb34a8"
+  "etag": "324731e054cf5682999e9243ca299ede",
+  "sha256": "d338b4130e014031550610b0225cd4cb462b9f44e0ab481fcfdde0439f7acd44"
  },
  "cert-fr": {
   "etag": "\"94924f6ea0013ba1528559460c9d7fcb\"",
@@ -31,7 +31,7 @@
   "sha256": "87e1f25cb9791eb04a9454fefaf91b5ee306bb4d6da2a8ea9bf10dc4ee220d02"
  },
  "cvelist": {
-  "fetch_time": "2026-12-11T07:46:37Z"
+  "fetch_time": "2026-12-11T08:36:52Z"
  },
  "debian": {
   "etag": "\"3fe1-6625344f6c9fb;66253bbe55350",
@@ -9039,13 +9039,13 @@
   "sha256": "836c8b311ba58d5257bbd0171619592e865fad753ed3a9592b205a9ffc80a351"
  },
  "hn-cve": {
-  "sha256": "39f05d90b3340933ee14985ee702f0b5c6667d6f15daad7dc11fab6af2493a8e"
+  "sha256": "8b1b1a00386f33d15e119deda9f80cbf3402678ee954bce5b66d98ffffafaf64"
  },
  "hn-rce": {
-  "sha256": "61f6461f7b52600dfd992d2028d07ac6d8b6ca08ab46bf4ad8b3cd91f74fec28"
+  "sha256": "4c07f4192cfc7fd60468626868c7f48fb60e6032c16b11aa9454d4a1da861e3c"
  },
  "hn-vuln": {
-  "sha256": "ccc25bb8d509b63e86f39a3982845f8ac3790f8a80eb4e7974ddcfc459d22a25"
+  "sha256": "b96ebbfc805971e5a0b4ad328eacf2c622f769a23ae8c752a5bf1ebd72914538"
  },
  "kev": {
   "etag": "W/\"709c9497a0f3bf20e1289b066498880c2929e07e0397d5200c1628f09d064783\"",
@@ -9099,7 +9099,7 @@
   "sha256": "333d241e6ecfc004e8a1ce9e87328cf889fd91dbf82dd75aa63a7310ead94409"
  },
  "thehackernews": {
-  "sha256": "f529c072ae63c7e6fe173bce1e64b1172ec4416dbef377f7ba4ac70d4a84fc34"
+  "sha256": "a0385cd0d9b59e363c0c962b4f8b62857ba55b904a06083c581090477aebb6f3"
  },
  "ubuntu": {
   "sha256": "28d4a29445f0157ecc690e2f7b01932e6f23af464fb176b8a592b5f1f201a3fe"
@@ -9116,6 +9116,6 @@
   "sha256": "abba5b2f3f2237458d42103245f98e5f70cd98f83ee69a78bb572e2d5be8024c"
  },
  "zdi": {
-  "sha256": "1dca1534af5c16a28a25bccac56500fc9b20720606bd59b924b19bf49dec2a89"
+  "sha256": "b0ffb5d7d26115d58a253b7e94bf819ccb28bb1a192f1ed66be1c3e80a13b3bb"
  }
 }
