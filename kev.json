@@ -14741,6 +14741,15 @@
   "ransomware": "Unknown",
   "vendor": "Microsoft"
  },
+ "CVE-2026-140097": {
+  "date_added": "2026-12-11",
+  "due_date": "2026-12-14",
+  "first_seen": "2026-12-12T07:31:42Z",
+  "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
+  "product": "Vite",
+  "ransomware": "Unknown",
+  "vendor": "Vite"
+ },
  "CVE-2026-142748": {
   "date_added": "2026-12-09",
   "due_date": "2026-12-12",
