@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-12T00:53:42Z",
+ "id": "GHSA-gmj2-gq3j-vqmj",
+ "packages": [
+  {
+   "ecosystem": "swift",
+   "name": "github.com/sparkle-project/Sparkle",
+   "patched": "2.9.5",
+   "range": "<= 2.9.4"
+  }
+ ],
+ "published": "2026-12-12T00:33:23Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-12T00:52:37Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "995b053b3df39825baab23780876f2f4d55829dc7938c459708a05260f7ba214",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Sparkle binary-diff symlink overwrite bypasses prior delta archive path protection",
+ "type": "ghsa",
+ "updated": "2026-12-12T00:33:25Z",
+ "withdrawn": false
+}

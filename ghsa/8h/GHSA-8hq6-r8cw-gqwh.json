@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-130175",
+ "first_seen": "2026-12-12T00:53:42Z",
+ "id": "GHSA-8hq6-r8cw-gqwh",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "snipe/snipe-it",
+   "patched": "8.8.0",
+   "range": ">= 8.7.0, < 8.8.0"
+  }
+ ],
+ "published": "2026-12-12T00:23:21Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-12T00:52:37Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "995b053b3df39825baab23780876f2f4d55829dc7938c459708a05260f7ba214",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Snipe-IT: FMCS tenant isolation bypass for company-less users \u2014 regression of GHSA-jqgw-vpjc-86fc via Company::isCurrentUserHasAccess()",
+ "type": "ghsa",
+ "updated": "2026-12-12T00:23:24Z",
+ "withdrawn": false
+}

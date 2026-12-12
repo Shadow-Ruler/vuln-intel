@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-12T00:53:42Z",
+ "id": "GHSA-hmvv-g278-4x95",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "@convex-dev/auth",
+   "patched": "0.0.98",
+   "range": ">= 0.0.25, < 0.0.98"
+  }
+ ],
+ "published": "2026-12-12T00:16:36Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-12T00:52:37Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "995b053b3df39825baab23780876f2f4d55829dc7938c459708a05260f7ba214",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Convex-dev/auth: Account takeover via verification-code brute force",
+ "type": "ghsa",
+ "updated": "2026-12-12T00:16:40Z",
+ "withdrawn": false
+}

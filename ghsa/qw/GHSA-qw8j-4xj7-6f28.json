@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-12T00:53:42Z",
+ "id": "GHSA-qw8j-4xj7-6f28",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "convex",
+   "patched": "1.48.0",
+   "range": ">= 1.41.0, < 1.48.0"
+  }
+ ],
+ "published": "2026-12-12T00:40:34Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-12T00:52:37Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "995b053b3df39825baab23780876f2f4d55829dc7938c459708a05260f7ba214",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "convex: DNS rebinding can execute code on a developer\u2019s computer in anonymous mode",
+ "type": "ghsa",
+ "updated": "2026-12-12T00:40:37Z",
+ "withdrawn": false
+}

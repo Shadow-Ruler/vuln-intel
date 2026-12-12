@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-12T00:53:42Z",
+ "id": "GHSA-vwf6-8rfh-vxrw",
+ "packages": [
+  {
+   "ecosystem": "nuget",
+   "name": "dotnet-debug",
+   "patched": "0.0.745403",
+   "range": ">= 0.0.710501, < 0.0.745403"
+  }
+ ],
+ "published": "2026-12-08T18:33:24Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-12T00:52:37Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "995b053b3df39825baab23780876f2f4d55829dc7938c459708a05260f7ba214",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Duplicate Advisory: Microsoft Security Advisory CVE-2026-118738 | .NET Spoofing Vulnerability",
+ "type": "ghsa",
+ "updated": "2026-12-12T00:09:53Z",
+ "withdrawn": true
+}

@@ -1,0 +1,45 @@
+{
+ "cve": "CVE-2026-118738",
+ "first_seen": "2026-12-12T00:53:42Z",
+ "id": "GHSA-jfx5-jp5x-pm67",
+ "packages": [
+  {
+   "ecosystem": "nuget",
+   "name": "dotnet-debug",
+   "patched": "0.0.745403",
+   "range": ">= 0.0.710501, < 0.0.745403"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "dotnet-debugger-extensions",
+   "patched": "10.0.745403",
+   "range": ">= 8.0.550103, < 10.0.745403"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "dotnet-dump",
+   "patched": "10.0.745401",
+   "range": ">= 1.0.3-preview5.19228.1, < 10.0.745401"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "dotnet-sos",
+   "patched": "10.0.745401",
+   "range": ">= 1.0.3-preview5.19228.1, < 10.0.745401"
+  }
+ ],
+ "published": "2026-12-12T00:10:24Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-12T00:52:37Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "995b053b3df39825baab23780876f2f4d55829dc7938c459708a05260f7ba214",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Microsoft Security Advisory CVE-2026-118738 | .NET Spoofing Vulnerability",
+ "type": "ghsa",
+ "updated": "2026-12-12T00:10:28Z",
+ "withdrawn": false
+}

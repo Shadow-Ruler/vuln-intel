@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-133640",
+ "first_seen": "2026-12-12T00:53:42Z",
+ "id": "GHSA-mq7h-p8jq-h3pp",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.struts:struts2-core",
+   "patched": "7.5.0",
+   "range": ">= 7.0.0, < 7.5.0"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.struts:struts2-core",
+   "patched": "6.13.0",
+   "range": ">= 2.5.12, < 6.13.0"
+  }
+ ],
+ "published": "2026-11-30T12:30:29Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-12T00:52:37Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "995b053b3df39825baab23780876f2f4d55829dc7938c459708a05260f7ba214",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Apache Struts: Denial of service via decimal request parameter conversion",
+ "type": "ghsa",
+ "updated": "2026-12-12T00:24:47Z",
+ "withdrawn": false
+}
