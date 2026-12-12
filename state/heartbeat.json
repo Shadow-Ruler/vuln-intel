@@ -54,9 +54,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 30,
-   "last_attempt": "2026-12-12T03:57:15Z",
+   "last_attempt": "2026-12-12T04:25:43Z",
    "last_change": "2026-12-10T20:38:11Z",
-   "last_ok": "2026-12-12T03:57:15Z",
+   "last_ok": "2026-12-12T04:25:43Z",
    "role": "trend",
    "status": "unchanged"
   },
@@ -64,9 +64,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 30,
-   "last_attempt": "2026-12-12T03:57:15Z",
+   "last_attempt": "2026-12-12T04:25:43Z",
    "last_change": "2026-12-11T20:50:51Z",
-   "last_ok": "2026-12-12T03:57:15Z",
+   "last_ok": "2026-12-12T04:25:43Z",
    "role": "vendor",
    "status": "unchanged"
   },
@@ -84,9 +84,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 30,
-   "last_attempt": "2026-12-12T03:57:15Z",
+   "last_attempt": "2026-12-12T04:25:43Z",
    "last_change": "2026-12-11T05:39:33Z",
-   "last_ok": "2026-12-12T03:57:15Z",
+   "last_ok": "2026-12-12T04:25:43Z",
    "role": "vendor",
    "status": "unchanged"
   },
@@ -162,11 +162,11 @@
   },
   "fix-redhat": {
    "consecutive_errors": 0,
-   "detail": "",
+   "detail": "0 found, 3 not tracked by this vendor, 0 failed",
    "every_minutes": 60,
-   "last_attempt": "2026-12-12T03:28:52Z",
+   "last_attempt": "2026-12-12T04:25:43Z",
    "last_change": "2026-12-11T19:53:47Z",
-   "last_ok": "2026-12-12T03:28:52Z",
+   "last_ok": "2026-12-12T04:25:43Z",
    "role": "fixes",
    "status": "unchanged"
   },
@@ -184,9 +184,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 30,
-   "last_attempt": "2026-12-12T03:57:15Z",
-   "last_change": "2026-12-12T03:57:15Z",
-   "last_ok": "2026-12-12T03:57:15Z",
+   "last_attempt": "2026-12-12T04:25:43Z",
+   "last_change": "2026-12-12T04:25:43Z",
+   "last_ok": "2026-12-12T04:25:43Z",
    "role": "vendor",
    "status": "ok"
   },
@@ -294,9 +294,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 30,
-   "last_attempt": "2026-12-12T03:57:15Z",
+   "last_attempt": "2026-12-12T04:25:43Z",
    "last_change": "2026-12-11T20:50:51Z",
-   "last_ok": "2026-12-12T03:57:15Z",
+   "last_ok": "2026-12-12T04:25:43Z",
    "role": "vendor",
    "status": "unchanged"
   },
@@ -304,9 +304,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 30,
-   "last_attempt": "2026-12-12T03:57:15Z",
+   "last_attempt": "2026-12-12T04:25:43Z",
    "last_change": "2026-12-10T18:15:31Z",
-   "last_ok": "2026-12-12T03:57:15Z",
+   "last_ok": "2026-12-12T04:25:43Z",
    "role": "vendor",
    "status": "unchanged"
   },
@@ -334,9 +334,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 30,
-   "last_attempt": "2026-12-12T03:57:15Z",
-   "last_change": "2026-12-12T03:57:15Z",
-   "last_ok": "2026-12-12T03:57:15Z",
+   "last_attempt": "2026-12-12T04:25:43Z",
+   "last_change": "2026-12-12T04:25:43Z",
+   "last_ok": "2026-12-12T04:25:43Z",
    "role": "vendor",
    "status": "ok"
   },
@@ -344,11 +344,11 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 30,
-   "last_attempt": "2026-12-12T03:57:15Z",
+   "last_attempt": "2026-12-12T04:25:43Z",
    "last_change": "2026-12-12T03:57:15Z",
-   "last_ok": "2026-12-12T03:57:15Z",
+   "last_ok": "2026-12-12T04:25:43Z",
    "role": "vendor",
-   "status": "ok"
+   "status": "unchanged"
   },
   "rapid7": {
    "consecutive_errors": 0,
@@ -364,9 +364,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 30,
-   "last_attempt": "2026-12-12T03:57:15Z",
-   "last_change": "2026-12-12T03:57:15Z",
-   "last_ok": "2026-12-12T03:57:15Z",
+   "last_attempt": "2026-12-12T04:25:43Z",
+   "last_change": "2026-12-12T04:25:43Z",
+   "last_ok": "2026-12-12T04:25:43Z",
    "role": "vendor",
    "status": "ok"
   },
@@ -404,9 +404,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 30,
-   "last_attempt": "2026-12-12T03:57:15Z",
-   "last_change": "2026-12-12T03:57:15Z",
-   "last_ok": "2026-12-12T03:57:15Z",
+   "last_attempt": "2026-12-12T04:25:43Z",
+   "last_change": "2026-12-12T04:25:43Z",
+   "last_ok": "2026-12-12T04:25:43Z",
    "role": "vendor",
    "status": "ok"
   },
@@ -451,5 +451,5 @@
    "status": "ok"
   }
  },
- "updated": "2026-12-12T04:22:33Z"
+ "updated": "2026-12-12T04:26:26Z"
 }
