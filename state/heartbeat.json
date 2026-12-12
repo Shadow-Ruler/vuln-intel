@@ -34,9 +34,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-12T04:11:27Z",
-   "last_change": "2026-12-12T04:11:27Z",
-   "last_ok": "2026-12-12T04:11:27Z",
+   "last_attempt": "2026-12-12T04:22:00Z",
+   "last_change": "2026-12-12T04:22:00Z",
+   "last_ok": "2026-12-12T04:22:00Z",
    "role": "trend",
    "status": "ok"
   },
@@ -234,9 +234,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-12T04:11:27Z",
-   "last_change": "2026-12-12T04:11:27Z",
-   "last_ok": "2026-12-12T04:11:27Z",
+   "last_attempt": "2026-12-12T04:22:00Z",
+   "last_change": "2026-12-12T04:22:00Z",
+   "last_ok": "2026-12-12T04:22:00Z",
    "role": "trend",
    "status": "ok"
   },
@@ -244,9 +244,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-12T04:11:27Z",
-   "last_change": "2026-12-12T04:11:27Z",
-   "last_ok": "2026-12-12T04:11:27Z",
+   "last_attempt": "2026-12-12T04:22:00Z",
+   "last_change": "2026-12-12T04:22:00Z",
+   "last_ok": "2026-12-12T04:22:00Z",
    "role": "trend",
    "status": "ok"
   },
@@ -254,9 +254,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-12T04:11:27Z",
-   "last_change": "2026-12-12T04:11:27Z",
-   "last_ok": "2026-12-12T04:11:27Z",
+   "last_attempt": "2026-12-12T04:22:00Z",
+   "last_change": "2026-12-12T04:22:00Z",
+   "last_ok": "2026-12-12T04:22:00Z",
    "role": "trend",
    "status": "ok"
   },
@@ -324,9 +324,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-12T04:11:27Z",
-   "last_change": "2026-12-12T04:11:27Z",
-   "last_ok": "2026-12-12T04:11:27Z",
+   "last_attempt": "2026-12-12T04:22:00Z",
+   "last_change": "2026-12-12T04:22:00Z",
+   "last_ok": "2026-12-12T04:22:00Z",
    "role": "trend",
    "status": "ok"
   },
@@ -354,9 +354,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-12T04:11:27Z",
+   "last_attempt": "2026-12-12T04:22:00Z",
    "last_change": "2026-12-12T03:28:52Z",
-   "last_ok": "2026-12-12T04:11:27Z",
+   "last_ok": "2026-12-12T04:22:00Z",
    "role": "trend",
    "status": "unchanged"
   },
@@ -384,9 +384,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-12T04:11:27Z",
+   "last_attempt": "2026-12-12T04:22:00Z",
    "last_change": "2026-12-11T15:51:34Z",
-   "last_ok": "2026-12-12T04:11:27Z",
+   "last_ok": "2026-12-12T04:22:00Z",
    "role": "trend",
    "status": "unchanged"
   },
@@ -394,11 +394,11 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-12T04:11:27Z",
+   "last_attempt": "2026-12-12T04:22:00Z",
    "last_change": "2026-12-12T04:11:27Z",
-   "last_ok": "2026-12-12T04:11:27Z",
+   "last_ok": "2026-12-12T04:22:00Z",
    "role": "trend",
-   "status": "ok"
+   "status": "unchanged"
   },
   "ubuntu": {
    "consecutive_errors": 0,
@@ -414,9 +414,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-12T04:11:27Z",
+   "last_attempt": "2026-12-12T04:22:00Z",
    "last_change": "2026-12-11T21:33:25Z",
-   "last_ok": "2026-12-12T04:11:27Z",
+   "last_ok": "2026-12-12T04:22:00Z",
    "role": "trend",
    "status": "unchanged"
   },
@@ -424,9 +424,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-12T04:11:27Z",
+   "last_attempt": "2026-12-12T04:22:00Z",
    "last_change": "2026-12-10T21:06:36Z",
-   "last_ok": "2026-12-12T04:11:27Z",
+   "last_ok": "2026-12-12T04:22:00Z",
    "role": "trend",
    "status": "unchanged"
   },
@@ -434,9 +434,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-12T04:11:27Z",
+   "last_attempt": "2026-12-12T04:22:00Z",
    "last_change": "2026-12-12T03:57:15Z",
-   "last_ok": "2026-12-12T04:11:27Z",
+   "last_ok": "2026-12-12T04:22:00Z",
    "role": "trend",
    "status": "unchanged"
   },
@@ -451,5 +451,5 @@
    "status": "ok"
   }
  },
- "updated": "2026-12-12T04:12:05Z"
+ "updated": "2026-12-12T04:22:33Z"
 }
