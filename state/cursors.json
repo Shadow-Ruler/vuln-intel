@@ -4,15 +4,15 @@
   "sha256": "05be71ac9db60fe03df85fab15fafd434328974cb823b231ad51161836eddf18"
  },
  "amazon-linux": {
-  "etag": "\"5fcae188383639cee37517f7934ea4e9\"",
-  "sha256": "43f8b04226d3e0b5a0c11df200c5992416c240c959d6fec46243747a0b5268a2"
+  "etag": "\"50ead9ab8849d84ad1ec477bd450f96e\"",
+  "sha256": "ea2b7b03bcd8abbfa55356e20d42510d7deb86fa608ee6b4b875a46bbcfaa126"
  },
  "archlinux": {
-  "sha256": "cbaead681408edade3af5c723d4858156fd14cc677da5b601bdbe3ca53c9af9c"
+  "sha256": "6cfdfa2bbe9f6be91f06a166e69eef5d7226273b664b4dab23f76fb01cd9f45b"
  },
  "bleepingcomputer": {
-  "etag": "8537b41331f4b56d929186c90f1bea91",
-  "sha256": "92aa59132fb3dd877ad1cf48069f46482b0e7f560dfd27e3ddae82d2f36e1aad"
+  "etag": "da535c889610c1ebf45ae165bd126a7c",
+  "sha256": "c6e5195c4eb28ace5184d82f153c0dfa75e22c145a50869a945c1c847df51b81"
  },
  "cert-fr": {
   "etag": "\"358a5b720cec9c22095bea5d1e5f36c6\"",
@@ -31,7 +31,7 @@
   "sha256": "87e1f25cb9791eb04a9454fefaf91b5ee306bb4d6da2a8ea9bf10dc4ee220d02"
  },
  "cvelist": {
-  "fetch_time": "2026-12-13T17:31:07Z"
+  "fetch_time": "2026-12-13T18:18:20Z"
  },
  "debian": {
   "etag": "\"3ff6-662858f7ea382;66286616c0ceb",
@@ -9223,13 +9223,13 @@
   "sha256": "2045429880f43ef42863609f25f8e32fc6a2ea56779889083816ea719d5046af"
  },
  "hn-cve": {
-  "sha256": "5194a1aab00a3999288e56530629becfa158b5994e1b39c9a3b786d4866463a5"
+  "sha256": "9352ff839e83db5c1193e86420dba3f18570016ded62cd2128488b12b3744649"
  },
  "hn-rce": {
-  "sha256": "a82d89c71d64eca572d79073c501e077ebe0d20be32e0a782c63a0c2c6cf3276"
+  "sha256": "069c41ad08ebc1219eaee1c6d0e72fbf5010884a3791691630637f2016743e27"
  },
  "hn-vuln": {
-  "sha256": "e2a512ddfc6a510eb3d880556aec11320c76037e51de72a7ab1dd82265abec2b"
+  "sha256": "4ebc807a82ddc42051e53ba96186ebae47111c54409b4b47f2c2eb3ac964bfeb"
  },
  "kev": {
   "etag": "W/\"01f5e8ac07ecf83404f1b4353a39427d69081e43a319d39fec007586765f6242\"",
@@ -9300,6 +9300,6 @@
   "sha256": "bda5c676dba2aaafa858ee782c56cecd44e561d94dbb4f4379e3ab26d0040296"
  },
  "zdi": {
-  "sha256": "d19c16da735a9c82499cff6edbcea02177d5db6756d4f2e542f07269abf335dd"
+  "sha256": "c22c7acf8d3dee95b3296fb30c19fa8720a1cdfef51d3c20358d2d557a2e7436"
  }
 }
