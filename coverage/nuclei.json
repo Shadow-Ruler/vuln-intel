@@ -4741,6 +4741,7 @@
 "CVE-2026-54069":[["http/cves/2026/CVE-2026-54069.yaml","SiYuan Note <= 3.6.5 - Authentication Bypass","high"]],
 "CVE-2026-54157":[["http/cves/2026/CVE-2026-54157.yaml","LobeHub LobeChat <= 2.1.56 - Server-Side Request Forgery","medium"]],
 "CVE-2026-54236":[["http/cves/2026/CVE-2026-54236.yaml","vLLM <= 0.23.0 - Anthropic Router Heap Address Information Leak","medium"]],
+"CVE-2026-54237":[["http/cves/2026/CVE-2026-54237.yaml","Wavelog <= 2.4.1 - Unauthenticated Installer Actions","critical"]],
 "CVE-2026-5430":[["http/cves/2026/CVE-2026-5430.yaml","WSO2 API Manager - Authentication Bypass","critical"]],
 "CVE-2026-54386":[["http/cves/2026/CVE-2026-54386.yaml","marimo < 0.23.9 - Cross-Site Scripting","medium"]],
 "CVE-2026-54419":[["http/cves/2026/CVE-2026-54419.yaml","PIAF-HMS ec.php - SQL Injection","critical"]],

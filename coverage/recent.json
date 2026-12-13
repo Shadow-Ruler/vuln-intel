@@ -146,6 +146,7 @@
 "CVE-2026-44373":{"kinds":["nuclei"],"day":"2026-11-30"},
 "CVE-2026-53998":{"kinds":["nuclei"],"day":"2026-11-30"},
 "CVE-2026-54236":{"kinds":["metasploit"],"day":"2026-12-09","first_exploit":true},
+"CVE-2026-54237":{"kinds":["nuclei"],"day":"2026-12-13"},
 "CVE-2026-55255":{"kinds":["nuclei"],"day":"2026-12-02"},
 "CVE-2026-59822":{"kinds":["nuclei"],"day":"2026-12-02"},
 "CVE-2026-61500":{"kinds":["nuclei"],"day":"2026-12-02"},
