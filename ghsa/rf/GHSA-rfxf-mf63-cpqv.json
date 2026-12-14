@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2024-42368",
+ "first_seen": "2026-12-14T22:05:25Z",
+ "id": "GHSA-rfxf-mf63-cpqv",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/open-telemetry/opentelemetry-collector-contrib/extension/bearertokenauthextension",
+   "patched": "0.107.0",
+   "range": ">= 0.80.0, < 0.107.0"
+  }
+ ],
+ "published": "2024-08-13T18:59:32Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-14T22:04:40Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "caaa2fcc99fb9f0786ac3678dadcda8803a8dcdaf23495f99810f4b67721e8d1",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "open-telemetry has an Observable Timing Discrepancy",
+ "type": "ghsa",
+ "updated": "2026-12-14T21:31:56Z",
+ "withdrawn": false
+}
