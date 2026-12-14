@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2024-7983",
+ "first_seen": "2026-12-14T20:11:54Z",
+ "id": "GHSA-5v9m-57mq-qc75",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "open-webui",
+   "patched": "0.5.13",
+   "range": "< 0.5.13"
+  }
+ ],
+ "published": "2025-03-20T12:32:47Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-14T20:10:59Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "f3e61b9c80e323d8f9ce03e3258b6265f8f8852f40907825b11f7fb3e15fae19",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Open WebUI denial of service through endpoint for converting markdown",
+ "type": "ghsa",
+ "updated": "2026-12-14T19:46:36Z",
+ "withdrawn": false
+}
