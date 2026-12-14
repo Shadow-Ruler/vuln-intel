@@ -11,8 +11,8 @@
   "sha256": "c9280381219c2bb0125d9b169fcc1b8c33cb6578f0e624a09eecf628e728e1e2"
  },
  "bleepingcomputer": {
-  "etag": "db5be77be05cadde21473c23324db3dc",
-  "sha256": "1588ff6940d0f0ee9982167d71b3e8e43d5222484b2fa146f516a0429fbe6a1c"
+  "etag": "a8dc6c22f67f608230598057dc6ce09e",
+  "sha256": "fd02a851cba57b0305a343a70f231b749fc64ad084e5eb2806ef9f075f8d8d23"
  },
  "cert-fr": {
   "etag": "\"21c0d529d89ea88efe0e913843e3627f\"",
@@ -8867,8 +8867,8 @@
   }
  },
  "fortinet": {
-  "etag": "\"6b205556-c2e7\"",
-  "sha256": "3de8c36b5bfce026a92f841202304612fc12b6cb1bea025cd247753f1f344438"
+  "etag": "\"6b205c61-c2e7\"",
+  "sha256": "43af3cb8fb1bd070d5dc942629929d82f34dedf45f186e3b251b60f0a0224b40"
  },
  "gh-advisory": {
   "fetched": {
@@ -9352,13 +9352,13 @@
   "sha256": "ccc7668cc0cf07f65573702404c01f15a5fb784885dd1ad3ff399b3c0fab16a9"
  },
  "hn-cve": {
-  "sha256": "d5414f310d89f1e31f9c8327e520ac13a7181a54a1c3ca405caa99a57d4e9d17"
+  "sha256": "f2536d22bdc6f9e96fae0fd403417f399ced9d3d645fa7a2455a9120d5423c57"
  },
  "hn-rce": {
-  "sha256": "8f8f83632e2af9387d9a126066d62d844dd443cc3087b50a5ccd33349712ffd0"
+  "sha256": "a2587ee914190dbd6fdbcbfd77bebd1e5846d873f1aeae229da4e2126096955f"
  },
  "hn-vuln": {
-  "sha256": "580047d1fcbc7d1d8e2f55b27654fe5b49525dd3ff7174e44572700558504064"
+  "sha256": "734fc7ebe83c3fd575a1d12e4a309cfb49e06c41e6067b33117a7591fd0f0639"
  },
  "kev": {
   "etag": "W/\"01f5e8ac07ecf83404f1b4353a39427d69081e43a319d39fec007586765f6242\"",
@@ -9389,19 +9389,19 @@
   "sha256": "d0e724c7dcb1ea4c560a081356667157c39aff6527a8e7869f6e3ba3c6bcd4d7"
  },
  "paloalto": {
-  "etag": "W/\"2139-lc7RuQz7XQATXbxzX26ro4Nbv0Q\"",
-  "sha256": "f467802bfb017b61387f65591bc575731466054b823b8c5ea90026f612396762"
+  "etag": "W/\"214b-F6NOzxtsriH6A1uQodARMu92YPM\"",
+  "sha256": "cd4714f20bd6c5c8e3ae568fac904cd06cbfe89f172d8c023ff3c7769d3cedd3"
  },
  "php": {
   "etag": "W/\"17428a-6627deb6e0e0d\"",
   "sha256": "aaa19da2d2e5556642e2b35e22a289506302b1431cbb43d23039edccd61b9b65"
  },
  "rapid7": {
-  "sha256": "0771bc7b16d62fc3f38770768e0eb075d405582958a7e04f26e870cca599416a"
+  "sha256": "056ffc0637fc2e8bde7490afb357da8d5e6c0f1c8ccb9c3d053b55ab89360c07"
  },
  "redhat": {
-  "etag": "W/\"a2ba4e28a07e89bfd86d2e3dd88cf357\"",
-  "sha256": "713ac4647abaa0ac3a7d326f865e0d3bf161cf8d978867605c7cb9d83d2d05bf"
+  "etag": "W/\"df56193d996bfb07a59e3abd6e86f1d9\"",
+  "sha256": "02a68225b53b1f54238c89267cd52d84fdcd502c1ae184eb83955a42fb647150"
  },
  "sigma": {
   "etag": "W/\"6be8f828127bc003d7ad866814a20738075c5cbc330ef8474f18e7b731f28dad\"",
@@ -9415,7 +9415,7 @@
   "sha256": "518cfa14d4aeb79f4cc935b324c4d8c2c83b634ec9c7ca6046f6ef6669692ef5"
  },
  "ubuntu": {
-  "sha256": "f576b186f4a7e15a173c8733cd1acf2d4592e6e3b9d5b59b8256f2c24117264e"
+  "sha256": "643bcb0e91c15d9bf85724d82409377807dceb867ad49f5a8db32f38e0a3de59"
  },
  "unit42": {
   "etag": "\"5f515cf98dce20455088bad2fd99f23e-gzip\"",
