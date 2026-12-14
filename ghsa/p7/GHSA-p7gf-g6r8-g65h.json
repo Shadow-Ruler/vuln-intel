@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-31309",
+ "first_seen": "2026-12-14T23:02:36Z",
+ "id": "GHSA-p7gf-g6r8-g65h",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/mysteriumnetwork/node",
+   "patched": "0.0.0-20251114073527-bc099fcaff59",
+   "range": ">= 0.0.0-20230518140606-83051199cd64, < 0.0.0-20251114073527-bc099fcaff59"
+  }
+ ],
+ "published": "2026-07-09T00:31:14Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-14T23:01:39Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "f9bf4bf3520e07816bb65105b001f265223088cbae3af9905901dd6160d88bd9",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Mysterium Node: Improper authorization in the /tequilapi/config/user endpoint",
+ "type": "ghsa",
+ "updated": "2026-12-14T22:06:50Z",
+ "withdrawn": false
+}
