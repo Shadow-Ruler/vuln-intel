@@ -1,0 +1,51 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-14T21:08:29Z",
+ "id": "GHSA-xg43-5579-qw6v",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "adawolfa/isdoc",
+   "patched": "1.6.1",
+   "range": ">= 1.6.0, < 1.6.1"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "adawolfa/isdoc",
+   "patched": "1.5.1",
+   "range": ">= 1.5.0, < 1.5.1"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "adawolfa/isdoc",
+   "patched": "1.4.3",
+   "range": ">= 1.4.0, < 1.4.3"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "adawolfa/isdoc",
+   "patched": "1.3.7",
+   "range": ">= 1.3.0, < 1.3.7"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "adawolfa/isdoc",
+   "patched": "",
+   "range": "< 1.3.0"
+  }
+ ],
+ "published": "2026-07-15T23:30:55Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-14T21:07:50Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "ccc7668cc0cf07f65573702404c01f15a5fb784885dd1ad3ff399b3c0fab16a9",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "adawolfa/isdoc: Uncontrolled resource consumption (decompression bomb) when reading untrusted ISDOCX or PDF files",
+ "type": "ghsa",
+ "updated": "2026-12-14T20:28:46Z",
+ "withdrawn": false
+}

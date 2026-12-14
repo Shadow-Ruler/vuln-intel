@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-28502",
+ "first_seen": "2026-12-14T21:08:29Z",
+ "id": "GHSA-v8jw-8w5p-23g3",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "wwbn/avideo",
+   "patched": "24",
+   "range": "< 24"
+  }
+ ],
+ "published": "2026-03-02T20:56:52Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-14T21:07:50Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "ccc7668cc0cf07f65573702404c01f15a5fb784885dd1ad3ff399b3c0fab16a9",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "AVideo has Authenticated Remote Code Execution via Unsafe Plugin ZIP Extraction",
+ "type": "ghsa",
+ "updated": "2026-12-14T20:39:54Z",
+ "withdrawn": false
+}

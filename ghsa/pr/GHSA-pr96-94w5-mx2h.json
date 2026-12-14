@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-6410",
+ "first_seen": "2026-12-14T21:08:29Z",
+ "id": "GHSA-pr96-94w5-mx2h",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "@fastify/static",
+   "patched": "9.1.1",
+   "range": ">= 8.0.0, <= 9.1.0"
+  }
+ ],
+ "published": "2026-04-16T22:34:30Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-14T21:07:50Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "ccc7668cc0cf07f65573702404c01f15a5fb784885dd1ad3ff399b3c0fab16a9",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "@fastify/static vulnerable to path traversal in directory listing",
+ "type": "ghsa",
+ "updated": "2026-12-14T21:02:51Z",
+ "withdrawn": false
+}
