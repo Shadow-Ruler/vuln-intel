@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-14T16:25:05Z",
+ "id": "GHSA-8294-qrgq-r2pw",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "@convex-dev/auth",
+   "patched": "0.0.99",
+   "range": "< 0.0.99"
+  }
+ ],
+ "published": "2026-12-14T16:20:54Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-14T16:23:13Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "27915c39fdb2b10ebda36dd6c3259005ce450884a7e87d84f60f6a7c1be294c4",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Convex Auth v1: Password brute force bypassing the sign-in rate limit",
+ "type": "ghsa",
+ "updated": "2026-12-14T16:20:57Z",
+ "withdrawn": false
+}
