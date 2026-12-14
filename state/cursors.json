@@ -8,11 +8,11 @@
   "sha256": "43f8b04226d3e0b5a0c11df200c5992416c240c959d6fec46243747a0b5268a2"
  },
  "archlinux": {
-  "sha256": "029951a01a7493a6cbaf7edce100112ce8cae446383de782a3c7c20f4cf493d4"
+  "sha256": "a10743f88777ed6bb2182efcf3a406e591b7e93c645d511eefa5646a89a18a82"
  },
  "bleepingcomputer": {
-  "etag": "104e9f92d11b6d99e31caff7f3b1938d",
-  "sha256": "3d2a1de7493aee5c030df2c51c4c0e6b8a9bc4ef4752b36fb66aade121115512"
+  "etag": "3febbb7170890d5efb1fbcdd3d7fb092",
+  "sha256": "49c6fab1dd1b91e2e910bf798ec18f780b8ce171099da80f3ef1c098179e1018"
  },
  "cert-fr": {
   "etag": "\"358a5b720cec9c22095bea5d1e5f36c6\"",
@@ -31,7 +31,7 @@
   "sha256": "87e1f25cb9791eb04a9454fefaf91b5ee306bb4d6da2a8ea9bf10dc4ee220d02"
  },
  "cvelist": {
-  "fetch_time": "2026-12-14T08:38:44Z"
+  "fetch_time": "2026-12-14T09:37:00Z"
  },
  "debian": {
   "etag": "\"3ff6-6628c4421839c;6628c90663662",
@@ -9288,13 +9288,13 @@
   "sha256": "9d3aab295712d3b00617d63d3b449e72da5050e39f153c8f7f9cffa25f06e658"
  },
  "hn-cve": {
-  "sha256": "90ecad75a094763fed6cd40e0933fdc07ec778ec7bfed09510711b5bca2f99c2"
+  "sha256": "ac1056a4491d9c640d4066100d5292b2984a36ee43da1fa7cc2ad322773cd6c0"
  },
  "hn-rce": {
-  "sha256": "e0ff55a81c2977043ecb38c8297598ce350d001da09ea9970e173cb72ee60f74"
+  "sha256": "2bacbcc894c664b17d709a225e800653e74aa970dca77ee680c05eeafc34d6aa"
  },
  "hn-vuln": {
-  "sha256": "15d7dd1aa55fc9d5fdfa299f9e545c973384b13595da25e463f97795505ee848"
+  "sha256": "52134fff321ed36615205ce3da07238da57677aaf023c49bf249525c6499969c"
  },
  "kev": {
   "etag": "W/\"01f5e8ac07ecf83404f1b4353a39427d69081e43a319d39fec007586765f6242\"",
@@ -9365,6 +9365,6 @@
   "sha256": "75689e3be4fc2d47e1fa01d366cfec83a2eb6d435c0690fef8e7c62fbebbd251"
  },
  "zdi": {
-  "sha256": "1f5cb31f616b9d522317032c60b6e6dacca1cf907a5c6b9d8150eeefde7d70de"
+  "sha256": "433f176c660df9cbb810d8e023829b30abb569aeae5e378ae5463b4b0e0cbca5"
  }
 }
