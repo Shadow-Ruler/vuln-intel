@@ -4,11 +4,11 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 60,
-   "last_attempt": "2026-12-14T14:57:52Z",
+   "last_attempt": "2026-12-14T15:54:52Z",
    "last_change": "2026-12-14T14:57:52Z",
-   "last_ok": "2026-12-14T14:57:52Z",
+   "last_ok": "2026-12-14T15:54:52Z",
    "role": "vendor",
-   "status": "ok"
+   "status": "unchanged"
   },
   "amazon-linux": {
    "consecutive_errors": 0,
@@ -192,13 +192,13 @@
   },
   "gh-advisory": {
    "consecutive_errors": 0,
-   "detail": "",
+   "detail": "7 found, 0 not tracked by this vendor, 0 failed",
    "every_minutes": 60,
-   "last_attempt": "2026-12-14T14:57:52Z",
-   "last_change": "2026-12-14T00:44:15Z",
-   "last_ok": "2026-12-14T14:57:52Z",
+   "last_attempt": "2026-12-14T15:54:52Z",
+   "last_change": "2026-12-14T15:54:52Z",
+   "last_ok": "2026-12-14T15:54:52Z",
    "role": "ecosystem",
-   "status": "unchanged"
+   "status": "ok"
   },
   "gh-poc": {
    "consecutive_errors": 0,
@@ -451,5 +451,5 @@
    "status": "ok"
   }
  },
- "updated": "2026-12-14T15:52:53Z"
+ "updated": "2026-12-14T15:55:24Z"
 }
