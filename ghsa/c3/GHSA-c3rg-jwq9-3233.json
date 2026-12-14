@@ -13,15 +13,15 @@
  "published": "2026-12-02T21:14:18Z",
  "severity": "high",
  "src": {
-  "fetched_at": "2026-12-04T19:58:53Z",
+  "fetched_at": "2026-12-14T18:17:11Z",
   "origin": "ghsa",
   "role": "ecosystem",
-  "sha256": "a9ba6acaed31d9fb796a4e05dc1edd3f5a870390c85038fa1bcb1fb3b3872361",
+  "sha256": "ac663bea81e6124a1238eee0cab5349ae9337af869005d4bac4b2b6b7926ed29",
   "source": "ghsa",
   "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
  },
  "summary": "Convex Auth: Sign-in rate limiting bypass allows verification code brute force",
  "type": "ghsa",
- "updated": "2026-12-02T21:14:20Z",
+ "updated": "2026-12-14T17:51:10Z",
  "withdrawn": false
 }

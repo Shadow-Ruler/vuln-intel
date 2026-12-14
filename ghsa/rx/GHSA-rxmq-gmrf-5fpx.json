@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-14T18:18:20Z",
+ "id": "GHSA-rxmq-gmrf-5fpx",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "parse-nested-form-data",
+   "patched": "1.1.0",
+   "range": "<= 1.0.1"
+  }
+ ],
+ "published": "2026-12-11T21:32:55Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-14T18:17:11Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "ac663bea81e6124a1238eee0cab5349ae9337af869005d4bac4b2b6b7926ed29",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Duplicate Advisory: Unbounded array index in field names causes event loop DoS",
+ "type": "ghsa",
+ "updated": "2026-12-14T18:00:28Z",
+ "withdrawn": true
+}
