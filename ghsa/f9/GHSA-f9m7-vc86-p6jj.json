@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-55828",
+ "first_seen": "2026-12-15T23:41:48Z",
+ "id": "GHSA-f9m7-vc86-p6jj",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "go.qbee.io/transport",
+   "patched": "1.26.25",
+   "range": "< 1.26.25"
+  }
+ ],
+ "published": "2026-06-19T21:15:31Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-15T23:41:04Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "9e08d9f70bc111396ca578e484f80083b59d18be40770c1a8f84b9dbbed73b2d",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "go.qbee.io/transport: Symlink-chain path traversal in tar extraction (one level outside destination)",
+ "type": "ghsa",
+ "updated": "2026-12-15T23:33:28Z",
+ "withdrawn": false
+}
