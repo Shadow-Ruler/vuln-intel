@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-126347",
+ "first_seen": "2026-12-15T18:57:38Z",
+ "id": "GHSA-5cjw-f85j-cv6r",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "tornado",
+   "patched": "6.6.1",
+   "range": "<= 6.6.0"
+  }
+ ],
+ "published": "2026-11-13T20:31:22Z",
+ "severity": "low",
+ "src": {
+  "fetched_at": "2026-12-15T18:56:48Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "e82521c08d528fc23996a9e6f6c5806d24a4313dc5dbf90a7bd5b87d555b6d06",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Tornado: Open redirect via triple-slash redirect paths",
+ "type": "ghsa",
+ "updated": "2026-12-15T18:08:52Z",
+ "withdrawn": false
+}
