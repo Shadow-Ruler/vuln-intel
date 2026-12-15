@@ -6,18 +6,6 @@
   {
    "ecosystem": "npm",
    "name": "vue-i18n",
-   "patched": "",
-   "range": ">= 7.0.0, < 9.0.0"
-  },
-  {
-   "ecosystem": "npm",
-   "name": "vue-i18n",
-   "patched": "11.4.14",
-   "range": ">= 9.0.0, <= 11.4.13"
-  },
-  {
-   "ecosystem": "npm",
-   "name": "vue-i18n",
    "patched": "12.0.0-alpha.5",
    "range": ">= 12.0.0-alpha.1, <= 12.0.0-alpha.4"
   },
@@ -50,20 +38,26 @@
    "name": "vue-i18n-bridge",
    "patched": "",
    "range": "<= 10.0.0-alpha.1"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "vue-i18n",
+   "patched": "11.4.14",
+   "range": ">= 7.0.0, <= 11.4.13"
   }
  ],
  "published": "2026-12-04T21:24:58Z",
  "severity": "high",
  "src": {
-  "fetched_at": "2026-12-08T16:08:28Z",
+  "fetched_at": "2026-12-15T19:53:46Z",
   "origin": "ghsa",
   "role": "ecosystem",
-  "sha256": "aeb401c55f89bf764622d0c1a6d0e4e3150fb3ff533d206aec777a8806f72ac5",
+  "sha256": "6c830ae37fd95a774dbe86953d76d07cf624201be27be92618875c14a1befaa6",
   "source": "ghsa",
   "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
  },
  "summary": "Vue I18n: Prototype Pollution via the `locale` argument of `mergeLocaleMessage`, `mergeDateTimeFormat` and `mergeNumberFormat`",
  "type": "ghsa",
- "updated": "2026-12-04T21:25:00Z",
+ "updated": "2026-12-15T19:06:58Z",
  "withdrawn": false
 }

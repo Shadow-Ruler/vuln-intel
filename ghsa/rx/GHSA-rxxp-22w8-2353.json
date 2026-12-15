@@ -1,0 +1,39 @@
+{
+ "cve": "CVE-2026-132165",
+ "first_seen": "2026-12-15T19:55:44Z",
+ "id": "GHSA-rxxp-22w8-2353",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "drupal/core",
+   "patched": "10.6.22",
+   "range": "< 10.6.22"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "drupal/core",
+   "patched": "11.3.22",
+   "range": ">= 11.0.0, < 11.3.22"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "drupal/core",
+   "patched": "11.4.13",
+   "range": ">= 11.4.0, < 11.4.13"
+  }
+ ],
+ "published": "2026-11-26T03:30:27Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-15T19:53:46Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "6c830ae37fd95a774dbe86953d76d07cf624201be27be92618875c14a1befaa6",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Drupal Core allows Exploiting Incorrectly Configured Access Control Security Levels",
+ "type": "ghsa",
+ "updated": "2026-12-15T19:45:30Z",
+ "withdrawn": false
+}
