@@ -1,0 +1,33 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-15T15:09:50Z",
+ "id": "GHSA-rwr8-xrpw-9qf5",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "solspace/craft-freeform",
+   "patched": "4.1.22",
+   "range": "< 4.1.22"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "solspace/craft-freeform",
+   "patched": "5.5.9",
+   "range": ">= 5.0.0-beta.1, < 5.5.9"
+  }
+ ],
+ "published": "2026-01-15T22:41:39Z",
+ "severity": "low",
+ "src": {
+  "fetched_at": "2026-12-15T15:09:04Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "d2ceacc1de12e506d82d71a823def0ee3048ebae2acfd9946665e78d2e83f0f8",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "solspace/craft-freeform Exposed to Known Axios Vulnerabilities via Precompiled Assets",
+ "type": "ghsa",
+ "updated": "2026-12-15T14:56:20Z",
+ "withdrawn": false
+}
