@@ -11,8 +11,8 @@
   "sha256": "13264a6082ef970090a4649deb4a5367dafabbffccbf107295640e34ff15a940"
  },
  "bleepingcomputer": {
-  "etag": "047d92c6554757bf4faec26eadc4ed55",
-  "sha256": "486f668fbf5c870f71b590e0d19571d681ec007fdb4027430efd244c640ed8b9"
+  "etag": "9410944b8f1da8acac7021dfa7aa49f4",
+  "sha256": "15bb9d9d6996e8e3bd36bcaae19a74640ab2f30f9a57266a1f54a95167af1129"
  },
  "cert-fr": {
   "etag": "\"21c0d529d89ea88efe0e913843e3627f\"",
@@ -8888,8 +8888,8 @@
   }
  },
  "fortinet": {
-  "etag": "\"6b21019e-c2e7\"",
-  "sha256": "7f5dbe53d63ee04d9eaeebfaff51e21d000eb459f3f364d8b830dd13e16e62b8"
+  "etag": "\"6b2108a4-c2e7\"",
+  "sha256": "9b47096a55b69ae7ae1f7a10a71efa6e9a97280bae7b0f65d0d346e5c871c689"
  },
  "gh-advisory": {
   "fetched": {
@@ -9373,13 +9373,13 @@
   "sha256": "88103d958f6b150322afbcafcf8334d0490eaddbd994524fb309d298f0ee8588"
  },
  "hn-cve": {
-  "sha256": "8c8e8c6d62347a010d4c692df063991f022dd99081c8232b49f05d03cf739c3b"
+  "sha256": "6e4c81164b6d57ae3793801960cf6c2a5a054893b4194e69c15c6d99d08a9440"
  },
  "hn-rce": {
-  "sha256": "29196b66cb6843ea82b09279d6fd62507126eddbb012840524c416b7adcb919e"
+  "sha256": "e9a8050f609c40aae39772e1a887fd0f80d7997b66e8fd4570fb5de4965d18fb"
  },
  "hn-vuln": {
-  "sha256": "4a9dd2ff3e40a5a468bf9252017d8d519163389bc52983549dfbe0d545aa47ad"
+  "sha256": "195c0523cdc40e0e2526280b5ef26399e822580cc4427890bfaeb03ce33dccaa"
  },
  "kev": {
   "etag": "W/\"01f5e8ac07ecf83404f1b4353a39427d69081e43a319d39fec007586765f6242\"",
@@ -9421,8 +9421,8 @@
   "sha256": "a234744f23995c734738acc39a99d10081a8c614e411fd8b3cad1d4dd983ebd9"
  },
  "redhat": {
-  "etag": "W/\"b081a819bd9a9c8c30e03f801181d71f\"",
-  "sha256": "ccd3f30360f59147415456cfe07763829947a17514e7dc87543721fbe6be3bba"
+  "etag": "W/\"3abfa84d00c3876802e66ff49ae86fd2\"",
+  "sha256": "ffd869ccc3c3af558b6c5a9968f0a8f2a53c7c9a9f4cadb7115addc7416f00c3"
  },
  "sigma": {
   "etag": "W/\"6be8f828127bc003d7ad866814a20738075c5cbc330ef8474f18e7b731f28dad\"",
@@ -9436,7 +9436,7 @@
   "sha256": "ee81f2c72113cfff2dc6d256db8f6fe5f9b51cd7cd637f37840b5416859a2978"
  },
  "ubuntu": {
-  "sha256": "77e00ff6793d8ce28449c3a500affa2c249c31c44508bb5230225214441c4a1d"
+  "sha256": "54e7fe05fd24d647fbed64978fd09059b2476f91f45e0c9d96693c1559e9e9ff"
  },
  "unit42": {
   "etag": "\"62ceeefefd5ed657139fd2770b18cb33-gzip\"",
