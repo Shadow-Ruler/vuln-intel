@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-69154",
+ "first_seen": "2026-12-15T21:48:17Z",
+ "id": "GHSA-9q2g-22gh-hmgg",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "coder.coder-remote",
+   "patched": "1.14.6",
+   "range": ">= 0.1.20, < 1.14.6"
+  }
+ ],
+ "published": "2026-12-15T21:12:36Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-15T21:47:23Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "b89eeef44647bcff1b5d65b14866f64a509dc4ac95bf09021ff2ecfcd73c8541",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Coder VS Code extension allowed workspace settings to trigger command execution",
+ "type": "ghsa",
+ "updated": "2026-12-15T21:12:39Z",
+ "withdrawn": false
+}

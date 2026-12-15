@@ -1,0 +1,39 @@
+{
+ "cve": "CVE-2026-137201",
+ "first_seen": "2026-12-15T21:48:17Z",
+ "id": "GHSA-rfgr-cjwv-66j6",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "semver",
+   "patched": "5.7.3",
+   "range": "< 5.7.3"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "semver",
+   "patched": "6.3.2",
+   "range": ">= 6.0.0, < 6.3.2"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "semver",
+   "patched": "7.8.6",
+   "range": ">= 7.0.0, < 7.8.6"
+  }
+ ],
+ "published": "2026-12-15T21:16:58Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-15T21:47:23Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "b89eeef44647bcff1b5d65b14866f64a509dc4ac95bf09021ff2ecfcd73c8541",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+ "type": "ghsa",
+ "updated": "2026-12-15T21:17:04Z",
+ "withdrawn": false
+}
