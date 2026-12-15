@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-15T17:03:34Z",
+ "id": "GHSA-vp5h-xh25-44wf",
+ "packages": [
+  {
+   "ecosystem": "erlang",
+   "name": "mpp",
+   "patched": "0.6.3",
+   "range": ">= 0.3.0, < 0.6.3"
+  }
+ ],
+ "published": "2026-12-15T16:57:31Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-15T17:02:54Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "f93af5438388b03f5825166b54d2c6826d0dcc942e284e1c66158d3e004dcdce",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "MPP EVM payment proofs can be replayed across challenges",
+ "type": "ghsa",
+ "updated": "2026-12-15T16:57:35Z",
+ "withdrawn": false
+}

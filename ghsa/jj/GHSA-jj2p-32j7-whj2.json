@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-58226",
+ "first_seen": "2026-12-15T17:03:34Z",
+ "id": "GHSA-jj2p-32j7-whj2",
+ "packages": [
+  {
+   "ecosystem": "erlang",
+   "name": "hpax",
+   "patched": "1.0.4",
+   "range": ">= 0.1.1, < 1.0.4"
+  }
+ ],
+ "published": "2026-12-15T16:22:06Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-15T17:02:54Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "f93af5438388b03f5825166b54d2c6826d0dcc942e284e1c66158d3e004dcdce",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "hpax: Unbounded HPACK integer decoding can cause CPU denial of service",
+ "type": "ghsa",
+ "updated": "2026-12-15T16:22:09Z",
+ "withdrawn": false
+}

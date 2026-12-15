@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-15T17:03:34Z",
+ "id": "GHSA-3jf7-33vc-hgf4",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "network-ai",
+   "patched": "5.13.4",
+   "range": "<= 5.13.3"
+  }
+ ],
+ "published": "2026-12-15T16:30:33Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-15T17:02:54Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "f93af5438388b03f5825166b54d2c6826d0dcc942e284e1c66158d3e004dcdce",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "network-ai: APSAdapter fail-open signature verification enables privilege escalation",
+ "type": "ghsa",
+ "updated": "2026-12-15T16:30:37Z",
+ "withdrawn": false
+}
