@@ -34,9 +34,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-15T19:53:46Z",
-   "last_change": "2026-12-15T19:53:46Z",
-   "last_ok": "2026-12-15T19:53:46Z",
+   "last_attempt": "2026-12-15T20:07:59Z",
+   "last_change": "2026-12-15T20:07:59Z",
+   "last_ok": "2026-12-15T20:07:59Z",
    "role": "trend",
    "status": "ok"
   },
@@ -54,9 +54,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 30,
-   "last_attempt": "2026-12-15T19:39:30Z",
+   "last_attempt": "2026-12-15T20:07:59Z",
    "last_change": "2026-12-15T15:51:43Z",
-   "last_ok": "2026-12-15T19:39:30Z",
+   "last_ok": "2026-12-15T20:07:59Z",
    "role": "trend",
    "status": "unchanged"
   },
@@ -64,11 +64,11 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 30,
-   "last_attempt": "2026-12-15T19:39:30Z",
+   "last_attempt": "2026-12-15T20:07:59Z",
    "last_change": "2026-12-15T19:39:30Z",
-   "last_ok": "2026-12-15T19:39:30Z",
+   "last_ok": "2026-12-15T20:07:59Z",
    "role": "vendor",
-   "status": "ok"
+   "status": "unchanged"
   },
   "cisa-ics": {
    "consecutive_errors": 0,
@@ -84,9 +84,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 30,
-   "last_attempt": "2026-12-15T19:39:30Z",
+   "last_attempt": "2026-12-15T20:07:59Z",
    "last_change": "2026-12-14T19:28:11Z",
-   "last_ok": "2026-12-15T19:39:30Z",
+   "last_ok": "2026-12-15T20:07:59Z",
    "role": "vendor",
    "status": "unchanged"
   },
@@ -184,9 +184,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 30,
-   "last_attempt": "2026-12-15T19:39:30Z",
-   "last_change": "2026-12-15T19:39:30Z",
-   "last_ok": "2026-12-15T19:39:30Z",
+   "last_attempt": "2026-12-15T20:07:59Z",
+   "last_change": "2026-12-15T20:07:59Z",
+   "last_ok": "2026-12-15T20:07:59Z",
    "role": "vendor",
    "status": "ok"
   },
@@ -204,9 +204,9 @@
    "consecutive_errors": 0,
    "detail": "2 pages for 2 days of new repositories, 2026-12-14 to 2026-12-15",
    "every_minutes": 60,
-   "last_attempt": "2026-12-15T19:11:11Z",
-   "last_change": "2026-12-15T19:11:11Z",
-   "last_ok": "2026-12-15T19:11:11Z",
+   "last_attempt": "2026-12-15T20:07:59Z",
+   "last_change": "2026-12-15T20:07:59Z",
+   "last_ok": "2026-12-15T20:07:59Z",
    "role": "coverage",
    "status": "ok"
   },
@@ -234,9 +234,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-15T19:53:46Z",
-   "last_change": "2026-12-15T19:53:46Z",
-   "last_ok": "2026-12-15T19:53:46Z",
+   "last_attempt": "2026-12-15T20:07:59Z",
+   "last_change": "2026-12-15T20:07:59Z",
+   "last_ok": "2026-12-15T20:07:59Z",
    "role": "trend",
    "status": "ok"
   },
@@ -244,9 +244,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-15T19:53:46Z",
-   "last_change": "2026-12-15T19:53:46Z",
-   "last_ok": "2026-12-15T19:53:46Z",
+   "last_attempt": "2026-12-15T20:07:59Z",
+   "last_change": "2026-12-15T20:07:59Z",
+   "last_ok": "2026-12-15T20:07:59Z",
    "role": "trend",
    "status": "ok"
   },
@@ -254,9 +254,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-15T19:53:46Z",
-   "last_change": "2026-12-15T19:53:46Z",
-   "last_ok": "2026-12-15T19:53:46Z",
+   "last_attempt": "2026-12-15T20:07:59Z",
+   "last_change": "2026-12-15T20:07:59Z",
+   "last_ok": "2026-12-15T20:07:59Z",
    "role": "trend",
    "status": "ok"
   },
@@ -304,9 +304,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 30,
-   "last_attempt": "2026-12-15T19:39:30Z",
+   "last_attempt": "2026-12-15T20:07:59Z",
    "last_change": "2026-12-14T23:44:18Z",
-   "last_ok": "2026-12-15T19:39:30Z",
+   "last_ok": "2026-12-15T20:07:59Z",
    "role": "vendor",
    "status": "unchanged"
   },
@@ -324,9 +324,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-15T19:53:46Z",
-   "last_change": "2026-12-15T19:53:46Z",
-   "last_ok": "2026-12-15T19:53:46Z",
+   "last_attempt": "2026-12-15T20:07:59Z",
+   "last_change": "2026-12-15T20:07:59Z",
+   "last_ok": "2026-12-15T20:07:59Z",
    "role": "trend",
    "status": "ok"
   },
@@ -334,9 +334,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 30,
-   "last_attempt": "2026-12-15T19:39:30Z",
-   "last_change": "2026-12-15T19:39:30Z",
-   "last_ok": "2026-12-15T19:39:30Z",
+   "last_attempt": "2026-12-15T20:07:59Z",
+   "last_change": "2026-12-15T20:07:59Z",
+   "last_ok": "2026-12-15T20:07:59Z",
    "role": "vendor",
    "status": "ok"
   },
@@ -344,29 +344,29 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 30,
-   "last_attempt": "2026-12-15T19:39:30Z",
-   "last_change": "2026-12-15T19:11:11Z",
-   "last_ok": "2026-12-15T19:39:30Z",
+   "last_attempt": "2026-12-15T20:07:59Z",
+   "last_change": "2026-12-15T20:07:59Z",
+   "last_ok": "2026-12-15T20:07:59Z",
    "role": "vendor",
-   "status": "unchanged"
+   "status": "ok"
   },
   "rapid7": {
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-15T19:53:46Z",
+   "last_attempt": "2026-12-15T20:07:59Z",
    "last_change": "2026-12-15T19:53:46Z",
-   "last_ok": "2026-12-15T19:53:46Z",
+   "last_ok": "2026-12-15T20:07:59Z",
    "role": "trend",
-   "status": "ok"
+   "status": "unchanged"
   },
   "redhat": {
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 30,
-   "last_attempt": "2026-12-15T19:39:30Z",
-   "last_change": "2026-12-15T19:39:30Z",
-   "last_ok": "2026-12-15T19:39:30Z",
+   "last_attempt": "2026-12-15T20:07:59Z",
+   "last_change": "2026-12-15T20:07:59Z",
+   "last_ok": "2026-12-15T20:07:59Z",
    "role": "vendor",
    "status": "ok"
   },
@@ -384,9 +384,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-15T19:53:46Z",
+   "last_attempt": "2026-12-15T20:07:59Z",
    "last_change": "2026-12-15T19:39:30Z",
-   "last_ok": "2026-12-15T19:53:46Z",
+   "last_ok": "2026-12-15T20:07:59Z",
    "role": "trend",
    "status": "unchanged"
   },
@@ -394,19 +394,19 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-15T19:53:46Z",
+   "last_attempt": "2026-12-15T20:07:59Z",
    "last_change": "2026-12-15T19:53:46Z",
-   "last_ok": "2026-12-15T19:53:46Z",
+   "last_ok": "2026-12-15T20:07:59Z",
    "role": "trend",
-   "status": "ok"
+   "status": "unchanged"
   },
   "ubuntu": {
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 30,
-   "last_attempt": "2026-12-15T19:39:30Z",
-   "last_change": "2026-12-15T19:39:30Z",
-   "last_ok": "2026-12-15T19:39:30Z",
+   "last_attempt": "2026-12-15T20:07:59Z",
+   "last_change": "2026-12-15T20:07:59Z",
+   "last_ok": "2026-12-15T20:07:59Z",
    "role": "vendor",
    "status": "ok"
   },
@@ -414,9 +414,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-15T19:53:46Z",
+   "last_attempt": "2026-12-15T20:07:59Z",
    "last_change": "2026-12-15T15:09:04Z",
-   "last_ok": "2026-12-15T19:53:46Z",
+   "last_ok": "2026-12-15T20:07:59Z",
    "role": "trend",
    "status": "unchanged"
   },
@@ -424,9 +424,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-15T19:53:46Z",
+   "last_attempt": "2026-12-15T20:07:59Z",
    "last_change": "2026-12-14T16:51:49Z",
-   "last_ok": "2026-12-15T19:53:46Z",
+   "last_ok": "2026-12-15T20:07:59Z",
    "role": "trend",
    "status": "unchanged"
   },
@@ -434,11 +434,11 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-15T19:53:46Z",
+   "last_attempt": "2026-12-15T20:07:59Z",
    "last_change": "2026-12-15T19:53:46Z",
-   "last_ok": "2026-12-15T19:53:46Z",
+   "last_ok": "2026-12-15T20:07:59Z",
    "role": "trend",
-   "status": "ok"
+   "status": "unchanged"
   },
   "zdi": {
    "consecutive_errors": 0,
@@ -451,5 +451,5 @@
    "status": "ok"
   }
  },
- "updated": "2026-12-15T19:55:44Z"
+ "updated": "2026-12-15T20:08:47Z"
 }
