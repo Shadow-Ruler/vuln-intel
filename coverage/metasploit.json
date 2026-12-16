@@ -3037,6 +3037,7 @@
 "CVE-2025-47608":[["modules/auxiliary/scanner/http/wp_abandoned_cart_sqli.rb","Abandoned Cart for WooCommerce SQLi Scanner","auxiliary, rank 300"]],
 "CVE-2025-47812":[["modules/exploits/multi/http/wingftp_null_byte_rce.rb","Wing FTP Server NULL-byte Authentication Bypass (CVE-2025-47812)","exploit, rank 600"],["modules/exploits/windows/ftp/wing_ftp_admin_exec.rb","Wing FTP Server Authenticated Command Execution","exploit, rank 600"]],
 "CVE-2025-47916":[["modules/exploits/multi/http/invision_customcss_rce.rb","Invision Community 5.0.6 customCss RCE","exploit, rank 600"]],
+"CVE-2025-48703":[["modules/exploits/linux/http/control_web_panel_filemanager2_cmd_exec.rb","Control Web Panel fileManager2 changePerm Unauthenticated Command Injection","exploit, rank 300"]],
 "CVE-2025-48827":[["modules/exploits/multi/http/vbulletin_replace_ad_template_rce.rb","vBulletin replaceAdTemplate Remote Code Execution","exploit, rank 600"]],
 "CVE-2025-48828":[["modules/exploits/multi/http/vbulletin_replace_ad_template_rce.rb","vBulletin replaceAdTemplate Remote Code Execution","exploit, rank 600"]],
 "CVE-2025-49113":[["modules/exploits/multi/http/roundcube_auth_rce_cve_2025_49113.rb","Roundcube Post-Auth RCE via PHP Object Deserialization","exploit, rank 600"]],
