@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-90436",
+ "first_seen": "2026-12-16T20:34:12Z",
+ "id": "GHSA-988f-c54m-f8jj",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.axis:axis",
+   "patched": "",
+   "range": ">= 1.0, <= 1.4"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "axis:axis",
+   "patched": "",
+   "range": ">= 1.0, <= 1.4"
+  }
+ ],
+ "published": "2026-11-06T18:35:15Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-16T20:33:21Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "e582aaa1a2485ee9d5dc9d353a48db2fb9cc04d3e8d8b7ae3c6b8a3718326881",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Apache Axis 1.x: Unauthenticated SOAP faults can trigger remote code execution",
+ "type": "ghsa",
+ "updated": "2026-12-16T19:37:59Z",
+ "withdrawn": false
+}
