@@ -608,6 +608,7 @@
 "CVE-2018-10738":[["http/cves/2018/CVE-2018-10738.yaml","NagiosXI <= 5.4.12 menuaccess.php - SQL injection","high"]],
 "CVE-2018-10822":[["http/cves/2018/CVE-2018-10822.yaml","D-Link Routers - Local File Inclusion","high"]],
 "CVE-2018-10823":[["http/cves/2018/CVE-2018-10823.yaml","D-Link Routers - Remote Command Injection","high"]],
+"CVE-2018-10933":[["network/cves/2018/CVE-2018-10933.yaml","libssh 0.6.0-0.7.5 / 0.8.0-0.8.3 - Authentication Bypass","critical"]],
 "CVE-2018-10942":[["http/cves/2018/CVE-2018-10942.yaml","Prestashop AttributeWizardPro Module - Arbitrary File Upload","critical"]],
 "CVE-2018-10956":[["http/cves/2018/CVE-2018-10956.yaml","IPConfigure Orchid Core VMS 2.0.5 - Local File Inclusion","high"]],
 "CVE-2018-11133":[["http/cves/2018/CVE-2018-11133.yaml","Quest KACE SMA /common/run_cross_report.php 'fmt' XSS","medium"]],
