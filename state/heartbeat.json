@@ -4,9 +4,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 60,
-   "last_attempt": "2026-12-16T17:13:59Z",
+   "last_attempt": "2026-12-16T18:10:57Z",
    "last_change": "2026-12-16T14:23:03Z",
-   "last_ok": "2026-12-16T17:13:59Z",
+   "last_ok": "2026-12-16T18:10:57Z",
    "role": "vendor",
    "status": "unchanged"
   },
@@ -192,11 +192,11 @@
   },
   "gh-advisory": {
    "consecutive_errors": 0,
-   "detail": "3 found, 0 not tracked by this vendor, 0 failed",
+   "detail": "11 found, 0 not tracked by this vendor, 0 failed",
    "every_minutes": 60,
-   "last_attempt": "2026-12-16T17:13:59Z",
-   "last_change": "2026-12-16T17:13:59Z",
-   "last_ok": "2026-12-16T17:13:59Z",
+   "last_attempt": "2026-12-16T18:10:57Z",
+   "last_change": "2026-12-16T18:10:57Z",
+   "last_ok": "2026-12-16T18:10:57Z",
    "role": "ecosystem",
    "status": "ok"
   },
@@ -314,11 +314,11 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 360,
-   "last_attempt": "2026-12-16T12:14:52Z",
+   "last_attempt": "2026-12-16T18:10:57Z",
    "last_change": "2026-12-16T12:14:52Z",
-   "last_ok": "2026-12-16T12:14:52Z",
+   "last_ok": "2026-12-16T18:10:57Z",
    "role": "coverage",
-   "status": "ok"
+   "status": "unchanged"
   },
   "oss-security": {
    "consecutive_errors": 0,
@@ -451,5 +451,5 @@
    "status": "ok"
   }
  },
- "updated": "2026-12-16T18:09:19Z"
+ "updated": "2026-12-16T18:11:41Z"
 }
