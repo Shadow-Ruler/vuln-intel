@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-59718",
+ "first_seen": "2026-12-16T18:40:16Z",
+ "id": "GHSA-984c-w4rc-mv87",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "vllm",
+   "patched": "0.25.0",
+   "range": ">= 0.22.0, < 0.25.0"
+  }
+ ],
+ "published": "2026-12-16T18:29:17Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-16T18:39:32Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "b473fba5b134203317aa6e42fefb3119ad21de0b8f1d89abf41badb7b83dd2e3",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "vllm explicit truncation-side handling can cause excessive tokenizer resource consumption",
+ "type": "ghsa",
+ "updated": "2026-12-16T18:29:20Z",
+ "withdrawn": false
+}

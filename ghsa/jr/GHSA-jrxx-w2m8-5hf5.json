@@ -1,0 +1,51 @@
+{
+ "cve": "CVE-2026-69209",
+ "first_seen": "2026-12-16T18:40:16Z",
+ "id": "GHSA-jrxx-w2m8-5hf5",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "org.http4s:http4s-ember-core_2.12",
+   "patched": "0.23.35",
+   "range": "< 0.23.35"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.http4s:http4s-ember-core_2.13",
+   "patched": "0.23.35",
+   "range": "< 0.23.35"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.http4s:http4s-ember-core_3",
+   "patched": "0.23.35",
+   "range": "< 0.23.35"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.http4s:http4s-ember-core_2.13",
+   "patched": "1.0.0-M47",
+   "range": ">= 1.0.0-M1, < 1.0.0-M47"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.http4s:http4s-ember-core_3",
+   "patched": "1.0.0-M47",
+   "range": ">= 1.0.0-M1, < 1.0.0-M47"
+  }
+ ],
+ "published": "2026-12-16T18:24:14Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-16T18:39:32Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "b473fba5b134203317aa6e42fefb3119ad21de0b8f1d89abf41badb7b83dd2e3",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "http4s: Unbounded WebSocket message buffering enables denial of service",
+ "type": "ghsa",
+ "updated": "2026-12-16T18:24:17Z",
+ "withdrawn": false
+}

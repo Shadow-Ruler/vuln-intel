@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-59719",
+ "first_seen": "2026-12-16T18:40:16Z",
+ "id": "GHSA-v267-gpq6-pvhv",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "vllm",
+   "patched": "0.25.0",
+   "range": "< 0.25.0"
+  }
+ ],
+ "published": "2026-12-16T18:30:48Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-16T18:39:32Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "b473fba5b134203317aa6e42fefb3119ad21de0b8f1d89abf41badb7b83dd2e3",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "vllm: Oversized images can exhaust server memory and disrupt service",
+ "type": "ghsa",
+ "updated": "2026-12-16T18:30:51Z",
+ "withdrawn": false
+}
