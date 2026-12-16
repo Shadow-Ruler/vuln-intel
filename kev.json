@@ -9572,7 +9572,7 @@
   "first_seen": "2026-11-21T16:20:06Z",
   "name": "VMware Tools Authentication Bypass Vulnerability",
   "product": "Tools",
-  "ransomware": "Unknown",
+  "ransomware": "Known",
   "vendor": "VMware"
  },
  "CVE-2023-20887": {
@@ -13793,7 +13793,7 @@
   "first_seen": "2026-11-21T16:20:06Z",
   "name": "CrushFTP Unprotected Alternate Channel Vulnerability",
   "product": "CrushFTP",
-  "ransomware": "Unknown",
+  "ransomware": "Known",
   "vendor": "CrushFTP"
  },
  "CVE-2025-54313": {
@@ -14534,6 +14534,15 @@
   "ransomware": "Unknown",
   "vendor": "Broadcom"
  },
+ "CVE-2026-123903": {
+  "date_added": "2026-12-15",
+  "due_date": "2026-12-18",
+  "first_seen": "2026-12-16T08:13:46Z",
+  "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+  "product": "VMware vCenter Server",
+  "ransomware": "Unknown",
+  "vendor": "Broadcom"
+ },
  "CVE-2026-124194": {
   "date_added": "2026-11-10",
   "due_date": "2026-11-24",
@@ -14749,6 +14758,15 @@
   "product": "Vite",
   "ransomware": "Unknown",
   "vendor": "Vite"
+ },
+ "CVE-2026-142119": {
+  "date_added": "2026-12-15",
+  "due_date": "2026-12-18",
+  "first_seen": "2026-12-16T08:13:46Z",
+  "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+  "product": "Workspace",
+  "ransomware": "Unknown",
+  "vendor": "ONLYOFFICE"
  },
  "CVE-2026-142748": {
   "date_added": "2026-12-09",
