@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-115355",
+ "first_seen": "2026-12-16T15:50:32Z",
+ "id": "GHSA-h7ww-273w-6cm8",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "mistune",
+   "patched": "3.3.0",
+   "range": "<= 3.2.0"
+  }
+ ],
+ "published": "2026-10-23T20:46:47Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-16T15:48:32Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "3677eb1a33c35b9cc19f77219d1a245c48f31c3d87f713284b519f3535c61b26",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Mistune: Path Traversal and XSS in Include directive",
+ "type": "ghsa",
+ "updated": "2026-12-16T14:54:45Z",
+ "withdrawn": false
+}
