@@ -1,0 +1,99 @@
+{
+ "cve": "CVE-2023-25499",
+ "first_seen": "2026-12-16T23:24:42Z",
+ "id": "GHSA-5f9v-mv5g-jh5q",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "10.0.23",
+   "range": ">= 10.0.0, < 10.0.23"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "14.10.1",
+   "range": ">= 11.0.0, < 14.10.1"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "23.3.13",
+   "range": ">= 23.0.0, < 23.3.13"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "24.0.6",
+   "range": ">= 24.0.0, < 24.0.6"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "24.1.0",
+   "range": ">= 24.1.0.alpha1, < 24.1.0"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:flow-server",
+   "patched": "1.0.20",
+   "range": ">= 1.0.0, < 1.0.20"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:flow-server",
+   "patched": "2.8.10",
+   "range": ">= 1.1.0, < 2.8.10"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:flow-server",
+   "patched": "9.1.1",
+   "range": ">= 3.0.0, < 9.1.1"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:flow-server",
+   "patched": "23.3.11",
+   "range": ">= 23.0.0, < 23.3.11"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:flow-server",
+   "patched": "24.0.8",
+   "range": ">= 24.0.0, < 24.0.8"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:flow-server",
+   "patched": "24.1.0",
+   "range": ">= 24.1.0.alpha1, < 24.1.0"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "22.1.0",
+   "range": ">= 15.0.0, < 22.1.0"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:flow-server",
+   "patched": "2.9.1",
+   "range": ">= 2.9.0, < 2.9.1"
+  }
+ ],
+ "published": "2023-06-22T20:01:11Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-16T23:24:02Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "29a1e8393cbdc9203e6335570d398ce8032cea203a128b606041897644f3606b",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Vaadin vulnerable to possible information disclosure in non visible components.",
+ "type": "ghsa",
+ "updated": "2026-12-16T22:38:55Z",
+ "withdrawn": false
+}

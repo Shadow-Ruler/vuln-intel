@@ -1,0 +1,69 @@
+{
+ "cve": "CVE-2022-29567",
+ "first_seen": "2026-12-16T23:24:42Z",
+ "id": "GHSA-qfr3-323w-qv27",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "14.8.10",
+   "range": ">= 14.8.5, < 14.8.10"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "22.0.15",
+   "range": ">= 22.0.6, < 22.0.15"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-grid-flow",
+   "patched": "14.8.10",
+   "range": ">= 14.8.5, < 14.8.10"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-grid-flow",
+   "patched": "22.0.15",
+   "range": ">= 22.0.6, < 22.0.15"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-grid-flow",
+   "patched": "23.0.9",
+   "range": ">= 23.0.0.beta2, < 23.0.9"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "23.0.9",
+   "range": ">= 23.0.0.beta2, < 23.0.9"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "23.1.0.beta1",
+   "range": ">= 23.1.0.alpha1, < 23.1.0.beta1"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-grid-flow",
+   "patched": "23.1.0.beta1",
+   "range": ">= 23.1.0.alpha1, < 23.1.0.beta1"
+  }
+ ],
+ "published": "2022-05-25T22:40:03Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-16T23:24:02Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "29a1e8393cbdc9203e6335570d398ce8032cea203a128b606041897644f3606b",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Vaadin: Possible information disclosure inside TreeGrid component with default data provider",
+ "type": "ghsa",
+ "updated": "2026-12-16T22:50:51Z",
+ "withdrawn": false
+}
