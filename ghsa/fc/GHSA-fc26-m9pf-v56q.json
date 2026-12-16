@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-56837",
+ "first_seen": "2026-12-16T22:28:09Z",
+ "id": "GHSA-fc26-m9pf-v56q",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "praisonai",
+   "patched": "4.6.59",
+   "range": ">= 4.6.56, <= 4.6.58"
+  }
+ ],
+ "published": "2026-06-18T13:52:55Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-16T22:27:06Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "2ecc08ff0938bec211f6b1b367647efc9c39d5fbfc361de915a3ba2e1432b52f",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "PraisonAI LinearBot processes unsigned webhooks when LINEAR_WEBHOOK_SECRET is missing",
+ "type": "ghsa",
+ "updated": "2026-12-16T22:15:48Z",
+ "withdrawn": false
+}

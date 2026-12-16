@@ -1,0 +1,75 @@
+{
+ "cve": "CVE-2026-48356",
+ "first_seen": "2026-12-16T22:28:09Z",
+ "id": "GHSA-p3ch-8535-fp8j",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "magento/community-edition",
+   "patched": "",
+   "range": "<= 2.4.6-p15"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "magento/community-edition",
+   "patched": "",
+   "range": "= 2.4.6"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "magento/community-edition",
+   "patched": "",
+   "range": ">= 2.4.7-beta1, <= 2.4.7-p10"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "magento/community-edition",
+   "patched": "",
+   "range": "= 2.4.7"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "magento/community-edition",
+   "patched": "",
+   "range": ">= 2.4.8-beta1, <= 2.4.8-p5"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "magento/community-edition",
+   "patched": "",
+   "range": "= 2.4.8"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "magento/community-edition",
+   "patched": "",
+   "range": ">= 2.4.9-alpha1, <= 2.4.9-beta1"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "magento/project-community-edition",
+   "patched": "",
+   "range": "<= 2.0.2"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "magento/community-edition",
+   "patched": "",
+   "range": "= 2.4.9"
+  }
+ ],
+ "published": "2026-07-14T21:32:19Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-16T22:27:06Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "2ecc08ff0938bec211f6b1b367647efc9c39d5fbfc361de915a3ba2e1432b52f",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Magento Open Source allows unrestricted file upload via REST API cart item custom options",
+ "type": "ghsa",
+ "updated": "2026-12-16T22:15:37Z",
+ "withdrawn": false
+}
