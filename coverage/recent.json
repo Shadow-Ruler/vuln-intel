@@ -116,7 +116,7 @@
 "CVE-2026-140348":{"kinds":["nuclei"],"day":"2026-12-07"},
 "CVE-2026-142119":{"kinds":["nuclei"],"day":"2026-12-14"},
 "CVE-2026-142640":{"kinds":["nuclei"],"day":"2026-12-15"},
-"CVE-2026-142748":{"kinds":["nuclei","suricata-et"],"day":"2026-12-10"},
+"CVE-2026-142748":{"kinds":["metasploit","nuclei","suricata-et"],"day":"2026-12-16","first_exploit":true},
 "CVE-2026-14491":{"kinds":["nuclei"],"day":"2026-12-07"},
 "CVE-2026-145705":{"kinds":["suricata-et"],"day":"2026-12-10"},
 "CVE-2026-146603":{"kinds":["nuclei"],"day":"2026-12-12"},
