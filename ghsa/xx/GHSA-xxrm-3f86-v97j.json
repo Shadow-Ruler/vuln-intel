@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-61500",
+ "first_seen": "2026-12-16T19:38:14Z",
+ "id": "GHSA-xxrm-3f86-v97j",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "hfs",
+   "patched": "3.2.1",
+   "range": ">= 3.0.0, < 3.2.1"
+  }
+ ],
+ "published": "2026-07-13T18:30:54Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-16T19:36:31Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "b5396acf7be23855ebdded47bfb75d63b6dfa58804eb637307a46104fcbe5f54",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Rejetto HFS: Predictable session signing enables remote code execution",
+ "type": "ghsa",
+ "updated": "2026-12-16T19:29:09Z",
+ "withdrawn": false
+}
