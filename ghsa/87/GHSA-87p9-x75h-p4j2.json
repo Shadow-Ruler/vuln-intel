@@ -1,0 +1,39 @@
+{
+ "cve": "CVE-2024-37152",
+ "first_seen": "2026-12-17T21:57:13Z",
+ "id": "GHSA-87p9-x75h-p4j2",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/argoproj/argo-cd/v2",
+   "patched": "2.9.17",
+   "range": ">= 2.9.3, < 2.9.17"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/argoproj/argo-cd/v2",
+   "patched": "2.10.12",
+   "range": ">= 2.10.0, < 2.10.12"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/argoproj/argo-cd/v2",
+   "patched": "2.11.3",
+   "range": ">= 2.11.0, < 2.11.3"
+  }
+ ],
+ "published": "2024-06-06T21:27:43Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-17T21:55:30Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "0b19d12f032ee29bfb670211e0dea424b4130cd78005e8dced90b7151f1c04a2",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Unauthenticated Access to sensitive settings in Argo CD",
+ "type": "ghsa",
+ "updated": "2026-12-17T21:16:04Z",
+ "withdrawn": false
+}
