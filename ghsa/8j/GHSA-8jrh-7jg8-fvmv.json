@@ -1,0 +1,93 @@
+{
+ "cve": "CVE-2026-2741",
+ "first_seen": "2026-12-17T14:21:50Z",
+ "id": "GHSA-8jrh-7jg8-fvmv",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:flow-build-tools",
+   "patched": "25.0.4",
+   "range": ">= 25.0.0, < 25.0.4"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:flow-server",
+   "patched": "2.13.1",
+   "range": ">= 2.2.0, < 2.13.1"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:flow-server",
+   "patched": "23.6.8",
+   "range": ">= 3.0.0, < 23.6.8"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:flow-server",
+   "patched": "24.4.22",
+   "range": ">= 24.0.0, < 24.4.22"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:flow-server",
+   "patched": "24.7.19",
+   "range": ">= 24.5.0, < 24.7.19"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:flow-server",
+   "patched": "24.9.10",
+   "range": ">= 24.8.0, < 24.9.10"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "14.14.1",
+   "range": ">= 14.2.0, < 14.14.1"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "23.6.7",
+   "range": ">= 15.0.0, < 23.6.7"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "24.4.28",
+   "range": ">= 24.0.0, < 24.4.28"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "24.7.19",
+   "range": ">= 24.5.0, < 24.7.19"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "24.9.9",
+   "range": ">= 24.8.0, < 24.9.9"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "25.0.3",
+   "range": ">= 25.0.0, < 25.0.3"
+  }
+ ],
+ "published": "2026-03-10T18:31:22Z",
+ "severity": "low",
+ "src": {
+  "fetched_at": "2026-12-17T14:20:11Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "72bb8d492fc89557d5f30a334d4fac5cc4e3c93da889658f65b96044e582f01d",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Vaadin: Specially crafted ZIP archives can escape the intended extraction directory",
+ "type": "ghsa",
+ "updated": "2026-12-17T13:38:08Z",
+ "withdrawn": false
+}
