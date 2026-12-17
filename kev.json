@@ -14975,6 +14975,15 @@
   "ransomware": "Unknown",
   "vendor": "Fortinet"
  },
+ "CVE-2026-151754": {
+  "date_added": "2026-12-17",
+  "due_date": "2026-12-20",
+  "first_seen": "2026-12-17T19:06:14Z",
+  "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+  "product": "Email Security Gateway (ESG)",
+  "ransomware": "Unknown",
+  "vendor": "Barracuda Networks"
+ },
  "CVE-2026-15409": {
   "date_added": "2026-07-14",
   "due_date": "2026-07-17",
@@ -14992,6 +15001,15 @@
   "product": "SMA1000 Appliances",
   "ransomware": "Known",
   "vendor": "SonicWall"
+ },
+ "CVE-2026-154269": {
+  "date_added": "2026-12-17",
+  "due_date": "2026-12-20",
+  "first_seen": "2026-12-17T19:06:14Z",
+  "name": "Drupal Core Missing Authorization Vulnerability",
+  "product": "Core",
+  "ransomware": "Unknown",
+  "vendor": "Drupal"
  },
  "CVE-2026-1603": {
   "date_added": "2026-03-09",
