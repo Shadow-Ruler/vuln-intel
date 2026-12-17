@@ -99,6 +99,7 @@
 "CVE-2026-140097":{"kinds":["nuclei","suricata-et"],"day":"2026-12-16"},
 "CVE-2026-140098":{"kinds":["nuclei"],"day":"2026-12-15"},
 "CVE-2026-140348":{"kinds":["nuclei"],"day":"2026-12-07"},
+"CVE-2026-141110":{"kinds":["suricata-et"],"day":"2026-12-17"},
 "CVE-2026-142119":{"kinds":["nuclei"],"day":"2026-12-14"},
 "CVE-2026-142383":{"kinds":["nuclei"],"day":"2026-12-17"},
 "CVE-2026-142640":{"kinds":["nuclei"],"day":"2026-12-15"},
