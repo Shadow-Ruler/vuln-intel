@@ -14948,6 +14948,15 @@
   "ransomware": "Unknown",
   "vendor": "Microsoft"
  },
+ "CVE-2026-145705": {
+  "date_added": "2026-12-16",
+  "due_date": "2026-12-19",
+  "first_seen": "2026-12-17T01:18:34Z",
+  "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
+  "product": "Windows",
+  "ransomware": "Unknown",
+  "vendor": "Microsoft"
+ },
  "CVE-2026-145717": {
   "date_added": "2026-12-09",
   "due_date": "2026-12-12",
