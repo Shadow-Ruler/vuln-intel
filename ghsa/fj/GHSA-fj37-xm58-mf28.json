@@ -1,0 +1,69 @@
+{
+ "cve": "CVE-2026-75650",
+ "first_seen": "2026-12-17T16:15:27Z",
+ "id": "GHSA-fj37-xm58-mf28",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "magento/community-edition",
+   "patched": "",
+   "range": "<= 2.4.6-p15"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "magento/community-edition",
+   "patched": "",
+   "range": "= 2.4.6"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "magento/community-edition",
+   "patched": "",
+   "range": ">= 2.4.7-beta1, <= 2.4.7-p10"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "magento/community-edition",
+   "patched": "",
+   "range": "= 2.4.7"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "magento/community-edition",
+   "patched": "",
+   "range": ">= 2.4.8-beta1, <= 2.4.8-p5"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "magento/community-edition",
+   "patched": "",
+   "range": "= 2.4.8"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "magento/community-edition",
+   "patched": "",
+   "range": ">= 2.4.9-alpha1, <= 2.4.9-beta1"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "magento/community-edition",
+   "patched": "",
+   "range": "= 2.4.9"
+  }
+ ],
+ "published": "2026-09-07T21:30:22Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-17T16:14:14Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "0acf2486f0f41fa8a96321eb01ce5f8e0ddc64b73f18a4e143ca7bca888e4786",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Magento Open Source has a template injection vulnerability that allows unauthenticated remote code execution",
+ "type": "ghsa",
+ "updated": "2026-12-17T15:37:39Z",
+ "withdrawn": false
+}

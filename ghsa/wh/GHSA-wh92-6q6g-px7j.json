@@ -1,0 +1,81 @@
+{
+ "cve": "CVE-2025-54236",
+ "first_seen": "2026-12-17T16:15:27Z",
+ "id": "GHSA-wh92-6q6g-px7j",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "magento/community-edition",
+   "patched": "",
+   "range": "<= 2.4.5-p14"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "magento/community-edition",
+   "patched": "",
+   "range": "= 2.4.6"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "magento/community-edition",
+   "patched": "",
+   "range": ">= 2.4.6-p1, <= 2.4.6-p12"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "magento/community-edition",
+   "patched": "",
+   "range": "= 2.4.5"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "magento/community-edition",
+   "patched": "",
+   "range": ">= 2.4.9-alpha1, <= 2.4.9-alpha2"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "magento/community-edition",
+   "patched": "",
+   "range": "= 2.4.7"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "magento/community-edition",
+   "patched": "",
+   "range": "= 2.4.8"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "magento/community-edition",
+   "patched": "",
+   "range": ">= 2.4.7-beta1, <= 2.4.7-p7"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "magento/community-edition",
+   "patched": "",
+   "range": ">= 2.4.8-beta1, <= 2.4.8-p2"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "magento/project-community-edition",
+   "patched": "",
+   "range": "<= 2.0.2"
+  }
+ ],
+ "published": "2025-09-09T15:31:19Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-17T16:14:14Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "0acf2486f0f41fa8a96321eb01ce5f8e0ddc64b73f18a4e143ca7bca888e4786",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Magento Community Edition Improper Input Validation vulnerability",
+ "type": "ghsa",
+ "updated": "2026-12-17T15:54:03Z",
+ "withdrawn": false
+}

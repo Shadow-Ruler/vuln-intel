@@ -1,0 +1,51 @@
+{
+ "cve": "CVE-2026-136716",
+ "first_seen": "2026-12-17T16:15:27Z",
+ "id": "GHSA-qqvx-wc6h-6prm",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "drupal/core",
+   "patched": "10.6.23",
+   "range": "< 10.6.23"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "drupal/core",
+   "patched": "11.3.23",
+   "range": ">= 11.0.0-alpha1, < 11.3.23"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "drupal/core",
+   "patched": "11.4.14",
+   "range": ">= 11.4.0-beta1, < 11.4.14"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "drupal/core",
+   "patched": "11.5.0-rc1",
+   "range": ">= 11.5.0-beta1, < 11.5.0-rc1"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "drupal/core",
+   "patched": "12.0.0-rc1",
+   "range": ">= 12.0.0-alpha1, < 12.0.0-rc1"
+  }
+ ],
+ "published": "2026-11-26T03:30:27Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-17T16:14:14Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "0acf2486f0f41fa8a96321eb01ce5f8e0ddc64b73f18a4e143ca7bca888e4786",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Drupal core allows site takeover via the installer in unusual or incomplete install states",
+ "type": "ghsa",
+ "updated": "2026-12-17T15:38:06Z",
+ "withdrawn": false
+}
