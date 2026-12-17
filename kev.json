@@ -14786,6 +14786,15 @@
   "ransomware": "Unknown",
   "vendor": "Optimizely"
  },
+ "CVE-2026-133146": {
+  "date_added": "2026-12-17",
+  "due_date": "2026-12-20",
+  "first_seen": "2026-12-17T22:53:14Z",
+  "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+  "product": "PingAM",
+  "ransomware": "Unknown",
+  "vendor": "Ping Identity"
+ },
  "CVE-2026-133275": {
   "date_added": "2026-11-25",
   "due_date": "2026-11-28",
