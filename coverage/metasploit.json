@@ -1705,7 +1705,6 @@
 "CVE-2016-10176":[["modules/auxiliary/admin/http/netgear_wnr2000_pass_recovery.rb","NETGEAR WNR2000v5 Administrator Password Recovery","auxiliary, rank 300"]],
 "CVE-2016-10225":[["modules/exploits/multi/local/allwinner_backdoor.rb","Allwinner 3.4 Legacy Kernel Local Privilege Escalation","exploit, rank 600"]],
 "CVE-2016-10372":[["modules/exploits/linux/http/tr064_ntpserver_cmdinject.rb","Zyxel/Eir D1000 DSL Modem NewNTPServer Command Injection Over TR-064","exploit, rank 300"]],
-"CVE-2016-10542":[["modules/auxiliary/dos/http/ws_dos.rb","ws - Denial of Service","auxiliary, rank 300"]],
 "CVE-2016-10709":[["modules/exploits/unix/http/pfsense_graph_injection_exec.rb","pfSense authenticated graph status RCE","exploit, rank 600"],["modules/exploits/unix/http/pfsense_group_member_exec.rb","pfSense authenticated group member RCE","exploit, rank 600"]],
 "CVE-2016-11021":[["modules/exploits/linux/http/dlink_dcs_930l_authenticated_remote_command_execution.rb","D-Link DCS-930L Authenticated Remote Command Execution","exploit, rank 600"]],
 "CVE-2016-1209":[["modules/exploits/multi/http/wp_ninja_forms_unauthenticated_file_upload.rb","WordPress Ninja Forms Unauthenticated File Upload","exploit, rank 600"]],
@@ -3213,5 +3212,6 @@
 "CVE-2026-93637":[["modules/auxiliary/scanner/http/zimbra_graphql_brute.rb","Zimbra GraphQL Authentication Rate Limit Bypass","auxiliary, rank 300"]],
 "CVE-2026-93674":[["modules/exploits/multi/http/langflow_auth_command_injection_cve_2026_93674.rb","Langflow AI Auth Blind Command Injection","exploit, rank 600"]],
 "CVE-2026-93680":[["modules/auxiliary/gather/langflow_auth_bypass_cve_2026_93680.rb","Langflow AI Authentication Bypass","auxiliary, rank 300"]],
+"CVE-2026-94127":[["modules/exploits/linux/http/f5_bigip_apm_oauth_rce_cve_2026_94127.rb","F5 BIG-IP APM OAuth Authorization Server UserInfo Heap Overflow RCE","exploit, rank 200"]],
 "CVE-2026-97229":[["modules/exploits/multi/http/gitlab_cicd_regexp_rce_cve_2026_97229.rb","GitLab CI/CD RegExp Integer Overflow Remote Code Execution","exploit, rank 400"]]
 }
