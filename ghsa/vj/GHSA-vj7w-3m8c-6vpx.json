@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2025-24366",
+ "first_seen": "2026-12-17T12:28:08Z",
+ "id": "GHSA-vj7w-3m8c-6vpx",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/drakkan/sftpgo/v2",
+   "patched": "2.6.5",
+   "range": ">= 0.9.5, <= 2.6.4"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/drakkan/sftpgo",
+   "patched": "",
+   "range": "<= 1.2.2"
+  }
+ ],
+ "published": "2025-02-07T20:31:22Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-17T12:26:10Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "0c838abfde9adf9e40c78fa8a3bc9943fb326e7eb70094ef9bdef9b87497af57",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "SFTPGo has insufficient sanitization of user provided rsync command",
+ "type": "ghsa",
+ "updated": "2026-12-17T11:45:17Z",
+ "withdrawn": false
+}
