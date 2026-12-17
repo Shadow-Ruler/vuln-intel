@@ -14,19 +14,19 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 60,
-   "last_attempt": "2026-12-17T03:11:58Z",
-   "last_change": "2026-12-16T23:24:02Z",
-   "last_ok": "2026-12-17T03:11:58Z",
+   "last_attempt": "2026-12-17T04:08:52Z",
+   "last_change": "2026-12-17T04:08:52Z",
+   "last_ok": "2026-12-17T04:08:52Z",
    "role": "vendor",
-   "status": "unchanged"
+   "status": "ok"
   },
   "archlinux": {
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 60,
-   "last_attempt": "2026-12-17T03:11:58Z",
-   "last_change": "2026-12-17T03:11:58Z",
-   "last_ok": "2026-12-17T03:11:58Z",
+   "last_attempt": "2026-12-17T04:08:52Z",
+   "last_change": "2026-12-17T04:08:52Z",
+   "last_ok": "2026-12-17T04:08:52Z",
    "role": "vendor",
    "status": "ok"
   },
@@ -34,9 +34,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-17T03:54:37Z",
-   "last_change": "2026-12-17T03:54:37Z",
-   "last_ok": "2026-12-17T03:54:37Z",
+   "last_attempt": "2026-12-17T04:08:52Z",
+   "last_change": "2026-12-17T04:08:52Z",
+   "last_ok": "2026-12-17T04:08:52Z",
    "role": "trend",
    "status": "ok"
   },
@@ -44,9 +44,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 60,
-   "last_attempt": "2026-12-17T03:11:58Z",
+   "last_attempt": "2026-12-17T04:08:52Z",
    "last_change": "2026-12-16T16:45:36Z",
-   "last_ok": "2026-12-17T03:11:58Z",
+   "last_ok": "2026-12-17T04:08:52Z",
    "role": "trend",
    "status": "unchanged"
   },
@@ -74,9 +74,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 60,
-   "last_attempt": "2026-12-17T03:11:58Z",
+   "last_attempt": "2026-12-17T04:08:52Z",
    "last_change": "2026-12-15T22:44:20Z",
-   "last_ok": "2026-12-17T03:11:58Z",
+   "last_ok": "2026-12-17T04:08:52Z",
    "role": "vendor",
    "status": "unchanged"
   },
@@ -94,9 +94,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 60,
-   "last_attempt": "2026-12-17T03:11:58Z",
-   "last_change": "2026-12-17T03:11:58Z",
-   "last_ok": "2026-12-17T03:11:58Z",
+   "last_attempt": "2026-12-17T04:08:52Z",
+   "last_change": "2026-12-17T04:08:52Z",
+   "last_ok": "2026-12-17T04:08:52Z",
    "role": "backbone",
    "status": "ok"
   },
@@ -104,9 +104,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 30,
-   "last_attempt": "2026-12-17T03:40:23Z",
+   "last_attempt": "2026-12-17T04:08:52Z",
    "last_change": "2026-12-16T23:52:27Z",
-   "last_ok": "2026-12-17T03:40:23Z",
+   "last_ok": "2026-12-17T04:08:52Z",
    "role": "vendor",
    "status": "unchanged"
   },
@@ -114,11 +114,11 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 60,
-   "last_attempt": "2026-12-17T03:11:58Z",
-   "last_change": "2026-12-16T20:33:21Z",
-   "last_ok": "2026-12-17T03:11:58Z",
+   "last_attempt": "2026-12-17T04:08:52Z",
+   "last_change": "2026-12-17T04:08:52Z",
+   "last_ok": "2026-12-17T04:08:52Z",
    "role": "vendor",
-   "status": "unchanged"
+   "status": "ok"
   },
   "epss": {
    "consecutive_errors": 0,
@@ -152,13 +152,13 @@
   },
   "fix-debian": {
    "consecutive_errors": 0,
-   "detail": "15 found, 0 not tracked by this vendor, 0 failed",
+   "detail": "",
    "every_minutes": 60,
-   "last_attempt": "2026-12-17T03:11:58Z",
+   "last_attempt": "2026-12-17T04:08:52Z",
    "last_change": "2026-12-17T03:11:58Z",
-   "last_ok": "2026-12-17T03:11:58Z",
+   "last_ok": "2026-12-17T04:08:52Z",
    "role": "fixes",
-   "status": "ok"
+   "status": "unchanged"
   },
   "fix-redhat": {
    "consecutive_errors": 0,
@@ -172,13 +172,13 @@
   },
   "fix-ubuntu": {
    "consecutive_errors": 0,
-   "detail": "60 found, 0 not tracked by this vendor, 0 failed",
+   "detail": "",
    "every_minutes": 60,
-   "last_attempt": "2026-12-17T03:11:58Z",
+   "last_attempt": "2026-12-17T04:08:52Z",
    "last_change": "2026-12-17T03:11:58Z",
-   "last_ok": "2026-12-17T03:11:58Z",
+   "last_ok": "2026-12-17T04:08:52Z",
    "role": "fixes",
-   "status": "ok"
+   "status": "unchanged"
   },
   "fortinet": {
    "consecutive_errors": 0,
@@ -224,9 +224,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 60,
-   "last_attempt": "2026-12-17T03:11:58Z",
+   "last_attempt": "2026-12-17T04:08:52Z",
    "last_change": "2026-12-17T01:17:45Z",
-   "last_ok": "2026-12-17T03:11:58Z",
+   "last_ok": "2026-12-17T04:08:52Z",
    "role": "ecosystem",
    "status": "unchanged"
   },
@@ -234,9 +234,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-17T03:54:37Z",
-   "last_change": "2026-12-17T03:54:37Z",
-   "last_ok": "2026-12-17T03:54:37Z",
+   "last_attempt": "2026-12-17T04:08:52Z",
+   "last_change": "2026-12-17T04:08:52Z",
+   "last_ok": "2026-12-17T04:08:52Z",
    "role": "trend",
    "status": "ok"
   },
@@ -244,9 +244,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-17T03:54:37Z",
-   "last_change": "2026-12-17T03:54:37Z",
-   "last_ok": "2026-12-17T03:54:37Z",
+   "last_attempt": "2026-12-17T04:08:52Z",
+   "last_change": "2026-12-17T04:08:52Z",
+   "last_ok": "2026-12-17T04:08:52Z",
    "role": "trend",
    "status": "ok"
   },
@@ -254,9 +254,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-17T03:54:37Z",
-   "last_change": "2026-12-17T03:54:37Z",
-   "last_ok": "2026-12-17T03:54:37Z",
+   "last_attempt": "2026-12-17T04:08:52Z",
+   "last_change": "2026-12-17T04:08:52Z",
+   "last_ok": "2026-12-17T04:08:52Z",
    "role": "trend",
    "status": "ok"
   },
@@ -264,9 +264,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 60,
-   "last_attempt": "2026-12-17T03:11:58Z",
+   "last_attempt": "2026-12-17T04:08:52Z",
    "last_change": "2026-12-17T01:17:45Z",
-   "last_ok": "2026-12-17T03:11:58Z",
+   "last_ok": "2026-12-17T04:08:52Z",
    "role": "exploitation",
    "status": "unchanged"
   },
@@ -274,9 +274,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 60,
-   "last_attempt": "2026-12-17T03:11:58Z",
+   "last_attempt": "2026-12-17T04:08:52Z",
    "last_change": "2026-12-17T01:17:45Z",
-   "last_ok": "2026-12-17T03:11:58Z",
+   "last_ok": "2026-12-17T04:08:52Z",
    "role": "vendor",
    "status": "unchanged"
   },
@@ -324,9 +324,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-17T03:54:37Z",
+   "last_attempt": "2026-12-17T04:08:52Z",
    "last_change": "2026-12-17T00:06:37Z",
-   "last_ok": "2026-12-17T03:54:37Z",
+   "last_ok": "2026-12-17T04:08:52Z",
    "role": "trend",
    "status": "unchanged"
   },
@@ -354,9 +354,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-17T03:54:37Z",
+   "last_attempt": "2026-12-17T04:08:52Z",
    "last_change": "2026-12-17T03:26:13Z",
-   "last_ok": "2026-12-17T03:54:37Z",
+   "last_ok": "2026-12-17T04:08:52Z",
    "role": "trend",
    "status": "unchanged"
   },
@@ -384,9 +384,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-17T03:54:37Z",
+   "last_attempt": "2026-12-17T04:08:52Z",
    "last_change": "2026-12-16T14:51:41Z",
-   "last_ok": "2026-12-17T03:54:37Z",
+   "last_ok": "2026-12-17T04:08:52Z",
    "role": "trend",
    "status": "unchanged"
   },
@@ -394,11 +394,11 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-17T03:54:37Z",
+   "last_attempt": "2026-12-17T04:08:52Z",
    "last_change": "2026-12-17T03:54:37Z",
-   "last_ok": "2026-12-17T03:54:37Z",
+   "last_ok": "2026-12-17T04:08:52Z",
    "role": "trend",
-   "status": "ok"
+   "status": "unchanged"
   },
   "ubuntu": {
    "consecutive_errors": 0,
@@ -414,9 +414,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-17T03:54:37Z",
+   "last_attempt": "2026-12-17T04:08:52Z",
    "last_change": "2026-12-16T23:24:02Z",
-   "last_ok": "2026-12-17T03:54:37Z",
+   "last_ok": "2026-12-17T04:08:52Z",
    "role": "trend",
    "status": "unchanged"
   },
@@ -424,9 +424,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-17T03:54:37Z",
+   "last_attempt": "2026-12-17T04:08:52Z",
    "last_change": "2026-12-16T14:51:41Z",
-   "last_ok": "2026-12-17T03:54:37Z",
+   "last_ok": "2026-12-17T04:08:52Z",
    "role": "trend",
    "status": "unchanged"
   },
@@ -434,22 +434,22 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-17T03:54:37Z",
+   "last_attempt": "2026-12-17T04:08:52Z",
    "last_change": "2026-12-17T03:54:37Z",
-   "last_ok": "2026-12-17T03:54:37Z",
+   "last_ok": "2026-12-17T04:08:52Z",
    "role": "trend",
-   "status": "ok"
+   "status": "unchanged"
   },
   "zdi": {
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 60,
-   "last_attempt": "2026-12-17T03:11:58Z",
-   "last_change": "2026-12-17T03:11:58Z",
-   "last_ok": "2026-12-17T03:11:58Z",
+   "last_attempt": "2026-12-17T04:08:52Z",
+   "last_change": "2026-12-17T04:08:52Z",
+   "last_ok": "2026-12-17T04:08:52Z",
    "role": "trend",
    "status": "ok"
   }
  },
- "updated": "2026-12-17T03:55:23Z"
+ "updated": "2026-12-17T04:09:27Z"
 }
