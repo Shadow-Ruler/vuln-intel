@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-17T20:03:10Z",
+ "id": "GHSA-fr98-mjq9-7jmj",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "wwbn/avideo",
+   "patched": "29.1.0",
+   "range": "< 29.1.0"
+  }
+ ],
+ "published": "2026-12-17T19:45:26Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-17T20:01:46Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "4b2e789c5dfa436642ea0c66fa56feb08ffce611204608f1113ad9d237010e61",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "AVideo: SSRF in encoder URL fetch after incomplete fix",
+ "type": "ghsa",
+ "updated": "2026-12-17T19:45:30Z",
+ "withdrawn": false
+}

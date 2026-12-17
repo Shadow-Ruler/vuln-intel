@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-17T20:03:10Z",
+ "id": "GHSA-rhpm-4qpj-gpx6",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "j0k3r/graby",
+   "patched": "2.5.2",
+   "range": "< 2.5.2"
+  }
+ ],
+ "published": "2026-12-17T19:38:15Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-17T20:01:46Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "4b2e789c5dfa436642ea0c66fa56feb08ffce611204608f1113ad9d237010e61",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Graby: Stored cross-site scripting via ineffective HTML sanitization",
+ "type": "ghsa",
+ "updated": "2026-12-17T19:38:19Z",
+ "withdrawn": false
+}
