@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-29064",
+ "first_seen": "2026-12-17T20:59:33Z",
+ "id": "GHSA-hcm4-6hpj-vghm",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/zarf-dev/zarf",
+   "patched": "0.73.1",
+   "range": ">= 0.54.0, < 0.73.1"
+  }
+ ],
+ "published": "2026-03-06T22:10:48Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-17T20:58:34Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "c6124e7fa1ad0f99532a3ba03caef54fe3679fab6f03ee441222f4ceb60a5c0f",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Zarf's symlink targets in archives are not validated against destination directory",
+ "type": "ghsa",
+ "updated": "2026-12-17T20:50:08Z",
+ "withdrawn": false
+}

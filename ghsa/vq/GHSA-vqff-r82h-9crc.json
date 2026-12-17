@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-76894",
+ "first_seen": "2026-12-17T20:59:33Z",
+ "id": "GHSA-vqff-r82h-9crc",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "@aborruso/ckan-mcp-server",
+   "patched": "0.4.112",
+   "range": "< 0.4.112"
+  }
+ ],
+ "published": "2026-10-16T19:23:48Z",
+ "severity": "low",
+ "src": {
+  "fetched_at": "2026-12-17T20:58:34Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "c6124e7fa1ad0f99532a3ba03caef54fe3679fab6f03ee441222f4ceb60a5c0f",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "ckan-mcp-server: DataStore Table UI resource does not validate postMessage origin (in) and posts to targetOrigin \"*\" (out)",
+ "type": "ghsa",
+ "updated": "2026-12-17T20:42:00Z",
+ "withdrawn": false
+}

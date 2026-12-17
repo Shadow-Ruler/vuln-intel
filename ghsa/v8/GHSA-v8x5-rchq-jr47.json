@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-68540",
+ "first_seen": "2026-12-17T20:59:33Z",
+ "id": "GHSA-v8x5-rchq-jr47",
+ "packages": [
+  {
+   "ecosystem": "rust",
+   "name": "fulgur",
+   "patched": "0.33.0",
+   "range": ">= 0.6.0, < 0.33.0"
+  }
+ ],
+ "published": "2026-12-17T20:43:17Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-17T20:58:34Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "c6124e7fa1ad0f99532a3ba03caef54fe3679fab6f03ee441222f4ceb60a5c0f",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "fulgur denial of service via quadratic style processing",
+ "type": "ghsa",
+ "updated": "2026-12-17T20:43:21Z",
+ "withdrawn": false
+}
