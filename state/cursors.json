@@ -11,8 +11,8 @@
   "sha256": "28130acec1685706762c97bb56a25b5bd1a325bc858fecf778bc1476e7a78fb8"
  },
  "bleepingcomputer": {
-  "etag": "a35cbd9ade36e1b5e313abeea51d6947",
-  "sha256": "dc4efae7f526c05d81e75d14f8a061b91cbecdb0c438ce0ab4474b6219a17274"
+  "etag": "c24b7a53c4aab6de76a86dce5347d6c5",
+  "sha256": "06e3410802c0361872a7b331ab75151d8d7ed446942a9af2928f28f3510f6345"
  },
  "cert-fr": {
   "etag": "\"d9ef8ef8e413c6a37583650f17112b5c\"",
@@ -8544,13 +8544,13 @@
   "sha256": "0acf2486f0f41fa8a96321eb01ce5f8e0ddc64b73f18a4e143ca7bca888e4786"
  },
  "hn-cve": {
-  "sha256": "7c94b0c52e557c53318b6c66ffe4b56629c2acb2749dcbf3664d08b9333615fa"
+  "sha256": "ca8b4045b2f882abddc89c6484f3f44a7b00ec6179500e6567910e1730270ca1"
  },
  "hn-rce": {
-  "sha256": "376ac730858c632909587d2caaf14c62d10eb8e0408fe7ec932654036a8a2b22"
+  "sha256": "2ea52a03ce6063d5c4a498db4b2588a110bfe19ed380ac886c7f11a30ed771dd"
  },
  "hn-vuln": {
-  "sha256": "71f8e68fe7cd4297be8aa3fb24767717674738ff687f2efb51cf210bf97f68d2"
+  "sha256": "f211a3c7b24db0dcaeaa6bb3800a33d9511aca895b68ca653ae1d3ba9175f164"
  },
  "kev": {
   "etag": "W/\"990a7ee970048f85eee3c5ca18b8dc3d1f52085d4eab6e2351b4c76414ab3119\"",
@@ -8589,7 +8589,7 @@
   "sha256": "d995744202ac01333d32a09e20b16267a6233a68b4e2b77da023ede19fb2c44f"
  },
  "rapid7": {
-  "sha256": "cc5a6b2af3a86014dbe079da15e0523bb639f21e6933900dab1065f64f387341"
+  "sha256": "29cbc5e2f5289512bfee6dd7078938504a77ca14aa12b663d761c9f7657f608b"
  },
  "redhat": {
   "etag": "W/\"23c31693d64b66d795c732366d303a5e\"",
@@ -8600,8 +8600,8 @@
   "sha256": "4d5ce31223811d7af9c20d26e5d726600b4cca1b54059a30112c2b699b91df28"
  },
  "talos": {
-  "etag": "W/\"8e042-olcz0LOg0BW7fnTXDRYj7mRwTMM\"",
-  "sha256": "a0b982f1f7f25a58667732076f1c2adcd7248b09b6ffac88fd3bee86b5145df3"
+  "etag": "W/\"8e042-crZjFRpRepvZ7GelVhBcWGG1u/0\"",
+  "sha256": "a754e9caf784d8675e1b3248757595108aeb7ea975981ae0e1c6f7198924e1d4"
  },
  "thehackernews": {
   "sha256": "caa690e546f231260f139a92cc075981992826033a1818f025c97757968b16ad"
@@ -8614,11 +8614,11 @@
   "sha256": "33b5f965f4e82aa80e00b92e61536b75f9f99948a8653f7bdf4a9cb2bbfa21ef"
  },
  "watchtowr": {
-  "etag": "W/\"80040-Ngu9AcsBFsHH/Y+IXvkCJBplAmw\"",
-  "sha256": "250cfad6d6b27bed070614a57cc2f17f2eec7d9b5a6ae3efcbbf079e9eea6d5b"
+  "etag": "W/\"80040-tAB2S5dY/2s6kDsaxrA/8qvs/2M\"",
+  "sha256": "e17f1d3da933e15e6f3652fd3c678b164870b0558c4d564f54a054e941502848"
  },
  "wiz": {
-  "sha256": "7b7f6b46e0845435955220add1144f01f3b7a6eda4c8217d6d6c15b324335a52"
+  "sha256": "25d60ec61bd889ca9c5d4357b8c60f8cd2197ab3a4635b33d83ff94de58aeaeb"
  },
  "zdi": {
   "sha256": "205017e0d9f2e2e98f5eb97a0ddf09a0d02480b908ccf3270cf36828be5e832e"
