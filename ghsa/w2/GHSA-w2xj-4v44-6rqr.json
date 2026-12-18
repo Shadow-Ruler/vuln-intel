@@ -1,0 +1,33 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-18T18:46:53Z",
+ "id": "GHSA-w2xj-4v44-6rqr",
+ "packages": [
+  {
+   "ecosystem": "actions",
+   "name": "getplumber/plumber",
+   "patched": "0.3.87",
+   "range": "<= 0.3.86"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/getplumber/plumber",
+   "patched": "0.3.87",
+   "range": "<= 0.3.86"
+  }
+ ],
+ "published": "2026-12-18T17:58:43Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-18T18:45:51Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "8117cfa5b5c3b94f1dd6ba2dacfa06dd14db060d5c7f84218736980462748daf",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories",
+ "type": "ghsa",
+ "updated": "2026-12-18T17:58:45Z",
+ "withdrawn": false
+}

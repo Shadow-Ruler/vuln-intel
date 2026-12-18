@@ -1,0 +1,33 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-18T18:46:53Z",
+ "id": "GHSA-fv8q-rwj8-2c55",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "io.openremote:openremote-manager",
+   "patched": "1.26.2",
+   "range": "<= 1.26.1"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "io.openremote:openremote-model",
+   "patched": "1.26.2",
+   "range": "<= 1.26.1"
+  }
+ ],
+ "published": "2026-12-18T17:52:45Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-18T18:45:51Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "8117cfa5b5c3b94f1dd6ba2dacfa06dd14db060d5c7f84218736980462748daf",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "OpenRemote: Cross-Realm Syslog Information Disclosure",
+ "type": "ghsa",
+ "updated": "2026-12-18T17:52:47Z",
+ "withdrawn": false
+}
