@@ -1,0 +1,39 @@
+{
+ "cve": "CVE-2026-15920",
+ "first_seen": "2026-12-18T23:31:26Z",
+ "id": "GHSA-8rmj-xgq5-w9qm",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "Django",
+   "patched": "5.2.17",
+   "range": ">= 5.2, < 5.2.17"
+  },
+  {
+   "ecosystem": "pip",
+   "name": "Django",
+   "patched": "6.0.8",
+   "range": ">= 6.0, < 6.0.8"
+  },
+  {
+   "ecosystem": "pip",
+   "name": "Django",
+   "patched": "6.1",
+   "range": ">= 6.1a1, <= 6.1rc1"
+  }
+ ],
+ "published": "2026-08-04T18:31:27Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-18T23:30:14Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "f5cc77db25ef9b96ddaa1f7176b32e51022b4dadfd5b716a5a36f3b2c538ce13",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Django admin allows stored cross-site scripting through URLField links",
+ "type": "ghsa",
+ "updated": "2026-12-18T23:16:07Z",
+ "withdrawn": false
+}

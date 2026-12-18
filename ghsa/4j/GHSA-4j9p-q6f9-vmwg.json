@@ -1,0 +1,261 @@
+{
+ "cve": "CVE-2026-136173",
+ "first_seen": "2026-12-18T23:31:26Z",
+ "id": "GHSA-4j9p-q6f9-vmwg",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "",
+   "range": ">= 24.2.0, <= 24.2.13"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "",
+   "range": ">= 24.3.0, <= 24.3.21"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "24.4.29",
+   "range": ">= 24.4.0, < 24.4.29"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "",
+   "range": ">= 24.5.0, <= 24.5.15"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "",
+   "range": ">= 24.6.0, <= 24.6.13"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "24.7.20",
+   "range": ">= 24.7.0, < 24.7.20"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "",
+   "range": ">= 24.8.0, <= 24.8.17"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "24.9.27",
+   "range": ">= 24.9.0, < 24.9.27"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "24.10.15",
+   "range": ">= 24.10.0, < 24.10.15"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "",
+   "range": ">= 25.0.0, <= 25.0.13"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "",
+   "range": ">= 25.1.0, <= 25.1.13"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "",
+   "range": ">= 25.2.0, <= 25.2.14"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "25.3.6",
+   "range": ">= 25.3.0, < 25.3.6"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-core",
+   "patched": "",
+   "range": ">= 24.2.0, <= 24.2.13"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-core",
+   "patched": "",
+   "range": ">= 24.3.0, <= 24.3.21"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-core",
+   "patched": "24.4.29",
+   "range": ">= 24.4.0, < 24.4.29"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-core",
+   "patched": "",
+   "range": ">= 24.5.0, <= 24.5.15"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-core",
+   "patched": "",
+   "range": ">= 24.6.0, <= 24.6.13"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-core",
+   "patched": "24.7.20",
+   "range": ">= 24.7.0, < 24.7.20"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-core",
+   "patched": "",
+   "range": ">= 24.8.0, <= 24.8.17"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-core",
+   "patched": "24.9.27",
+   "range": ">= 24.9.0, < 24.9.27"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-core",
+   "patched": "24.10.15",
+   "range": ">= 24.10.0, < 24.10.15"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-core",
+   "patched": "",
+   "range": ">= 25.0.0, <= 25.0.13"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-core",
+   "patched": "",
+   "range": ">= 25.1.0, <= 25.1.13"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-core",
+   "patched": "",
+   "range": ">= 25.2.0, <= 25.2.14"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-core",
+   "patched": "25.3.6",
+   "range": ">= 25.3.0, < 25.3.6"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-icons-flow",
+   "patched": "",
+   "range": ">= 24.2.0, <= 24.2.12"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-icons-flow",
+   "patched": "",
+   "range": ">= 24.3.0, <= 24.3.20"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-icons-flow",
+   "patched": "24.4.29",
+   "range": ">= 24.4.0, < 24.4.29"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-icons-flow",
+   "patched": "",
+   "range": ">= 24.5.0, <= 24.5.14"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-icons-flow",
+   "patched": "",
+   "range": ">= 24.6.0, <= 24.6.12"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-icons-flow",
+   "patched": "24.7.20",
+   "range": ">= 24.7.0, < 24.7.20"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-icons-flow",
+   "patched": "",
+   "range": ">= 24.8.0, <= 24.8.16"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-icons-flow",
+   "patched": "24.9.27",
+   "range": ">= 24.9.0, < 24.9.27"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-icons-flow",
+   "patched": "24.10.15",
+   "range": ">= 24.10.0, < 24.10.15"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-icons-flow",
+   "patched": "",
+   "range": ">= 25.0.0, <= 25.0.13"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-icons-flow",
+   "patched": "",
+   "range": ">= 25.1.0, <= 25.1.13"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-icons-flow",
+   "patched": "",
+   "range": ">= 25.2.0, <= 25.2.13"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-icons-flow",
+   "patched": "25.3.6",
+   "range": ">= 25.3.0, < 25.3.6"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@vaadin/icon",
+   "patched": "",
+   "range": ">= 24.2.0, <= 24.2.9"
+  }
+ ],
+ "published": "2026-12-18T23:21:04Z",
+ "severity": "low",
+ "src": {
+  "fetched_at": "2026-12-18T23:30:14Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "f5cc77db25ef9b96ddaa1f7176b32e51022b4dadfd5b716a5a36f3b2c538ce13",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Cross-Site Scripting in Vaadin Icon via an SVG Loaded Through the src Property",
+ "type": "ghsa",
+ "updated": "2026-12-18T23:21:14Z",
+ "withdrawn": false
+}

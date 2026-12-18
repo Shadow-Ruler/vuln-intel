@@ -14975,6 +14975,51 @@
   "ransomware": "Unknown",
   "vendor": "F5"
  },
+ "CVE-2026-146857": {
+  "date_added": "2026-12-18",
+  "due_date": "2026-12-21",
+  "first_seen": "2026-12-18T23:31:26Z",
+  "name": "Mitel MiCollab SQL Injection Vulnerability",
+  "product": "MiCollab",
+  "ransomware": "Unknown",
+  "vendor": "Mitel"
+ },
+ "CVE-2026-146859": {
+  "date_added": "2026-12-18",
+  "due_date": "2026-12-21",
+  "first_seen": "2026-12-18T23:31:26Z",
+  "name": "Mitel MiCollab OS Command Injection Vulnerability",
+  "product": "MiCollab",
+  "ransomware": "Unknown",
+  "vendor": "Mitel"
+ },
+ "CVE-2026-146868": {
+  "date_added": "2026-12-18",
+  "due_date": "2026-12-21",
+  "first_seen": "2026-12-18T23:31:26Z",
+  "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+  "product": "MiCollab and MiVoice",
+  "ransomware": "Unknown",
+  "vendor": "Mitel"
+ },
+ "CVE-2026-146879": {
+  "date_added": "2026-12-18",
+  "due_date": "2026-12-21",
+  "first_seen": "2026-12-18T23:31:26Z",
+  "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+  "product": "MiCollab",
+  "ransomware": "Unknown",
+  "vendor": "Mitel"
+ },
+ "CVE-2026-146888": {
+  "date_added": "2026-12-18",
+  "due_date": "2026-12-21",
+  "first_seen": "2026-12-18T23:31:26Z",
+  "name": "Mitel MiCollab OS Command Injection Vulnerability",
+  "product": "MiCollab",
+  "ransomware": "Unknown",
+  "vendor": "Mitel"
+ },
  "CVE-2026-147577": {
   "date_added": "2026-12-10",
   "due_date": "2026-12-13",
@@ -14992,6 +15037,24 @@
   "product": "Email Security Gateway (ESG)",
   "ransomware": "Unknown",
   "vendor": "Barracuda Networks"
+ },
+ "CVE-2026-152070": {
+  "date_added": "2026-12-18",
+  "due_date": "2027-01-01",
+  "first_seen": "2026-12-18T23:31:26Z",
+  "name": "Acronis Backup Improper Authorization Vulnerability",
+  "product": "Acronis Backup",
+  "ransomware": "Unknown",
+  "vendor": "Acronis"
+ },
+ "CVE-2026-152079": {
+  "date_added": "2026-12-18",
+  "due_date": "2027-01-01",
+  "first_seen": "2026-12-18T23:31:26Z",
+  "name": "Acronis Backup OS Command Injection Vulnerability",
+  "product": "Acronis Backup",
+  "ransomware": "Unknown",
+  "vendor": "Acronis"
  },
  "CVE-2026-15409": {
   "date_added": "2026-07-14",
@@ -15019,6 +15082,33 @@
   "product": "Core",
   "ransomware": "Unknown",
   "vendor": "Drupal"
+ },
+ "CVE-2026-155111": {
+  "date_added": "2026-12-18",
+  "due_date": "2026-12-21",
+  "first_seen": "2026-12-18T23:31:26Z",
+  "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+  "product": "MiCollab",
+  "ransomware": "Unknown",
+  "vendor": "Mitel"
+ },
+ "CVE-2026-155112": {
+  "date_added": "2026-12-18",
+  "due_date": "2026-12-21",
+  "first_seen": "2026-12-18T23:31:26Z",
+  "name": "Mitel MiCollab OS Command Injection Vulnerability",
+  "product": "MiCollab",
+  "ransomware": "Unknown",
+  "vendor": "Mitel"
+ },
+ "CVE-2026-155117": {
+  "date_added": "2026-12-18",
+  "due_date": "2026-12-21",
+  "first_seen": "2026-12-18T23:31:26Z",
+  "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
+  "product": "MiCollab",
+  "ransomware": "Unknown",
+  "vendor": "Mitel"
  },
  "CVE-2026-1603": {
   "date_added": "2026-03-09",
