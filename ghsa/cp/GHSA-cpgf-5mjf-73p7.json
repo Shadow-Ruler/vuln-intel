@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-128068",
+ "first_seen": "2026-12-18T04:35:21Z",
+ "id": "GHSA-cpgf-5mjf-73p7",
+ "packages": [
+  {
+   "ecosystem": "rubygems",
+   "name": "rails-html-sanitizer",
+   "patched": "1.7.2",
+   "range": ">= 1.0.3, < 1.7.2"
+  }
+ ],
+ "published": "2026-11-13T17:54:38Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-18T04:33:21Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "cea299251aa1600bd157be74d3f1c2bb009cc00e1f8b52def4fd0df26dd84d33",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "rails-html-sanitizer: Possible regular expression denial of service with certain configurations",
+ "type": "ghsa",
+ "updated": "2026-12-18T04:23:22Z",
+ "withdrawn": false
+}
