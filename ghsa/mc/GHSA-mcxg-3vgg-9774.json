@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-58468",
+ "first_seen": "2026-12-18T17:50:02Z",
+ "id": "GHSA-mcxg-3vgg-9774",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "nocobase",
+   "patched": "",
+   "range": "<= 0.1.5"
+  }
+ ],
+ "published": "2026-07-07T21:31:36Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-18T17:48:59Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "170e6778a79d0de7b47a28b9c9ee2a0fda3099fe9de0623f36c82c03b34219f4",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "NocoBase serverRequest wrapper allows server-side request forgery",
+ "type": "ghsa",
+ "updated": "2026-12-18T17:29:33Z",
+ "withdrawn": false
+}

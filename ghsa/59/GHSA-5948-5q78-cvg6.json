@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-18T17:50:02Z",
+ "id": "GHSA-5948-5q78-cvg6",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "pretalx",
+   "patched": "2026.2.0",
+   "range": "< 2026.2.0"
+  }
+ ],
+ "published": "2026-12-18T17:39:45Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-18T17:48:59Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "170e6778a79d0de7b47a28b9c9ee2a0fda3099fe9de0623f36c82c03b34219f4",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "pretalx: Stored Cross-Site Scripting in Organiser Backend",
+ "type": "ghsa",
+ "updated": "2026-12-18T17:39:48Z",
+ "withdrawn": false
+}

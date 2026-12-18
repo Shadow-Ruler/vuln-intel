@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-5530",
+ "first_seen": "2026-12-18T17:50:02Z",
+ "id": "GHSA-r4wp-gg33-whwg",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/ollama/ollama",
+   "patched": "",
+   "range": ">= 0.18.0, <= 0.18.1"
+  }
+ ],
+ "published": "2026-04-05T03:30:23Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-18T17:48:59Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "170e6778a79d0de7b47a28b9c9ee2a0fda3099fe9de0623f36c82c03b34219f4",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Ollama Model Pull API server-side request forgery",
+ "type": "ghsa",
+ "updated": "2026-12-18T17:24:00Z",
+ "withdrawn": false
+}
