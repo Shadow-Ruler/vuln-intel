@@ -1,0 +1,33 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-18T22:34:18Z",
+ "id": "GHSA-48v4-h5mw-72ww",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "23.6.14",
+   "range": ">= 23.0.0, < 23.6.14"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@vaadin/charts",
+   "patched": "23.6.5",
+   "range": ">= 23.0.0, < 23.6.5"
+  }
+ ],
+ "published": "2026-09-30T15:31:33Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-18T22:33:28Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "d0aca059532f8cee6e1257d04f65d694c4541c85d6a9548677e659436a0ecc98",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Duplicate Advisory: Prototype pollution in Vaadin Charts and Component Base deep merge helpers",
+ "type": "ghsa",
+ "updated": "2026-12-18T21:43:30Z",
+ "withdrawn": true
+}
