@@ -11,8 +11,8 @@
   "sha256": "1ae2941114bb42babb3f6b11e9e79f43124df5608b5136249267fa981eb40a84"
  },
  "bleepingcomputer": {
-  "etag": "0b13dc9bd6395233dd72d824d39b91cd",
-  "sha256": "5bc349eeb821017fd3a1879ca5c210971fe1861ecb5fa69d553e78489a0f019e"
+  "etag": "cd3d5f20b0f6d28b8ff9df6a6b4ff94b",
+  "sha256": "2b7d706d28aa1fd7afad6b803b0e140017db409529ed6e64a8bd7d3b2d61cfdc"
  },
  "cert-fr": {
   "etag": "\"527172a76152fc96634f9687d29d78fd\"",
@@ -34,8 +34,8 @@
   "fetch_time": "2026-12-18T15:48:57Z"
  },
  "debian": {
-  "etag": "\"3ffc-662e6c9aab4f8;662e716ddb012",
-  "sha256": "6182640d6c69adfbc0f2d59b7590503494c5c72f33cc514e61de0b669365472c"
+  "etag": "\"3ffc-662ea241a42ae;662eaf525694f",
+  "sha256": "67409b8563c774204da5a4e75cfac4b6a247f2d04581b1503f124b2a14faba59"
  },
  "debian-lts": {
   "etag": "\"3f35-662d9618a73dd-gzip\"",
@@ -11367,13 +11367,13 @@
   "sha256": "34c65879d9221e597593aa929adf0a2499d2e803ba71eaea9c34cfd03ade2152"
  },
  "hn-cve": {
-  "sha256": "2e697f20e2f3acd259a6c7723eae0044c564440628e0a165ac27c91c8ef91fb5"
+  "sha256": "30d08bd18f1d8b434ed8da2921412c7081fd090cc87042c2cafd7f1ec0da22b2"
  },
  "hn-rce": {
-  "sha256": "1fe1f884c312604f3f84ae9bc70021aff0a18d8fbace166454f61171ac54fff6"
+  "sha256": "7f0921fadef421340fc62ce483adeb5dc413717484eaa98ecead24523789f8b6"
  },
  "hn-vuln": {
-  "sha256": "4ef3fcf5d50979bb88712c14b7a048a42deb4bc1f2186511ecebf08231598b75"
+  "sha256": "463d5840ba30c5b8daa824e07c58c3b05941b33ae6051685e2a76f197fe1d30c"
  },
  "kev": {
   "etag": "W/\"7760f438928434ca1849e3678281f7eb9a9bf1a91fbbb00a71318207307dcc7d\"",
