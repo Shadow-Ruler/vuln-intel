@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-61657",
+ "first_seen": "2026-12-18T19:43:47Z",
+ "id": "GHSA-m257-f4fp-gr9f",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "io.github.ndsev:zserio-runtime",
+   "patched": "2.18.2",
+   "range": "< 2.18.2"
+  }
+ ],
+ "published": "2026-12-18T19:21:17Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-18T19:42:49Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "aef1841f9478c16f3567618fb947858bf60492876bec6a4f2860276c502fb357",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "zserio-runtime: Denial of service via unchecked variable-size array preallocation",
+ "type": "ghsa",
+ "updated": "2026-12-18T19:21:20Z",
+ "withdrawn": false
+}
