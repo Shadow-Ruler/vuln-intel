@@ -1,0 +1,39 @@
+{
+ "cve": "CVE-2026-54526",
+ "first_seen": "2026-12-18T16:53:02Z",
+ "id": "GHSA-48p8-g2fx-3wwm",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/argoproj/argo-workflows/v4",
+   "patched": "4.0.6",
+   "range": ">= 4.0.0, < 4.0.6"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/argoproj/argo-workflows/v3",
+   "patched": "3.7.15",
+   "range": "< 3.7.15"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/argoproj/argo-workflows",
+   "patched": "",
+   "range": "<= 2.5.3-rc4"
+  }
+ ],
+ "published": "2026-08-13T14:16:09Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-18T16:52:00Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "b3de89a34dbbdaf43c658be914480253482cf27d6bdc47b03dd2efcdd2f132e1",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Argo Workflows: ArtifactGC.PodSpecPatch bypasses Strict/Secure template reference allow-list (Incomplete fix for CVE-2026-31892)",
+ "type": "ghsa",
+ "updated": "2026-12-18T16:20:06Z",
+ "withdrawn": false
+}
