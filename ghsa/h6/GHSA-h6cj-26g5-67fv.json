@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-75602",
+ "first_seen": "2026-12-18T15:56:11Z",
+ "id": "GHSA-h6cj-26g5-67fv",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/OpenListTeam/OpenList",
+   "patched": "",
+   "range": "<= 1.0.6"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/OpenListTeam/OpenList/v4",
+   "patched": "4.2.3",
+   "range": "< 4.2.3"
+  }
+ ],
+ "published": "2026-09-03T17:37:20Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-18T15:55:10Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "34c65879d9221e597593aa929adf0a2499d2e803ba71eaea9c34cfd03ade2152",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "OpenList: Authenticated arbitrary file write via Content-Disposition path traversal in SimpleHttp offline-download tool",
+ "type": "ghsa",
+ "updated": "2026-12-18T15:42:00Z",
+ "withdrawn": false
+}
