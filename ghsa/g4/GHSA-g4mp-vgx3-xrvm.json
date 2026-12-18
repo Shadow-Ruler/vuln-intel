@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-102820",
+ "first_seen": "2026-12-18T11:12:08Z",
+ "id": "GHSA-g4mp-vgx3-xrvm",
+ "packages": [
+  {
+   "ecosystem": "rust",
+   "name": "pageant",
+   "patched": "0.2.3",
+   "range": "<= 0.2.2"
+  }
+ ],
+ "published": "2026-09-30T23:41:02Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-18T11:11:03Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "87d0ecb3e7c7b8bc06802e7b1e8b2192c0405bdbde53143a4fa811e591053f34",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "pageant: Out-of-bounds read / oversized allocation in `pageant` MemoryMap::read via a malicious Pageant agent (Windows)",
+ "type": "ghsa",
+ "updated": "2026-12-18T10:41:27Z",
+ "withdrawn": false
+}

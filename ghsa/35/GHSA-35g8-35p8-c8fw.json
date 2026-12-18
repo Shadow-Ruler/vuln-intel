@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-102821",
+ "first_seen": "2026-12-18T11:12:08Z",
+ "id": "GHSA-35g8-35p8-c8fw",
+ "packages": [
+  {
+   "ecosystem": "rust",
+   "name": "russh",
+   "patched": "0.63.2",
+   "range": "<= 0.63.1"
+  }
+ ],
+ "published": "2026-09-30T23:40:43Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-18T11:11:03Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "87d0ecb3e7c7b8bc06802e7b1e8b2192c0405bdbde53143a4fa811e591053f34",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Russh: Unbounded memory exhaustion via CHANNEL_OPEN flood during a client-stalled rekey",
+ "type": "ghsa",
+ "updated": "2026-12-18T10:41:01Z",
+ "withdrawn": false
+}
