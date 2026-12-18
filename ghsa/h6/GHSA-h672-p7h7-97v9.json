@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-53956",
+ "first_seen": "2026-12-18T02:40:39Z",
+ "id": "GHSA-h672-p7h7-97v9",
+ "packages": [
+  {
+   "ecosystem": "rust",
+   "name": "rattler_cache",
+   "patched": "0.9.0",
+   "range": "<= 0.8.2"
+  },
+  {
+   "ecosystem": "pip",
+   "name": "py_rattler",
+   "patched": "0.24.0",
+   "range": "<= 0.23.2"
+  }
+ ],
+ "published": "2026-07-09T23:20:12Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-18T02:39:35Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "4bd018b133420415e09b0f011583398e549e6981b1d62724bb3912aed7a5f1c2",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Rattler vulnerable to package cache path traversal via conda package build string",
+ "type": "ghsa",
+ "updated": "2026-12-18T02:24:20Z",
+ "withdrawn": false
+}
