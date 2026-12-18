@@ -15,8 +15,9 @@
   "status": "missing"
  },
  "CVE-2026-111799": {
+  "checked": "2026-12-18T21:37:45Z",
   "since": "2026-12-18T21:22:50Z",
-  "status": "pending"
+  "status": "missing"
  },
  "CVE-2026-111878": {
   "checked": "2026-12-18T03:37:32Z",

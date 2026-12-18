@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-18T21:37:45Z",
+ "id": "GHSA-74m8-whmf-rxrq",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "23.6.14",
+   "range": ">= 23.1.0, < 23.6.14"
+  }
+ ],
+ "published": "2026-09-30T15:31:33Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-18T21:36:32Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "de1c5d7f71a36deaa8a925b679017fc16cac4d1bd74f00db3f8745853e998165",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Duplicate Advisory: Vaadin Spreadsheet allows unauthorized cell comment modification on protected sheets",
+ "type": "ghsa",
+ "updated": "2026-12-18T20:49:50Z",
+ "withdrawn": true
+}

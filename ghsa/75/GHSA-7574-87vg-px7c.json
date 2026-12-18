@@ -1,0 +1,81 @@
+{
+ "cve": "CVE-2026-93547",
+ "first_seen": "2026-12-18T21:37:45Z",
+ "id": "GHSA-7574-87vg-px7c",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "23.6.14",
+   "range": ">= 23.1.0, < 23.6.14"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "24.9.22",
+   "range": ">= 24.0.0, < 24.9.22"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "24.10.10",
+   "range": ">= 24.10.0, < 24.10.10"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "25.1.12",
+   "range": ">= 25.0.0, < 25.1.12"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "25.2.7",
+   "range": ">= 25.2.0, < 25.2.7"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-spreadsheet-flow",
+   "patched": "23.6.14",
+   "range": ">= 23.1.0, < 23.6.14"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-spreadsheet-flow",
+   "patched": "24.9.22",
+   "range": ">= 24.0.0, < 24.9.22"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-spreadsheet-flow",
+   "patched": "24.10.10",
+   "range": ">= 24.10.0, < 24.10.10"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-spreadsheet-flow",
+   "patched": "25.1.12",
+   "range": ">= 25.0.0, < 25.1.12"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-spreadsheet-flow",
+   "patched": "25.2.7",
+   "range": ">= 25.2.0, < 25.2.7"
+  }
+ ],
+ "published": "2026-12-18T20:51:46Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-18T21:36:32Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "de1c5d7f71a36deaa8a925b679017fc16cac4d1bd74f00db3f8745853e998165",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Vaadin Spreadsheet allows unauthorized cell comment modification on protected sheets",
+ "type": "ghsa",
+ "updated": "2026-12-18T20:51:52Z",
+ "withdrawn": false
+}
