@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-57113",
+ "first_seen": "2026-12-19T01:25:10Z",
+ "id": "GHSA-f44v-7qgw-9gh9",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "praisonai",
+   "patched": "4.6.59",
+   "range": ">= 2.6.0, < 4.6.59"
+  }
+ ],
+ "published": "2026-06-18T14:24:55Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-19T01:24:02Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "8268036e97e35aa1b7a3932806c99a89d9dcbb99328a013475ab94601523ff2e",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "PraisonAI GitHub template cache path traversal allows outside-cache file write and directory deletion",
+ "type": "ghsa",
+ "updated": "2026-12-19T01:05:03Z",
+ "withdrawn": false
+}

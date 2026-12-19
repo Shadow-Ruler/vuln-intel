@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-57142",
+ "first_seen": "2026-12-19T01:25:10Z",
+ "id": "GHSA-7qw2-w5rc-37x2",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "praisonai",
+   "patched": "4.6.61",
+   "range": ">= 4.5.87, < 4.6.61"
+  }
+ ],
+ "published": "2026-06-18T14:26:57Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-19T01:24:02Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "8268036e97e35aa1b7a3932806c99a89d9dcbb99328a013475ab94601523ff2e",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "PraisonAI recipe workflow policy can be bypassed by declaring and YAML-approving dangerous tools outside TEMPLATE.yaml",
+ "type": "ghsa",
+ "updated": "2026-12-19T00:51:12Z",
+ "withdrawn": false
+}

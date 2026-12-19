@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-56833",
+ "first_seen": "2026-12-19T01:25:10Z",
+ "id": "GHSA-22cj-m4wf-fv2c",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "praisonai",
+   "patched": "4.6.59",
+   "range": ">= 3.8.1, < 4.6.59"
+  }
+ ],
+ "published": "2026-06-18T13:52:32Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-19T01:24:02Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "8268036e97e35aa1b7a3932806c99a89d9dcbb99328a013475ab94601523ff2e",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "PraisonAI Dynamic Context history and terminal tools read files outside configured storage via path traversal",
+ "type": "ghsa",
+ "updated": "2026-12-19T01:22:26Z",
+ "withdrawn": false
+}

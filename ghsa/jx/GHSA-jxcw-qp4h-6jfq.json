@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-57146",
+ "first_seen": "2026-12-19T01:25:10Z",
+ "id": "GHSA-jxcw-qp4h-6jfq",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "praisonai",
+   "patched": "4.6.61",
+   "range": ">= 4.5.115, < 4.6.61"
+  }
+ ],
+ "published": "2026-06-18T14:27:00Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-19T01:24:02Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "8268036e97e35aa1b7a3932806c99a89d9dcbb99328a013475ab94601523ff2e",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "PraisonAI A2U incomplete authentication fix leaves current serve command unauthenticated by default",
+ "type": "ghsa",
+ "updated": "2026-12-19T00:50:29Z",
+ "withdrawn": false
+}

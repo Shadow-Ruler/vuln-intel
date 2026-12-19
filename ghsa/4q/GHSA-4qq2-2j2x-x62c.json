@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-57134",
+ "first_seen": "2026-12-19T01:25:10Z",
+ "id": "GHSA-4qq2-2j2x-x62c",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "praisonai",
+   "patched": "1.7.2",
+   "range": ">= 1.5.1, <= 1.7.1"
+  }
+ ],
+ "published": "2026-06-18T14:25:17Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-19T01:24:02Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "8268036e97e35aa1b7a3932806c99a89d9dcbb99328a013475ab94601523ff2e",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "npm PraisonAI MCPSecurity Basic/OAuth authentication policies accept invalid credentials without validation",
+ "type": "ghsa",
+ "updated": "2026-12-19T01:02:54Z",
+ "withdrawn": false
+}

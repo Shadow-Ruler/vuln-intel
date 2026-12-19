@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-56839",
+ "first_seen": "2026-12-19T01:25:10Z",
+ "id": "GHSA-gcq3-mfvh-3x25",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "praisonai",
+   "patched": "4.6.59",
+   "range": "<= 4.6.57"
+  }
+ ],
+ "published": "2026-06-18T13:59:26Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-19T01:24:02Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "8268036e97e35aa1b7a3932806c99a89d9dcbb99328a013475ab94601523ff2e",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "PraisonAI Code agent tools fail open without a workspace boundary",
+ "type": "ghsa",
+ "updated": "2026-12-19T01:06:55Z",
+ "withdrawn": false
+}
