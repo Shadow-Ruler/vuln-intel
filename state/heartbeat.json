@@ -114,9 +114,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 60,
-   "last_attempt": "2026-12-19T17:43:35Z",
+   "last_attempt": "2026-12-19T18:40:21Z",
    "last_change": "2026-12-19T16:46:52Z",
-   "last_ok": "2026-12-19T17:43:35Z",
+   "last_ok": "2026-12-19T18:40:21Z",
    "role": "vendor",
    "status": "unchanged"
   },
@@ -451,5 +451,5 @@
    "status": "ok"
   }
  },
- "updated": "2026-12-19T18:37:50Z"
+ "updated": "2026-12-19T18:40:53Z"
 }
