@@ -176,7 +176,7 @@
 "rules/windows/process_creation/proc_creation_win_pua_nps.yml":["pua","PUA - NPS Tunneling Tool Execution"],
 "rules/windows/process_creation/proc_creation_win_pua_nsudo.yml":["pua","PUA - NSudo Execution"],
 "rules/windows/process_creation/proc_creation_win_pua_pingcastle.yml":["pua","PUA - PingCastle Execution"],
-"rules/windows/process_creation/proc_creation_win_pua_pingcastle_script_parent.yml":["pua","PUA - PingCastle Execution From Potentially Suspicious Parent"],
+"rules/windows/process_creation/proc_creation_win_pua_pingcastle_script_parent.yml":["pua","PUA - PingCastle Execution From Suspicious Parent"],
 "rules/windows/process_creation/proc_creation_win_pua_process_hacker.yml":["pua","PUA - Process Hacker Execution"],
 "rules/windows/process_creation/proc_creation_win_pua_radmin.yml":["pua","PUA - Radmin Viewer Utility Execution"],
 "rules/windows/process_creation/proc_creation_win_pua_rcedit_execution.yml":["pua","PUA - Potential PE Metadata Tamper Using Rcedit"],
