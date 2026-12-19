@@ -11,8 +11,8 @@
   "sha256": "5cdba8c207a43a6992c9d28abac01128722cccd00f2874a72e2ac4975dafaef1"
  },
  "bleepingcomputer": {
-  "etag": "51649ac2dcae7ef39efc935edeef6b81",
-  "sha256": "34fa4940c944fba05d92afddde0db564fccd64b8bd76b486893c2ccee1423c2e"
+  "etag": "5ed3c40d3eff6bbaaa2d1673ff2fc85a",
+  "sha256": "aba9387e33ea5f063d735e917728e167944f55239397b4198ab731e7e9ffc91f"
  },
  "cert-fr": {
   "etag": "\"527172a76152fc96634f9687d29d78fd\"",
@@ -38,8 +38,8 @@
   "sha256": "8fb04e99be36e17c6baf838e63fadba06f7d14ee87abb784001811447c1aba54"
  },
  "debian-lts": {
-  "etag": "\"3f3c-662fe4339aa2d-gzip\"",
-  "sha256": "433e2f3d2c61e49c39172733e1532d3250a7a82525c032dbf285a5e9ed656a8c"
+  "etag": "\"3f3e-663019cfb2eff-gzip\"",
+  "sha256": "d9ebaa3208493ed27632cf527956df9ede55fba18a25aeb9879d2f97f8aa956b"
  },
  "epss": {
   "etag": "\"e9ed14eeb27d7461d859ad7c33511730\"",
@@ -12063,13 +12063,13 @@
   "sha256": "8268036e97e35aa1b7a3932806c99a89d9dcbb99328a013475ab94601523ff2e"
  },
  "hn-cve": {
-  "sha256": "d001746babc71b67fd28bee07ef7527e9c0e76e84af2961bdccfc7efa3f2c46f"
+  "sha256": "b799f6ea126716e3b0492c937b7c503379116999f4a2aa555b9ab12968d19625"
  },
  "hn-rce": {
-  "sha256": "118d976ff4ac30f7ca7251f309a4d89da951ba15f974a360274dd18fc81bc97b"
+  "sha256": "b0a2cf29e8d72669880f7da33ee5c58ac304a8cac7310ca452ea127af0c6d313"
  },
  "hn-vuln": {
-  "sha256": "bd1a85e220370765ffe877f96016327aec1fcc809fa02ec9d6e80aa3d6109e80"
+  "sha256": "a26f93976bc602b1d714de968ccb157668db3a16dfd7b963ca41ec94e255e249"
  },
  "kev": {
   "etag": "W/\"270f7944613d56542e3d2e21f09951288088fc9c29b6fb3037a6602c530ecd65\"",
