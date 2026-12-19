@@ -214,9 +214,9 @@
    "consecutive_errors": 0,
    "detail": "19 of 19 searches answered",
    "every_minutes": 360,
-   "last_attempt": "2026-12-19T16:18:28Z",
-   "last_change": "2026-12-19T16:18:28Z",
-   "last_ok": "2026-12-19T16:18:28Z",
+   "last_attempt": "2026-12-19T22:21:38Z",
+   "last_change": "2026-12-19T22:21:38Z",
+   "last_ok": "2026-12-19T22:21:38Z",
    "role": "tooling",
    "status": "ok"
   },
@@ -314,9 +314,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 360,
-   "last_attempt": "2026-12-19T16:18:28Z",
+   "last_attempt": "2026-12-19T22:21:38Z",
    "last_change": "2026-12-18T16:09:21Z",
-   "last_ok": "2026-12-19T16:18:28Z",
+   "last_ok": "2026-12-19T22:21:38Z",
    "role": "coverage",
    "status": "unchanged"
   },
@@ -451,5 +451,5 @@
    "status": "ok"
   }
  },
- "updated": "2026-12-19T22:14:07Z"
+ "updated": "2026-12-19T22:23:08Z"
 }
