@@ -13,15 +13,15 @@
  "published": "2026-12-09T22:53:03Z",
  "severity": "high",
  "src": {
-  "fetched_at": "2026-12-11T00:11:54Z",
+  "fetched_at": "2026-12-20T07:41:03Z",
   "origin": "ghsa",
   "role": "ecosystem",
-  "sha256": "f737092f73fd7e542e6247bce33f427fd46c960d9607a0ed1120d15620f9ec92",
+  "sha256": "72ac01e85f3e6db9dc881f3d3dc3eb4e8475713ee7be772767262601a7d081eb",
   "source": "ghsa",
   "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
  },
  "summary": "Ray Data read_numpy deserialization of untrusted data via hardcoded allow_pickle=True",
  "type": "ghsa",
- "updated": "2026-12-09T22:53:05Z",
+ "updated": "2026-12-20T07:22:24Z",
  "withdrawn": false
 }

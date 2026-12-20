@@ -4,15 +4,15 @@
   "sha256": "e755dd7e69001bc3df793830fca1d1f252b927d312b01a49847701e4af92222b"
  },
  "amazon-linux": {
-  "etag": "\"94e3c808f6babd35cc31ac7fd117906a\"",
-  "sha256": "a6989de6df2d70199281a436c896d0054549324037f37ca5a90ff0fe7828245a"
+  "etag": "\"6058bb152f1515299966c0513dd0454a\"",
+  "sha256": "d088c524580ed40075a4230608b1d241c4a5c302da34ca3417120dcf6bb18891"
  },
  "archlinux": {
-  "sha256": "a5eb474f9ae289e258d0643cfd3ca51f7795691d0421fb717923fa75953c5244"
+  "sha256": "c3e0ebc0c182514242f7e6bb44fb148fd40fee0d7fcd7e553307bfa7e8a36d00"
  },
  "bleepingcomputer": {
-  "etag": "4046a68bc8114d8e366334097389d22a",
-  "sha256": "7738b72f38250a58101f24cc57974dd7fbfcf6e6ffe4c69090cf8348d7b52380"
+  "etag": "8311be727f965efafa37adda92e226a1",
+  "sha256": "193e3b4a71847dabb24322a2d4ce2aa7a0c177e716b3b5e08a13fd909126cfe4"
  },
  "cert-fr": {
   "etag": "\"527172a76152fc96634f9687d29d78fd\"",
@@ -31,7 +31,7 @@
   "sha256": "85ef994e9e929b1e4e63bee634171af2969975d64c89492aba14fb376e0f5ee7"
  },
  "cvelist": {
-  "fetch_time": "2026-12-20T06:31:21Z"
+  "fetch_time": "2026-12-20T07:34:50Z"
  },
  "debian": {
   "etag": "\"3ffc-662fe43398aed;662ff1251e156",
@@ -11543,8 +11543,8 @@
   }
  },
  "fortinet": {
-  "etag": "\"6b277cfc-c46d\"",
-  "sha256": "bdecd149373d688a9a9da63eb080da06460d21af104ad7bcf906ad645f892e96"
+  "etag": "\"6b278402-c46d\"",
+  "sha256": "ccd1763334f82cc7566f703653f40cad0e3fcec6e104ef0780ef976ea9ed1af6"
  },
  "gh-advisory": {
   "fetched": {
@@ -12078,25 +12078,25 @@
   "from": "2026-12-19T00:00:00Z"
  },
  "ghsa": {
-  "etag": "W/\"9da392cee7a3226d431191637dd359e79f734884bef72bb597341bb0caa531f6\"",
-  "sha256": "c2b1e6784213fb9902f0e739c6526ee5edfdf0cd4dc9a2f558b3b9b067b44cc3"
+  "etag": "W/\"9218c8bced66b37075c36c98774d42ab619ca845f88a16622414c29d8dc4aea6\"",
+  "sha256": "72ac01e85f3e6db9dc881f3d3dc3eb4e8475713ee7be772767262601a7d081eb"
  },
  "hn-cve": {
-  "sha256": "80d5c1516f1122d53288e75c6364e0ef11cd2df03b08defb0c5bfbc1caa06999"
+  "sha256": "5231fee66e85e899c3c8491a27b5bdb9d478ae3fb37b5c81c8f8ccf44432a694"
  },
  "hn-rce": {
-  "sha256": "12099aab6ae289ed4e788e8cae238bd359f89b6ba0e3bdf29132456eb34bb7ed"
+  "sha256": "9117cfefc4fac7e240790a2d91457c19b4fa2e03139686bc040cf4bfba1eac4e"
  },
  "hn-vuln": {
-  "sha256": "669b73b39b16d29dccbc5bc9b13f3ba0e642ec316aaa5e366f0d2f461ecde1ea"
+  "sha256": "1eed7859a374849204dd9b5a24be2eb6f0d93d614964e7279696303a677c21cb"
  },
  "kev": {
   "etag": "W/\"270f7944613d56542e3d2e21f09951288088fc9c29b6fb3037a6602c530ecd65\"",
   "sha256": "995789d1d2691cf7b98643f2a1bf927ad3aeb4bc507d8ffbdd6b7907c1268bd1"
  },
  "kubernetes": {
-  "etag": "W/\"6e5e20607d79093e738301e0c2fb488f-ssl\"",
-  "sha256": "fb4a45b1f635352e6ac050b8ea36a49313e7c911784550de2281d2dab0d4a10c"
+  "etag": "W/\"e297bfa33e2da2035e5f1950dd27891c-ssl\"",
+  "sha256": "91cac5ed3284d1629ee985ecf66f95a027758b729962c42f90ac3a8f89b872a2"
  },
  "metasploit": {
   "etag": "W/\"5daf83e1c66567deee72bd8151b3b37fd7073ec43e2c123dd2016e5b92c169d8\"",
@@ -12119,8 +12119,8 @@
   "sha256": "a432cc7b4508c4291249c218a8e8ddbd6bc6639d6b19cd5cc644e393bd8332fd"
  },
  "paloalto": {
-  "etag": "W/\"2161-LAVUI1GmXsamn5vbEJ4c0YJzwjM\"",
-  "sha256": "6ceae0ebc693315180b89c80ae189974ba771f284e9b04c29cdb7085a395e408"
+  "etag": "W/\"2118-InesbyekpK1KjnbIb8RjC91N74w\"",
+  "sha256": "45e04765f9d31c83382ab090a5368e29a559e1c71efac48f2ef4240837b4a8e4"
  },
  "php": {
   "etag": "W/\"174f44-662d5ee2a38b4\"",
@@ -12145,7 +12145,7 @@
   "sha256": "242341dc497b90e19ad96628ef088f1debb62a982343157f3f4164aaf8c44deb"
  },
  "ubuntu": {
-  "sha256": "7a6821e3b584139db0ef13be9d72f7235304531dde04f8fc5ee224940f29438c"
+  "sha256": "919b12ac7362219d31f332ce0de999279d63e556164e56c681d2636be9e6bef0"
  },
  "unit42": {
   "etag": "\"f436c0d1ada313c7be08cd7659a10caf-gzip\"",
@@ -12159,6 +12159,6 @@
   "sha256": "d1450a83223db05cec6f5cf37b994b237cb867e59ab9f7359c5f2b7bd2e1c989"
  },
  "zdi": {
-  "sha256": "0dbd5a110faaf993dff8d4862cfe5233df777f63671904717473581925ffae6c"
+  "sha256": "0f8d93f59cf25d2212ec0aff27814fa06ce49a529dabfdf6230d0cc376f3fd27"
  }
 }
