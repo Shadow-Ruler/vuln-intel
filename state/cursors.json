@@ -4,15 +4,15 @@
   "sha256": "e755dd7e69001bc3df793830fca1d1f252b927d312b01a49847701e4af92222b"
  },
  "amazon-linux": {
-  "etag": "\"3d0c0dd0426a68fc290f3d03b6ca0aad\"",
-  "sha256": "9e4fc5518d75f81f064297d70619f5ea17428da5e954c0578d2ec88e19aca7ee"
+  "etag": "\"b386c68ba429ac0eb18945411b4e27d3\"",
+  "sha256": "37616935042842ce013ac06f563662cbc4c7dfae425a601872a6e7fa7fb8f867"
  },
  "archlinux": {
-  "sha256": "93cde79c0f5dd4ad356c125c30ba0663bfd3263a90498d2b52b959f59ec545ca"
+  "sha256": "ab1893dff99863913938e95964a8a1f34ee704ac5272536a94f79a1b3cc56921"
  },
  "bleepingcomputer": {
-  "etag": "e869b5fc409f4f12ec37ac84cd4cf0c7",
-  "sha256": "505a8a9968fe5a13252986ff9358801eb88df8ca847c3ad29d6f26e3aeef2c88"
+  "etag": "53ec150dd809323dfda2856e6b6b1529",
+  "sha256": "de4870d1660679edf6981d2cb5d0a3ed2046fcba3c24124034a56642bf876b8f"
  },
  "cert-fr": {
   "etag": "\"527172a76152fc96634f9687d29d78fd\"",
@@ -31,7 +31,7 @@
   "sha256": "85ef994e9e929b1e4e63bee634171af2969975d64c89492aba14fb376e0f5ee7"
  },
  "cvelist": {
-  "fetch_time": "2026-12-20T21:46:31Z"
+  "fetch_time": "2026-12-20T22:46:13Z"
  },
  "debian": {
   "etag": "\"3fff-6630f05ae0764;6630f4fa4df02",
@@ -11543,8 +11543,8 @@
   }
  },
  "fortinet": {
-  "etag": "\"6b28536f-c46d\"",
-  "sha256": "501cd87544888bcff036a5fa594d10ecd984688015dde7781da72d1d29075e6b"
+  "etag": "\"6b285a76-c46d\"",
+  "sha256": "863424050c907b32225462e390eeed21c934f897d969ac00e7e0938cf8b8d4d9"
  },
  "gh-advisory": {
   "fetched": {
@@ -12082,13 +12082,13 @@
   "sha256": "33acf58747d1c0e8f5e69a8ab824379465470410587087629f3bbe2af7fcec92"
  },
  "hn-cve": {
-  "sha256": "8c5352231deee423bc5a725efb57d80a664101b3e06ceaed068b6fe974aa360d"
+  "sha256": "12148e9a7ceb4a4f3caea72af808b9d7dc23dace5ce438149ee128148b78d79e"
  },
  "hn-rce": {
-  "sha256": "901d4f871bbdaedee866bd6cd8f7870e0dfc8f5369232b2e9e5f30c041287391"
+  "sha256": "58839221e42939bf34b2d4c71cd644de003cd9070dd8ebef297cb802e62c7ea0"
  },
  "hn-vuln": {
-  "sha256": "6d919a480b3c4cc183479d4d2d4e17295431228946ffcd6fcaa874670279d738"
+  "sha256": "1398400e089d85ef5e259fb70759b9eb7929c42d4f4518f6802d0710a4b39441"
  },
  "kev": {
   "etag": "W/\"270f7944613d56542e3d2e21f09951288088fc9c29b6fb3037a6602c530ecd65\"",
@@ -12115,19 +12115,19 @@
   "sha256": "693732dc5505e3b803f3725550cf4461601f00c911798e7b55dae06f8a813fcf"
  },
  "oss-security": {
-  "etag": "\"3ec7-6630ea5006754\"",
-  "sha256": "1310163a160e7694f1a71f2fb13cac8254810f92b9b70357c54d1fdd36ccc3ba"
+  "etag": "\"3eed-663187e375981\"",
+  "sha256": "91797ef6afc6d8a8c130beb1c2b9ef458bb1f9179cb469098d770a09b99d7414"
  },
  "paloalto": {
-  "etag": "W/\"2150-ZjOwlRjReqI0tc4m8Plpoi/HwTE\"",
-  "sha256": "76e48ea0f61255b37546fbd738e5224c39273e70d4958ea011ba0cba04e16dfe"
+  "etag": "W/\"2161-LAVUI1GmXsamn5vbEJ4c0YJzwjM\"",
+  "sha256": "6ceae0ebc693315180b89c80ae189974ba771f284e9b04c29cdb7085a395e408"
  },
  "php": {
   "etag": "W/\"174f44-662d5ee2a38b4\"",
   "sha256": "d995744202ac01333d32a09e20b16267a6233a68b4e2b77da023ede19fb2c44f"
  },
  "rapid7": {
-  "sha256": "0ebe27fcb1799c7544c59561553d758e6aa75313b251a55a733a4af912361359"
+  "sha256": "a4091b8816c82582e000f996d25493e376897e4fce6a1c64a7d47ccfea947e38"
  },
  "redhat": {
   "etag": "W/\"9f8246427e82f2cce4e07540dc7e4ad7\"",
@@ -12145,7 +12145,7 @@
   "sha256": "a954530f414d165f52ef6959172dbc466ed10832b0e2a9ba2fea25e3476041a2"
  },
  "ubuntu": {
-  "sha256": "3df394715fd87ef98b9300bbf8838a465cd8e6254d4eff5f3f9258b7a0c7488e"
+  "sha256": "4fb0b2e6cfa9d2341b6a5e1a13874ab035662970fc7e59d712eaa2df94b94dda"
  },
  "unit42": {
   "etag": "\"f436c0d1ada313c7be08cd7659a10caf-gzip\"",
@@ -12156,9 +12156,9 @@
   "sha256": "7a57dace4a6a59db8b70adc954b92eaeb5527505517833a871a89242dd6e319a"
  },
  "wiz": {
-  "sha256": "1dadd601b9a561637a30525d0a3ebe14f5e4e498022ed4bb781f25619bae6bbd"
+  "sha256": "6127cffa94a7aa82e32e2e2a0405ce11a186cdcd5e895fe2ef02fa8a5d11ae0d"
  },
  "zdi": {
-  "sha256": "0fd5037c7bfec17efd5cdfc896a131a7aa49b37eb4ebc1b2aeac106a675cb03d"
+  "sha256": "c4138aca90cf0055d5a77ae157632fd447ddbd9637b87c2ebc004c93fc89fe8f"
  }
 }
