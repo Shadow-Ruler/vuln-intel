@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-21T21:49:47Z",
+ "id": "GHSA-mgwr-4754-f2x8",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "probe-image-size",
+   "patched": "",
+   "range": "< 7.5.0"
+  }
+ ],
+ "published": "2026-11-21T00:31:25Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-21T21:48:56Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "bf7c141ce6e6af4a130190d566b6681111165ca5cab16b1ace9405210f1fe2dc",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Duplicate Advisory: probe-image-size EXIF sub-IFD fan-out blocks the event loop (9.6 KB JPEG, 23 s)",
+ "type": "ghsa",
+ "updated": "2026-12-21T21:31:50Z",
+ "withdrawn": true
+}
