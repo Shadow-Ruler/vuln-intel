@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-92786",
+ "first_seen": "2026-12-21T22:46:36Z",
+ "id": "GHSA-fhjh-xqqj-cjf5",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "lightgbm",
+   "patched": "",
+   "range": "<= 4.7.0"
+  }
+ ],
+ "published": "2026-09-16T21:32:55Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-21T22:45:43Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "9cf8d4cf01fc6a6540b724ffd7b74b4324a37c5320ed94fb837831bf38fa0136",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "LightGBM crafted text models can cause out-of-bounds writes during SHAP prediction",
+ "type": "ghsa",
+ "updated": "2026-12-21T22:33:45Z",
+ "withdrawn": false
+}

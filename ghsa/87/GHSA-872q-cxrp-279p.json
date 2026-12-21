@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-15062",
+ "first_seen": "2026-12-21T22:46:36Z",
+ "id": "GHSA-872q-cxrp-279p",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "snowflake-snowpark-python",
+   "patched": "1.53.0",
+   "range": "< 1.53.0"
+  }
+ ],
+ "published": "2026-07-08T15:32:02Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-21T22:45:43Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "9cf8d4cf01fc6a6540b724ffd7b74b4324a37c5320ed94fb837831bf38fa0136",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Snowflake Snowpark Python SDK SQL injection through unescaped identifiers and path locations",
+ "type": "ghsa",
+ "updated": "2026-12-21T22:32:19Z",
+ "withdrawn": false
+}

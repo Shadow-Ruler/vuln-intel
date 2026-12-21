@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-137058",
+ "first_seen": "2026-12-21T22:46:36Z",
+ "id": "GHSA-r9w7-75q6-r884",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "cron-parser",
+   "patched": "5.10.1",
+   "range": "<= 5.10.0"
+  }
+ ],
+ "published": "2026-12-21T22:41:27Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-21T22:45:43Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "9cf8d4cf01fc6a6540b724ffd7b74b4324a37c5320ed94fb837831bf38fa0136",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "cron-parser: Unbounded cron field expansion causes heap exhaustion (DoS) in `CronExpressionParser.parse()`",
+ "type": "ghsa",
+ "updated": "2026-12-21T22:41:30Z",
+ "withdrawn": false
+}
