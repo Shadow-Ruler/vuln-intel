@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-59182",
+ "first_seen": "2026-12-21T15:11:55Z",
+ "id": "GHSA-22pj-m7g6-rh43",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/shellhub-io/shellhub",
+   "patched": "0.26.0-rc.1",
+   "range": "< 0.26.0-rc.1"
+  }
+ ],
+ "published": "2026-12-21T15:02:00Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-21T15:11:05Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "cf2fd2bae297073f897ea303948734eb44c41968d10018e90cd651a86d642d38",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "ShellHub passes untrusted environment variables into SSH sessions",
+ "type": "ghsa",
+ "updated": "2026-12-21T15:02:02Z",
+ "withdrawn": false
+}
