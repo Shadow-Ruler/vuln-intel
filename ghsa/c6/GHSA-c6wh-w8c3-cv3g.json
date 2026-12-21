@@ -7,21 +7,21 @@
    "ecosystem": "npm",
    "name": "glob",
    "patched": "14.0.6",
-   "range": "<= 14.0.5"
+   "range": ">= 14.0.0, < 14.0.6"
   }
  ],
  "published": "2026-12-04T21:47:55Z",
  "severity": "medium",
  "src": {
-  "fetched_at": "2026-12-08T18:02:24Z",
+  "fetched_at": "2026-12-21T17:04:53Z",
   "origin": "ghsa",
   "role": "ecosystem",
-  "sha256": "0c7b9c771f6d21b95bd14fcec65ead192a6dc1a1802d921e1f07bcb43fa28525",
+  "sha256": "50663a762e2fdc15fc7eaf4756f9c02132c71908b229d0c290d76e267f828932",
   "source": "ghsa",
   "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
  },
  "summary": "Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces",
  "type": "ghsa",
- "updated": "2026-12-04T21:47:58Z",
+ "updated": "2026-12-21T16:27:01Z",
  "withdrawn": false
 }

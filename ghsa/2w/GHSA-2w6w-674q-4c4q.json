@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-33937",
+ "first_seen": "2026-12-21T17:05:46Z",
+ "id": "GHSA-2w6w-674q-4c4q",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "handlebars",
+   "patched": "4.7.9",
+   "range": ">= 3.0.0, <= 4.7.8"
+  }
+ ],
+ "published": "2026-03-27T18:19:58Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-21T17:04:53Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "50663a762e2fdc15fc7eaf4756f9c02132c71908b229d0c290d76e267f828932",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Handlebars.js has JavaScript Injection via AST Type Confusion",
+ "type": "ghsa",
+ "updated": "2026-12-21T16:42:07Z",
+ "withdrawn": false
+}
