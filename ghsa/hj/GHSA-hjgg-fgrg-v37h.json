@@ -1,0 +1,93 @@
+{
+ "cve": "CVE-2026-118028",
+ "first_seen": "2026-12-21T19:56:12Z",
+ "id": "GHSA-hjgg-fgrg-v37h",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.tomcat:tomcat-catalina",
+   "patched": "11.0.29",
+   "range": ">= 11.0.0-M18, < 11.0.29"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.tomcat:tomcat-catalina",
+   "patched": "10.1.62",
+   "range": ">= 10.1.20, < 10.1.62"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.tomcat:tomcat-catalina",
+   "patched": "9.0.124",
+   "range": ">= 9.0.87, < 9.0.124"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.tomcat:tomcat-catalina",
+   "patched": "",
+   "range": "= 8.5.100"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.tomcat:tomcat",
+   "patched": "11.0.29",
+   "range": ">= 11.0.0-M18, < 11.0.29"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.tomcat:tomcat",
+   "patched": "10.1.62",
+   "range": ">= 10.1.20, < 10.1.62"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.tomcat:tomcat",
+   "patched": "9.0.124",
+   "range": ">= 9.0.87, < 9.0.124"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.tomcat:tomcat",
+   "patched": "",
+   "range": "= 8.5.100"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.tomcat.embed:tomcat-embed-core",
+   "patched": "11.0.29",
+   "range": ">= 11.0.0-M18, < 11.0.29"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.tomcat.embed:tomcat-embed-core",
+   "patched": "10.1.62",
+   "range": ">= 10.1.20, < 10.1.62"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.tomcat.embed:tomcat-embed-core",
+   "patched": "9.0.124",
+   "range": ">= 9.0.87, < 9.0.124"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.tomcat.embed:tomcat-embed-core",
+   "patched": "",
+   "range": "= 8.5.100"
+  }
+ ],
+ "published": "2026-11-20T00:31:32Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-21T19:55:21Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "4d75cc7df8093b65dcd5714dc32d175c16f3dd8982f7d19e3b847d3d070ac5a6",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Apache Tomcat - RewriteValve [F]/[G]/[R] rule matches do not stop processing",
+ "type": "ghsa",
+ "updated": "2026-12-21T19:31:39Z",
+ "withdrawn": false
+}

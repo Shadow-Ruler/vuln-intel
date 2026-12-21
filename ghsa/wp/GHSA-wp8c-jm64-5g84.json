@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-133245",
+ "first_seen": "2026-12-21T19:56:12Z",
+ "id": "GHSA-wp8c-jm64-5g84",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "parse5",
+   "patched": "8.1.1",
+   "range": ">= 7.0.0, < 8.1.1"
+  }
+ ],
+ "published": "2026-11-19T18:31:57Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-21T19:55:21Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "4d75cc7df8093b65dcd5714dc32d175c16f3dd8982f7d19e3b847d3d070ac5a6",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "parse5: denial of service through incorrect low-surrogate pairing",
+ "type": "ghsa",
+ "updated": "2026-12-21T19:30:52Z",
+ "withdrawn": false
+}

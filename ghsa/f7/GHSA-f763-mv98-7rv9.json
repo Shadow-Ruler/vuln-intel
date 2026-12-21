@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-139877",
+ "first_seen": "2026-12-21T19:56:12Z",
+ "id": "GHSA-f763-mv98-7rv9",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "mysql2",
+   "patched": "3.25.0",
+   "range": "<= 3.24.6"
+  }
+ ],
+ "published": "2026-12-21T19:32:13Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-21T19:55:21Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "4d75cc7df8093b65dcd5714dc32d175c16f3dd8982f7d19e3b847d3d070ac5a6",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "mysql2: SQL injection under the server's NO_BACKSLASH_ESCAPES SQL mode",
+ "type": "ghsa",
+ "updated": "2026-12-21T19:32:16Z",
+ "withdrawn": false
+}
