@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-21T23:43:26Z",
+ "id": "GHSA-jhx3-h4jg-xvj3",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "numcodecs",
+   "patched": "",
+   "range": ">= 0.1.0, < 0.15.2"
+  }
+ ],
+ "published": "2026-12-10T03:31:14Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-21T23:42:27Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "c10fd476c1b3c0535c16cd0e044fb8cdf5f5f3afe59cfd351373b4e25e81a560",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Duplicate Advisory: numcodecs: Arbitrary code execution when decoding data with the Pickle codec",
+ "type": "ghsa",
+ "updated": "2026-12-21T22:56:59Z",
+ "withdrawn": true
+}

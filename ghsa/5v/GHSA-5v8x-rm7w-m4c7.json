@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-134166",
+ "first_seen": "2026-12-21T23:43:26Z",
+ "id": "GHSA-5v8x-rm7w-m4c7",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "probe-image-size",
+   "patched": "7.5.0",
+   "range": "<= 7.4.0"
+  }
+ ],
+ "published": "2026-12-21T22:55:17Z",
+ "severity": "low",
+ "src": {
+  "fetched_at": "2026-12-21T23:42:27Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "c10fd476c1b3c0535c16cd0e044fb8cdf5f5f3afe59cfd351373b4e25e81a560",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "probe-image-size WebP stream parser buffers an attacker-declared EXIF chunk without limit",
+ "type": "ghsa",
+ "updated": "2026-12-21T22:55:21Z",
+ "withdrawn": false
+}

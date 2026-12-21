@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-134165",
+ "first_seen": "2026-12-21T23:43:26Z",
+ "id": "GHSA-7pqp-3q23-mwr8",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "probe-image-size",
+   "patched": "7.5.0",
+   "range": "<= 7.4.0"
+  }
+ ],
+ "published": "2026-12-21T22:55:04Z",
+ "severity": "low",
+ "src": {
+  "fetched_at": "2026-12-21T23:42:27Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "c10fd476c1b3c0535c16cd0e044fb8cdf5f5f3afe59cfd351373b4e25e81a560",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "probe-image-size AVIF stream parser buffers an attacker-declared ftyp box without limit",
+ "type": "ghsa",
+ "updated": "2026-12-21T22:55:07Z",
+ "withdrawn": false
+}

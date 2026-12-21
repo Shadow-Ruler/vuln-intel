@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-145573",
+ "first_seen": "2026-12-21T23:43:26Z",
+ "id": "GHSA-8g3h-c45c-7pg3",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "ultrajson",
+   "patched": "6.0.0",
+   "range": ">= 4.2.0, < 6.0.0"
+  }
+ ],
+ "published": "2026-12-21T22:56:07Z",
+ "severity": "low",
+ "src": {
+  "fetched_at": "2026-12-21T23:42:27Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "c10fd476c1b3c0535c16cd0e044fb8cdf5f5f3afe59cfd351373b4e25e81a560",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "ultrajson leaks objects returned by a recursive `default` handler",
+ "type": "ghsa",
+ "updated": "2026-12-21T22:56:58Z",
+ "withdrawn": false
+}
