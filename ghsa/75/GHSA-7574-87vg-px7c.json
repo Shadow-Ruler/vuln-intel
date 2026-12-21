@@ -12,12 +12,6 @@
   {
    "ecosystem": "maven",
    "name": "com.vaadin:vaadin",
-   "patched": "24.9.22",
-   "range": ">= 24.0.0, < 24.9.22"
-  },
-  {
-   "ecosystem": "maven",
-   "name": "com.vaadin:vaadin",
    "patched": "24.10.10",
    "range": ">= 24.10.0, < 24.10.10"
   },
@@ -42,12 +36,6 @@
   {
    "ecosystem": "maven",
    "name": "com.vaadin:vaadin-spreadsheet-flow",
-   "patched": "24.9.22",
-   "range": ">= 24.0.0, < 24.9.22"
-  },
-  {
-   "ecosystem": "maven",
-   "name": "com.vaadin:vaadin-spreadsheet-flow",
    "patched": "24.10.10",
    "range": ">= 24.10.0, < 24.10.10"
   },
@@ -62,20 +50,56 @@
    "name": "com.vaadin:vaadin-spreadsheet-flow",
    "patched": "25.2.7",
    "range": ">= 25.2.0, < 25.2.7"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "24.4.24",
+   "range": ">= 24.0.0, < 24.4.24"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-spreadsheet-flow",
+   "patched": "24.4.24",
+   "range": ">= 24.0.0, < 24.4.24"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "24.7.15",
+   "range": ">= 24.5.0, < 24.7.15"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "24.9.22",
+   "range": ">= 24.8.0, < 24.9.22"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-spreadsheet-flow",
+   "patched": "24.7.15",
+   "range": ">= 24.5.0, < 24.7.15"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-spreadsheet-flow",
+   "patched": "24.9.22",
+   "range": ">= 24.8.0, < 24.9.22"
   }
  ],
  "published": "2026-12-18T20:51:46Z",
  "severity": "medium",
  "src": {
-  "fetched_at": "2026-12-21T15:11:05Z",
+  "fetched_at": "2026-12-21T16:07:58Z",
   "origin": "ghsa",
   "role": "ecosystem",
-  "sha256": "cf2fd2bae297073f897ea303948734eb44c41968d10018e90cd651a86d642d38",
+  "sha256": "608cd9bf36fe9355c38a3e9d6ba4e4968bbdf974ec0676130451ee18808a6d66",
   "source": "ghsa",
   "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
  },
  "summary": "Vaadin Spreadsheet allows unauthorized cell comment modification on protected sheets",
  "type": "ghsa",
- "updated": "2026-12-18T20:51:52Z",
+ "updated": "2026-12-21T15:40:08Z",
  "withdrawn": false
 }
