@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-22T18:41:00Z",
+ "id": "GHSA-fvj4-9rvp-wvfc",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "svglib",
+   "patched": "",
+   "range": "< 2.5.0"
+  }
+ ],
+ "published": "2026-11-27T18:30:31Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-22T18:40:08Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "0c430ba300eecc56cbab766a7a2207048502aaa7ed9d12e92ab8f237bb85205c",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Duplicate Advisory: svglib allows unbounded recursive fragment expansion through internal <image> references",
+ "type": "ghsa",
+ "updated": "2026-12-22T18:37:32Z",
+ "withdrawn": true
+}

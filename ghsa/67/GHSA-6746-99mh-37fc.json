@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-139876",
+ "first_seen": "2026-12-22T18:41:00Z",
+ "id": "GHSA-6746-99mh-37fc",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "axios",
+   "patched": "1.21.0",
+   "range": ">= 1.7.6, < 1.21.0"
+  }
+ ],
+ "published": "2026-12-22T18:38:17Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-22T18:40:08Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "0c430ba300eecc56cbab766a7a2207048502aaa7ed9d12e92ab8f237bb85205c",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup",
+ "type": "ghsa",
+ "updated": "2026-12-22T18:38:21Z",
+ "withdrawn": false
+}

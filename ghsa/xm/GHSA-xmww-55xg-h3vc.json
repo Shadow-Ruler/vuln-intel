@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-112307",
+ "first_seen": "2026-12-22T18:41:00Z",
+ "id": "GHSA-xmww-55xg-h3vc",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "sqlparse",
+   "patched": "0.6.1",
+   "range": "<= 0.6.0"
+  }
+ ],
+ "published": "2026-12-22T18:37:19Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-22T18:40:08Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "0c430ba300eecc56cbab766a7a2207048502aaa7ed9d12e92ab8f237bb85205c",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "sqlparse: Generated PHP snippets allow code injection through unescaped `$` interpolation",
+ "type": "ghsa",
+ "updated": "2026-12-22T18:37:21Z",
+ "withdrawn": false
+}

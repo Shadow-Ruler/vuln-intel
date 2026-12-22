@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-137952",
+ "first_seen": "2026-12-22T18:41:00Z",
+ "id": "GHSA-cmj4-5g24-pp37",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "svglib",
+   "patched": "2.5.0",
+   "range": "<= 2.4.0"
+  }
+ ],
+ "published": "2026-12-22T18:37:47Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-22T18:40:08Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "0c430ba300eecc56cbab766a7a2207048502aaa7ed9d12e92ab8f237bb85205c",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "svglib: Unbounded Recursive Fragment Expansion and Exponential DoS via Internal <image href=\"#...\"> Vector References in SvgRenderer.renderNode()",
+ "type": "ghsa",
+ "updated": "2026-12-22T18:37:51Z",
+ "withdrawn": false
+}

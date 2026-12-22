@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-22T18:41:00Z",
+ "id": "GHSA-2mqq-5j76-f3c6",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "vm2",
+   "patched": "",
+   "range": "< 3.12.1"
+  }
+ ],
+ "published": "2026-09-18T15:32:18Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-22T18:40:08Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "0c430ba300eecc56cbab766a7a2207048502aaa7ed9d12e92ab8f237bb85205c",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Duplicate Advisory: vm2 sandbox escape through a nullish receiver on exposed non-strict host functions",
+ "type": "ghsa",
+ "updated": "2026-12-22T18:35:51Z",
+ "withdrawn": true
+}

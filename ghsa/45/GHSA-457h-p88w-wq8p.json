@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-22T18:41:00Z",
+ "id": "GHSA-457h-p88w-wq8p",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "sqlparse",
+   "patched": "",
+   "range": "< 0.6.1"
+  }
+ ],
+ "published": "2026-10-19T18:32:12Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-22T18:40:08Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "0c430ba300eecc56cbab766a7a2207048502aaa7ed9d12e92ab8f237bb85205c",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Duplicate Advisory: Generated PHP snippets allow code injection through unescaped $ interpolation",
+ "type": "ghsa",
+ "updated": "2026-12-22T18:37:01Z",
+ "withdrawn": true
+}

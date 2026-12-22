@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-93606",
+ "first_seen": "2026-12-22T18:41:00Z",
+ "id": "GHSA-6454-5x88-m6jw",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "vm2",
+   "patched": "3.12.1",
+   "range": "<= 3.12.0"
+  }
+ ],
+ "published": "2026-12-22T18:36:08Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-22T18:40:08Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "0c430ba300eecc56cbab766a7a2207048502aaa7ed9d12e92ab8f237bb85205c",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "vm2 host Promise species handling allows sandbox escape",
+ "type": "ghsa",
+ "updated": "2026-12-22T18:36:10Z",
+ "withdrawn": false
+}
