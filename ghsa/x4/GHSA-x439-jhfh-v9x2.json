@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-102343",
+ "first_seen": "2026-12-22T20:34:59Z",
+ "id": "GHSA-x439-jhfh-v9x2",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "chrome-devtools-axi",
+   "patched": "0.1.27",
+   "range": "<= 0.1.26"
+  }
+ ],
+ "published": "2026-12-22T19:44:50Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-22T20:34:02Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "8142067e98c64968d7672582cd5045060bf0756792c569f81ce7e34cd5027bf1",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "chrome-devtools-axi: DNS rebinding against the unauthenticated local bridge yields full control of the user's Chrome session via arbitrary CDP commands",
+ "type": "ghsa",
+ "updated": "2026-12-22T19:44:53Z",
+ "withdrawn": false
+}

@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-145156",
+ "first_seen": "2026-12-22T20:34:59Z",
+ "id": "GHSA-8g6g-w2rq-xcmc",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "sanitize-html",
+   "patched": "2.18.2",
+   "range": "< 2.18.2"
+  }
+ ],
+ "published": "2026-12-22T19:47:59Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-22T20:34:02Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "8142067e98c64968d7672582cd5045060bf0756792c569f81ce7e34cd5027bf1",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "sanitize-html: SMIL attributeName extra-colon bypass (e.g. \"xlink:href:x\") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948",
+ "type": "ghsa",
+ "updated": "2026-12-22T19:48:03Z",
+ "withdrawn": false
+}
