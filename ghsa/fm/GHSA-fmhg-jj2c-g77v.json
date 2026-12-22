@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-22T00:40:16Z",
+ "id": "GHSA-fmhg-jj2c-g77v",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "pillow",
+   "patched": "",
+   "range": "<= 13.0.0"
+  }
+ ],
+ "published": "2026-11-27T15:31:38Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-22T00:39:15Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "d4f159bf55bfe8256aa3b1801b1a3c9a8586c2af4c15e9c47afd4a90b93ac751",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Duplicate Advisory: SIGFPE in ImageMath division and modulo on a mode-I image",
+ "type": "ghsa",
+ "updated": "2026-12-22T00:25:53Z",
+ "withdrawn": true
+}

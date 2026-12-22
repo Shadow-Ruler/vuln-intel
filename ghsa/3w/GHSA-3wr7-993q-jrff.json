@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-114101",
+ "first_seen": "2026-12-22T00:40:16Z",
+ "id": "GHSA-3wr7-993q-jrff",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/corazawaf/coraza/v3",
+   "patched": "3.8.1",
+   "range": "< 3.8.1"
+  }
+ ],
+ "published": "2026-10-08T17:51:36Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-22T00:39:15Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "d4f159bf55bfe8256aa3b1801b1a3c9a8586c2af4c15e9c47afd4a90b93ac751",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Coraza: Multipart filename* (RFC 5987) charset restriction lets a decoy filename bypass FILES-based rules",
+ "type": "ghsa",
+ "updated": "2026-12-22T00:25:37Z",
+ "withdrawn": false
+}

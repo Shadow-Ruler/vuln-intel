@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-142247",
+ "first_seen": "2026-12-22T00:40:16Z",
+ "id": "GHSA-hmmp-q352-cg4j",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "koa",
+   "patched": "",
+   "range": "<= 3.3.0"
+  }
+ ],
+ "published": "2026-12-02T18:31:48Z",
+ "severity": "low",
+ "src": {
+  "fetched_at": "2026-12-22T00:39:15Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "d4f159bf55bfe8256aa3b1801b1a3c9a8586c2af4c15e9c47afd4a90b93ac751",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Koa: Host header validation bypass can poison generated URLs",
+ "type": "ghsa",
+ "updated": "2026-12-22T00:13:17Z",
+ "withdrawn": false
+}

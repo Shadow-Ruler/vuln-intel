@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-145808",
+ "first_seen": "2026-12-22T00:40:16Z",
+ "id": "GHSA-p9cj-vqc4-6qf6",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "transformers",
+   "patched": "5.25.0",
+   "range": "< 5.25.0"
+  }
+ ],
+ "published": "2026-12-06T21:30:27Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-22T00:39:15Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "d4f159bf55bfe8256aa3b1801b1a3c9a8586c2af4c15e9c47afd4a90b93ac751",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Transformers: serve model-pin bypass allows arbitrary model loading and conditional code execution",
+ "type": "ghsa",
+ "updated": "2026-12-22T00:20:59Z",
+ "withdrawn": false
+}

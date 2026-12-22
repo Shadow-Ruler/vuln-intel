@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-120506",
+ "first_seen": "2026-12-22T00:40:16Z",
+ "id": "GHSA-x24x-6cph-g679",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "orjson",
+   "patched": "",
+   "range": ">= 3.10.6, <= 3.13.0"
+  }
+ ],
+ "published": "2026-12-08T18:33:23Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-22T00:39:15Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "d4f159bf55bfe8256aa3b1801b1a3c9a8586c2af4c15e9c47afd4a90b93ac751",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "orjson: compact serializer can write past the output buffer when closing nested arrays",
+ "type": "ghsa",
+ "updated": "2026-12-22T00:23:44Z",
+ "withdrawn": false
+}

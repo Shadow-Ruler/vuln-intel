@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-24910",
+ "first_seen": "2026-12-22T00:40:16Z",
+ "id": "GHSA-xp39-vp6q-phvj",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "bun",
+   "patched": "1.3.5",
+   "range": "< 1.3.5"
+  }
+ ],
+ "published": "2026-01-28T00:31:42Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-22T00:39:15Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "d4f159bf55bfe8256aa3b1801b1a3c9a8586c2af4c15e9c47afd4a90b93ac751",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Bun: default trusted-dependency list can be spoofed by non-npm packages",
+ "type": "ghsa",
+ "updated": "2026-12-22T00:22:29Z",
+ "withdrawn": false
+}

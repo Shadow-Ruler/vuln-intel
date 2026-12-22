@@ -1,0 +1,141 @@
+{
+ "cve": "CVE-2026-149639",
+ "first_seen": "2026-12-22T00:40:16Z",
+ "id": "GHSA-q4r3-45q2-2846",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "",
+   "range": ">= 25.0.0, <= 25.0.13"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "",
+   "range": ">= 25.1.0, <= 25.1.13"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "",
+   "range": ">= 25.2.0, <= 25.2.14"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "25.3.10",
+   "range": ">= 25.3.0, < 25.3.10"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "25.4.0-rc5",
+   "range": ">= 25.4.0-alpha1, < 25.4.0-rc5"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-core",
+   "patched": "",
+   "range": ">= 25.0.0, <= 25.0.13"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-core",
+   "patched": "",
+   "range": ">= 25.1.0, <= 25.1.13"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-core",
+   "patched": "",
+   "range": ">= 25.2.0, <= 25.2.14"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-core",
+   "patched": "25.3.10",
+   "range": ">= 25.3.0, < 25.3.10"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-core",
+   "patched": "25.4.0-rc5",
+   "range": ">= 25.4.0-alpha1, < 25.4.0-rc5"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:flow-server",
+   "patched": "",
+   "range": ">= 25.0.0, <= 25.0.15"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:flow-server",
+   "patched": "",
+   "range": ">= 25.1.0, <= 25.1.19"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:flow-server",
+   "patched": "",
+   "range": ">= 25.2.0, <= 25.2.17"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:flow-server",
+   "patched": "25.3.11",
+   "range": ">= 25.3.0, < 25.3.11"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:flow-server",
+   "patched": "25.4.0-rc5",
+   "range": ">= 25.4.0-alpha1, < 25.4.0-rc5"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:flow-client",
+   "patched": "",
+   "range": ">= 25.0.0, <= 25.0.15"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:flow-client",
+   "patched": "",
+   "range": ">= 25.1.0, <= 25.1.19"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:flow-client",
+   "patched": "",
+   "range": ">= 25.2.0, <= 25.2.17"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:flow-client",
+   "patched": "25.3.11",
+   "range": ">= 25.3.0, < 25.3.11"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:flow-client",
+   "patched": "25.4.0-rc5",
+   "range": ">= 25.4.0-alpha1, < 25.4.0-rc5"
+  }
+ ],
+ "published": "2026-12-22T00:23:56Z",
+ "severity": "low",
+ "src": {
+  "fetched_at": "2026-12-22T00:39:15Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "d4f159bf55bfe8256aa3b1801b1a3c9a8586c2af4c15e9c47afd4a90b93ac751",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Vaadin Flow allows forged JavaScript parameter types and cross-site scripting",
+ "type": "ghsa",
+ "updated": "2026-12-22T00:24:03Z",
+ "withdrawn": false
+}

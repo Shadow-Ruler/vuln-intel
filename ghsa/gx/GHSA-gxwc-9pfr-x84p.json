@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-111186",
+ "first_seen": "2026-12-22T00:40:16Z",
+ "id": "GHSA-gxwc-9pfr-x84p",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "orjson",
+   "patched": "",
+   "range": ">= 3.12.0, <= 3.13.0"
+  }
+ ],
+ "published": "2026-12-10T15:32:42Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-22T00:39:15Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "d4f159bf55bfe8256aa3b1801b1a3c9a8586c2af4c15e9c47afd4a90b93ac751",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "orjson: Heap buffer overflow in orjson.dumps() when serializing strings followed by numbers",
+ "type": "ghsa",
+ "updated": "2026-12-22T00:23:25Z",
+ "withdrawn": false
+}

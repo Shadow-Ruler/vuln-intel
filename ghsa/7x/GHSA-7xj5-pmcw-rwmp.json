@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-22T00:40:16Z",
+ "id": "GHSA-7xj5-pmcw-rwmp",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/corazawaf/coraza/v3",
+   "patched": "",
+   "range": "< 3.8.1"
+  }
+ ],
+ "published": "2026-10-21T03:32:26Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-22T00:39:15Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "d4f159bf55bfe8256aa3b1801b1a3c9a8586c2af4c15e9c47afd4a90b93ac751",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Duplicate Advisory: Coraza: Multipart filename* (RFC 5987) charset restriction lets a decoy filename bypass FILES-based rules",
+ "type": "ghsa",
+ "updated": "2026-12-22T00:25:20Z",
+ "withdrawn": true
+}

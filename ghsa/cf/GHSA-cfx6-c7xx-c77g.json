@@ -1,0 +1,237 @@
+{
+ "cve": "CVE-2026-107588",
+ "first_seen": "2026-12-22T00:40:16Z",
+ "id": "GHSA-cfx6-c7xx-c77g",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "23.6.16",
+   "range": ">= 22.0.0, < 23.6.16"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "24.4.24",
+   "range": ">= 24.0.0, < 24.4.24"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "24.7.16",
+   "range": ">= 24.5.0, < 24.7.16"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "24.9.23",
+   "range": ">= 24.8.0, < 24.9.23"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "24.10.11",
+   "range": ">= 24.10.0, < 24.10.11"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "",
+   "range": ">= 25.0.0, <= 25.0.13"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "",
+   "range": ">= 25.1.0, <= 25.1.13"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "25.2.10",
+   "range": ">= 25.2.0, < 25.2.10"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin",
+   "patched": "25.3.1",
+   "range": ">= 25.3.0, < 25.3.1"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-charts-flow",
+   "patched": "23.6.16",
+   "range": ">= 22.0.0, < 23.6.16"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-charts-flow",
+   "patched": "24.4.24",
+   "range": ">= 24.0.0, < 24.4.24"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-charts-flow",
+   "patched": "24.7.15",
+   "range": ">= 24.5.0, < 24.7.15"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-charts-flow",
+   "patched": "24.9.23",
+   "range": ">= 24.8.0, < 24.9.23"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-charts-flow",
+   "patched": "24.10.11",
+   "range": ">= 24.10.0, < 24.10.11"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-charts-flow",
+   "patched": "",
+   "range": ">= 25.0.0, <= 25.0.13"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-charts-flow",
+   "patched": "",
+   "range": ">= 25.1.0, <= 25.1.13"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-charts-flow",
+   "patched": "25.2.10",
+   "range": ">= 25.2.0, < 25.2.10"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-charts-flow",
+   "patched": "25.3.1",
+   "range": ">= 25.3.0, < 25.3.1"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-charts-flow-svg-generator",
+   "patched": "23.6.16",
+   "range": ">= 21.0.0, < 23.6.16"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-charts-flow-svg-generator",
+   "patched": "24.4.24",
+   "range": ">= 24.0.0, < 24.4.24"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-charts-flow-svg-generator",
+   "patched": "24.7.15",
+   "range": ">= 24.5.0, < 24.7.15"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-charts-flow-svg-generator",
+   "patched": "24.9.23",
+   "range": ">= 24.8.0, < 24.9.23"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-charts-flow-svg-generator",
+   "patched": "24.10.11",
+   "range": ">= 24.10.0, < 24.10.11"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-charts-flow-svg-generator",
+   "patched": "",
+   "range": ">= 25.0.0, <= 25.0.13"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-charts-flow-svg-generator",
+   "patched": "",
+   "range": ">= 25.1.0, <= 25.1.13"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-charts-flow-svg-generator",
+   "patched": "25.2.10",
+   "range": ">= 25.2.0, < 25.2.10"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.vaadin:vaadin-charts-flow-svg-generator",
+   "patched": "25.3.1",
+   "range": ">= 25.3.0, < 25.3.1"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@vaadin/charts",
+   "patched": "23.6.7",
+   "range": ">= 22.0.0, < 23.6.7"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@vaadin/charts",
+   "patched": "24.4.19",
+   "range": ">= 24.0.0, < 24.4.19"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@vaadin/charts",
+   "patched": "24.7.13",
+   "range": ">= 24.5.0, < 24.7.13"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@vaadin/charts",
+   "patched": "24.9.19",
+   "range": ">= 24.8.0, < 24.9.19"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@vaadin/charts",
+   "patched": "24.10.7",
+   "range": ">= 24.10.0, < 24.10.7"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@vaadin/charts",
+   "patched": "",
+   "range": ">= 25.0.0, <= 25.0.13"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@vaadin/charts",
+   "patched": "25.1.15",
+   "range": ">= 25.1.0, < 25.1.15"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@vaadin/charts",
+   "patched": "25.2.14",
+   "range": ">= 25.2.0, < 25.2.14"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@vaadin/charts",
+   "patched": "25.3.1",
+   "range": ">= 25.3.0, < 25.3.1"
+  }
+ ],
+ "published": "2026-12-22T00:15:23Z",
+ "severity": "low",
+ "src": {
+  "fetched_at": "2026-12-22T00:39:15Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "d4f159bf55bfe8256aa3b1801b1a3c9a8586c2af4c15e9c47afd4a90b93ac751",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Highcharts library bundled with Vaadin Charts has multiple vulnerabilities",
+ "type": "ghsa",
+ "updated": "2026-12-22T00:15:37Z",
+ "withdrawn": false
+}
