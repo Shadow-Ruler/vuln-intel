@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2017-14158",
+ "first_seen": "2026-12-22T15:50:25Z",
+ "id": "GHSA-h7wm-ph43-c39p",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "scrapy",
+   "patched": "2.20.0",
+   "range": ">= 0.7, < 2.20.0"
+  }
+ ],
+ "published": "2022-05-17T01:16:31Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-22T15:49:26Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "fd4bb7298302d53a67d8d3616a90aeff0d012b34e35c98cabcb5695868cdd61c",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Scrapy denial of service vulnerability",
+ "type": "ghsa",
+ "updated": "2026-12-22T15:46:07Z",
+ "withdrawn": false
+}

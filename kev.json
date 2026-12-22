@@ -1146,7 +1146,7 @@
   "date_added": "2024-09-17",
   "due_date": "2024-10-08",
   "first_seen": "2026-11-21T16:20:06Z",
-  "name": "Adobe Flash Player Integer Underflow Vulnerablity",
+  "name": "Adobe Flash Player Integer Underflow Vulnerability",
   "product": "Flash Player",
   "ransomware": "Unknown",
   "vendor": "Adobe"
@@ -1155,7 +1155,7 @@
   "date_added": "2024-09-17",
   "due_date": "2024-10-08",
   "first_seen": "2026-11-21T16:20:06Z",
-  "name": "Adobe Flash Player Double Free Vulnerablity",
+  "name": "Adobe Flash Player Double Free Vulnerability",
   "product": "Flash Player",
   "ransomware": "Unknown",
   "vendor": "Adobe"
@@ -2659,7 +2659,7 @@
   "due_date": "2022-03-24",
   "first_seen": "2026-11-21T16:20:06Z",
   "name": "Cisco IOS Software Network Address Translation Denial-of-Service Vulnerability",
-  "product": "IOS software",
+  "product": "IOS Software",
   "ransomware": "Unknown",
   "vendor": "Cisco"
  },
@@ -3001,7 +3001,7 @@
   "due_date": "2022-03-24",
   "first_seen": "2026-11-21T16:20:06Z",
   "name": "Cisco IOS Software SNMP Remote Code Execution Vulnerability",
-  "product": "IOS software",
+  "product": "IOS Software",
   "ransomware": "Unknown",
   "vendor": "Cisco"
  },
@@ -3792,8 +3792,8 @@
   "date_added": "2021-11-03",
   "due_date": "2022-05-03",
   "first_seen": "2026-11-21T16:20:06Z",
-  "name": "Drupal Core Remote Code Execution Vulnerability",
-  "product": "Drupal Core",
+  "name": "Drupal core Remote Code Execution Vulnerability",
+  "product": "Drupal core",
   "ransomware": "Known",
   "vendor": "Drupal"
  },
@@ -5520,7 +5520,7 @@
   "date_added": "2021-11-03",
   "due_date": "2022-05-03",
   "first_seen": "2026-11-21T16:20:06Z",
-  "name": "Google Chromium V8 Incorrect Implementation Vulnerabililty",
+  "name": "Google Chromium V8 Incorrect Implementation Vulnerability",
   "product": "Chromium V8",
   "ransomware": "Unknown",
   "vendor": "Google"
@@ -6519,8 +6519,8 @@
   "date_added": "2022-01-28",
   "due_date": "2022-02-11",
   "first_seen": "2026-11-21T16:20:06Z",
-  "name": "SonicWall SMA 100 Appliances Stack-Based Buffer Overflow Vulnerability",
-  "product": "SMA 100 Appliances",
+  "name": "SonicWall SMA100 Appliances Stack-Based Buffer Overflow Vulnerability",
+  "product": "SMA100 Appliances",
   "ransomware": "Known",
   "vendor": "SonicWall"
  },
@@ -7770,7 +7770,7 @@
   "date_added": "2024-03-05",
   "due_date": "2024-03-26",
   "first_seen": "2026-11-21T16:20:06Z",
-  "name": "Sunhillo SureLine OS Command Injection Vulnerablity",
+  "name": "Sunhillo SureLine OS Command Injection Vulnerability",
   "product": "SureLine",
   "ransomware": "Unknown",
   "vendor": "Sunhillo"
@@ -14286,8 +14286,8 @@
   "date_added": "2025-08-13",
   "due_date": "2025-08-20",
   "first_seen": "2026-11-21T16:20:06Z",
-  "name": "N-able N-Central Insecure Deserialization Vulnerability",
-  "product": "N-Central",
+  "name": "N-able N-central Insecure Deserialization Vulnerability",
+  "product": "N-central",
   "ransomware": "Unknown",
   "vendor": "N-able"
  },
@@ -14295,8 +14295,8 @@
   "date_added": "2025-08-13",
   "due_date": "2025-08-20",
   "first_seen": "2026-11-21T16:20:06Z",
-  "name": "N-able N-Central Command Injection Vulnerability",
-  "product": "N-Central",
+  "name": "N-able N-central Command Injection Vulnerability",
+  "product": "N-central",
   "ransomware": "Unknown",
   "vendor": "N-able"
  },
@@ -15205,7 +15205,7 @@
   "due_date": "2026-04-23",
   "first_seen": "2026-11-21T16:20:06Z",
   "name": "Cisco Catalyst SD-WAN Manager Incorrect Use of Privileged APIs Vulnerability",
-  "product": "Catalyst SD-WAN Manger",
+  "product": "Catalyst SD-WAN Manager",
   "ransomware": "Unknown",
   "vendor": "Cisco"
  },

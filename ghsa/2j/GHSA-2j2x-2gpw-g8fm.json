@@ -1,0 +1,51 @@
+{
+ "cve": "CVE-2020-36632",
+ "first_seen": "2026-12-22T15:50:25Z",
+ "id": "GHSA-2j2x-2gpw-g8fm",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "flat",
+   "patched": "1.6.2",
+   "range": "< 1.6.2"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "flat",
+   "patched": "2.0.2",
+   "range": ">= 2.0.0, < 2.0.2"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "flat",
+   "patched": "3.0.1",
+   "range": "= 3.0.0"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "flat",
+   "patched": "5.0.1",
+   "range": "= 5.0.0"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "flat",
+   "patched": "4.1.1",
+   "range": ">= 4.0.0, < 4.1.1"
+  }
+ ],
+ "published": "2022-12-25T21:30:22Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-22T15:49:26Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "fd4bb7298302d53a67d8d3616a90aeff0d012b34e35c98cabcb5695868cdd61c",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "flat vulnerable to Prototype Pollution",
+ "type": "ghsa",
+ "updated": "2026-12-22T15:47:37Z",
+ "withdrawn": false
+}
