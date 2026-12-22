@@ -1,0 +1,57 @@
+{
+ "cve": "CVE-2026-9082",
+ "first_seen": "2026-12-22T16:47:18Z",
+ "id": "GHSA-ghwc-95x2-682j",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "drupal/core",
+   "patched": "10.4.10",
+   "range": ">= 8.9.0, < 10.4.10"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "drupal/core",
+   "patched": "10.5.10",
+   "range": ">= 10.5.0, < 10.5.10"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "drupal/core",
+   "patched": "10.6.9",
+   "range": ">= 10.6.0, < 10.6.9"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "drupal/core",
+   "patched": "11.1.10",
+   "range": ">= 11.0.0, < 11.1.10"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "drupal/core",
+   "patched": "11.2.12",
+   "range": ">= 11.2.0, < 11.2.12"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "drupal/core",
+   "patched": "11.3.10",
+   "range": ">= 11.3.0, < 11.3.10"
+  }
+ ],
+ "published": "2026-05-20T21:31:32Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-22T16:46:20Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "6493d4ebe8505567284c1df6079b1dc1dbb11dcdbd1d1c9dbfa9e3732fa0fa71",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Drupal Core has a SQL Injection issue",
+ "type": "ghsa",
+ "updated": "2026-12-22T16:42:32Z",
+ "withdrawn": false
+}

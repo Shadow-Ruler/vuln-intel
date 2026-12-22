@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-22T16:47:18Z",
+ "id": "GHSA-w253-m66g-rx24",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/corazawaf/coraza/v3",
+   "patched": "3.8.1",
+   "range": "< 3.8.1"
+  }
+ ],
+ "published": "2026-10-08T17:51:53Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-22T16:46:20Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "6493d4ebe8505567284c1df6079b1dc1dbb11dcdbd1d1c9dbfa9e3732fa0fa71",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Coraza: URL-encoded form Content-Type parameters bypass Coraza body inspection",
+ "type": "ghsa",
+ "updated": "2026-12-22T16:06:48Z",
+ "withdrawn": false
+}

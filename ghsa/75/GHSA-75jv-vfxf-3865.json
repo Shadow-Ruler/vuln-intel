@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2025-55013",
+ "first_seen": "2026-12-22T16:47:18Z",
+ "id": "GHSA-75jv-vfxf-3865",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "assemblyline-service-client",
+   "patched": "4.6.1.dev138",
+   "range": ">= 4.6.1.dev0, < 4.6.1.dev138"
+  },
+  {
+   "ecosystem": "pip",
+   "name": "assemblyline-service-client",
+   "patched": "4.6.0.11",
+   "range": "< 4.6.0.11"
+  }
+ ],
+ "published": "2025-07-25T14:15:48Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-22T16:46:20Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "6493d4ebe8505567284c1df6079b1dc1dbb11dcdbd1d1c9dbfa9e3732fa0fa71",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Assemblyline 4 service client vulnerable to Arbitrary Write through path traversal in Client code",
+ "type": "ghsa",
+ "updated": "2026-12-22T15:52:34Z",
+ "withdrawn": false
+}

@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-22T16:47:18Z",
+ "id": "GHSA-vg9h-jx4v-cwx2",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "dfir-unfurl",
+   "patched": "20260405",
+   "range": "< 20260405"
+  }
+ ],
+ "published": "2026-01-29T15:32:33Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-22T16:46:20Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "6493d4ebe8505567284c1df6079b1dc1dbb11dcdbd1d1c9dbfa9e3732fa0fa71",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Unfurl's debug mode cannot be disabled due to string config parsing (Werkzeug debugger exposure)",
+ "type": "ghsa",
+ "updated": "2026-12-22T16:18:09Z",
+ "withdrawn": false
+}

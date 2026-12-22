@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-33017",
+ "first_seen": "2026-12-22T16:47:18Z",
+ "id": "GHSA-vwmf-pq79-vjvx",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "langflow",
+   "patched": "1.9.0",
+   "range": "< 1.9.0"
+  }
+ ],
+ "published": "2026-03-17T20:05:05Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-22T16:46:20Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "6493d4ebe8505567284c1df6079b1dc1dbb11dcdbd1d1c9dbfa9e3732fa0fa71",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Unauthenticated Remote Code Execution in Langflow via Public Flow Build Endpoint",
+ "type": "ghsa",
+ "updated": "2026-12-22T16:27:39Z",
+ "withdrawn": false
+}
