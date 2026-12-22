@@ -14894,6 +14894,15 @@
   "ransomware": "Unknown",
   "vendor": "JetBrains"
  },
+ "CVE-2026-138442": {
+  "date_added": "2026-12-22",
+  "due_date": "2026-12-25",
+  "first_seen": "2026-12-22T19:38:16Z",
+  "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+  "product": "ServiceNow AI Platform",
+  "ransomware": "Unknown",
+  "vendor": "ServiceNow"
+ },
  "CVE-2026-139934": {
   "date_added": "2026-12-04",
   "due_date": "2026-12-07",
@@ -14947,6 +14956,15 @@
   "product": "AI Guardrails and Red Team",
   "ransomware": "Unknown",
   "vendor": "F5"
+ },
+ "CVE-2026-145459": {
+  "date_added": "2026-12-22",
+  "due_date": "2026-12-25",
+  "first_seen": "2026-12-22T19:38:16Z",
+  "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+  "product": "iOS and iPadOS",
+  "ransomware": "Unknown",
+  "vendor": "Apple"
  },
  "CVE-2026-145693": {
   "date_added": "2026-12-07",

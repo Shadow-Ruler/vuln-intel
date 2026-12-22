@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-22T19:38:16Z",
+ "id": "GHSA-wh4w-qw73-cw25",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "hono",
+   "patched": "",
+   "range": "< 4.13.26"
+  }
+ ],
+ "published": "2026-12-17T00:34:49Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-22T19:37:21Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "9c723628f447bf7aabe96c5e1a66a4334394110360f5b2fb06162eaa7fcc9126",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Duplicate Advisory: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer",
+ "type": "ghsa",
+ "updated": "2026-12-22T18:47:11Z",
+ "withdrawn": true
+}

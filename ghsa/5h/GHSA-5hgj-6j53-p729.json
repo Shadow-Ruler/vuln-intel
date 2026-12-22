@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-62261",
+ "first_seen": "2026-12-22T19:38:16Z",
+ "id": "GHSA-5hgj-6j53-p729",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "org.openidentityplatform.openam:openam-scripting",
+   "patched": "16.1.2",
+   "range": "<= 16.1.1"
+  }
+ ],
+ "published": "2026-12-22T19:35:49Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-22T19:37:21Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "9c723628f447bf7aabe96c5e1a66a4334394110360f5b2fb06162eaa7fcc9126",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "OpenAM: Groovy script sandbox escape leads to authenticated RCE",
+ "type": "ghsa",
+ "updated": "2026-12-22T19:35:54Z",
+ "withdrawn": false
+}

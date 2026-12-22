@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-61787",
+ "first_seen": "2026-12-22T19:38:16Z",
+ "id": "GHSA-2pf8-52jh-5x3m",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "org.openidentityplatform.openam:openam-idpdiscovery",
+   "patched": "16.1.2",
+   "range": "<= 16.1.1"
+  }
+ ],
+ "published": "2026-12-22T19:35:34Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-22T19:37:21Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "9c723628f447bf7aabe96c5e1a66a4334394110360f5b2fb06162eaa7fcc9126",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "OpenAM has Open Redirect in SAML2/IDFF IDP Discovery Endpoints",
+ "type": "ghsa",
+ "updated": "2026-12-22T19:35:38Z",
+ "withdrawn": false
+}

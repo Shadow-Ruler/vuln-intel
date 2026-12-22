@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-22T19:38:16Z",
+ "id": "GHSA-9v68-h8q2-7w96",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "es-toolkit",
+   "patched": "",
+   "range": ">= 1.26.0, < 1.53.1"
+  }
+ ],
+ "published": "2026-12-04T18:32:39Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-22T19:37:21Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "9c723628f447bf7aabe96c5e1a66a4334394110360f5b2fb06162eaa7fcc9126",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Duplicate Advisory: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)",
+ "type": "ghsa",
+ "updated": "2026-12-22T18:43:12Z",
+ "withdrawn": true
+}

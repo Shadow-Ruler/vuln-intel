@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-141323",
+ "first_seen": "2026-12-22T19:38:16Z",
+ "id": "GHSA-q747-mqgr-4gh7",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "better-auth",
+   "patched": "1.7.16",
+   "range": ">= 0.4.12-beta.7, < 1.7.16"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "better-auth",
+   "patched": "1.8.0-beta.5",
+   "range": ">= 1.8.0-beta.0, < 1.8.0-beta.5"
+  }
+ ],
+ "published": "2026-12-22T18:41:51Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-22T19:37:21Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "9c723628f447bf7aabe96c5e1a66a4334394110360f5b2fb06162eaa7fcc9126",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "better-auth: Phone numbers can be claimed before they are verified",
+ "type": "ghsa",
+ "updated": "2026-12-22T18:42:41Z",
+ "withdrawn": false
+}

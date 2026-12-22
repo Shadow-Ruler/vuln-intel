@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-145168",
+ "first_seen": "2026-12-22T19:38:16Z",
+ "id": "GHSA-qx47-vpjg-465w",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "domutils",
+   "patched": "4.1.0",
+   "range": ">= 3.1.0, <= 4.0.2"
+  }
+ ],
+ "published": "2026-12-22T18:49:10Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-22T19:37:21Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "9c723628f447bf7aabe96c5e1a66a4334394110360f5b2fb06162eaa7fcc9126",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
+ "type": "ghsa",
+ "updated": "2026-12-22T18:49:13Z",
+ "withdrawn": false
+}

@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-63347",
+ "first_seen": "2026-12-22T19:38:16Z",
+ "id": "GHSA-6v4p-4w5x-9fp2",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "suricata-update",
+   "patched": "1.3.8",
+   "range": "< 1.3.8"
+  }
+ ],
+ "published": "2026-12-22T19:37:16Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-22T19:37:21Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "9c723628f447bf7aabe96c5e1a66a4334394110360f5b2fb06162eaa7fcc9126",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "suricata-update: rule archive path traversal allows arbitrary file write",
+ "type": "ghsa",
+ "updated": "2026-12-22T19:37:19Z",
+ "withdrawn": false
+}
