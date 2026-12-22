@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-27489",
+ "first_seen": "2026-12-22T08:15:13Z",
+ "id": "GHSA-3r9x-f23j-gc73",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "onnx",
+   "patched": "1.21.0",
+   "range": "<= 1.20.0"
+  }
+ ],
+ "published": "2026-03-31T22:34:25Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-22T08:14:15Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "9ee9c32da31afedc2a7503a4cf3398c71d6076729af0cba994a5e2f7eb28db47",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "onnx Vulnerable to Path Traversal via Symlink",
+ "type": "ghsa",
+ "updated": "2026-12-22T07:33:05Z",
+ "withdrawn": false
+}
