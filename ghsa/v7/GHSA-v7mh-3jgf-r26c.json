@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2012-4406",
+ "first_seen": "2026-12-22T01:37:14Z",
+ "id": "GHSA-v7mh-3jgf-r26c",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "swift",
+   "patched": "1.7.0",
+   "range": "< 1.7.0"
+  }
+ ],
+ "published": "2022-05-17T01:42:16Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-22T01:36:08Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "168c231ec1fbf069233692ba5e09325408badc1e24723b5bfa6bfa4c2710e3ac",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "OpenStack Object Storage (swift) Code Injection vulnerability",
+ "type": "ghsa",
+ "updated": "2026-12-22T01:01:58Z",
+ "withdrawn": false
+}

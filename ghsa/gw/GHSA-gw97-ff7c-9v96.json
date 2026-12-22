@@ -1,0 +1,39 @@
+{
+ "cve": "CVE-2023-25668",
+ "first_seen": "2026-12-22T01:37:14Z",
+ "id": "GHSA-gw97-ff7c-9v96",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "tensorflow",
+   "patched": "2.11.1",
+   "range": "< 2.11.1"
+  },
+  {
+   "ecosystem": "pip",
+   "name": "tensorflow-cpu",
+   "patched": "2.11.1",
+   "range": "< 2.11.1"
+  },
+  {
+   "ecosystem": "pip",
+   "name": "tensorflow-gpu",
+   "patched": "2.11.1",
+   "range": "< 2.11.1"
+  }
+ ],
+ "published": "2023-03-24T21:57:01Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-22T01:36:08Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "168c231ec1fbf069233692ba5e09325408badc1e24723b5bfa6bfa4c2710e3ac",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "TensorFlow has a heap out-of-buffer read vulnerability in the QuantizeAndDequantize operation",
+ "type": "ghsa",
+ "updated": "2026-12-22T00:57:02Z",
+ "withdrawn": false
+}

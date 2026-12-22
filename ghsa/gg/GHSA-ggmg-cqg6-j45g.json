@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-27197",
+ "first_seen": "2026-12-22T01:37:14Z",
+ "id": "GHSA-ggmg-cqg6-j45g",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "sentry",
+   "patched": "",
+   "range": ">= 21.12.0, < 26.2.0"
+  }
+ ],
+ "published": "2026-04-17T21:25:37Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-22T01:36:08Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "168c231ec1fbf069233692ba5e09325408badc1e24723b5bfa6bfa4c2710e3ac",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Sentry: Improper authentication on SAML SSO process allows user identity linking",
+ "type": "ghsa",
+ "updated": "2026-12-22T00:56:52Z",
+ "withdrawn": false
+}

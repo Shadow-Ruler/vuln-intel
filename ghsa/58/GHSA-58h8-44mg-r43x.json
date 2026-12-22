@@ -1,0 +1,45 @@
+{
+ "cve": "CVE-2013-4409",
+ "first_seen": "2026-12-22T01:37:14Z",
+ "id": "GHSA-58h8-44mg-r43x",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "djblets",
+   "patched": "0.6.30",
+   "range": "< 0.6.30"
+  },
+  {
+   "ecosystem": "pip",
+   "name": "djblets",
+   "patched": "0.7.19",
+   "range": ">= 0.7.0, < 0.7.19"
+  },
+  {
+   "ecosystem": "pip",
+   "name": "ReviewBoard",
+   "patched": "1.7.15",
+   "range": "< 1.7.15"
+  },
+  {
+   "ecosystem": "pip",
+   "name": "reviewboard",
+   "patched": "1.7.15",
+   "range": ">= 0, < 1.7.15"
+  }
+ ],
+ "published": "2022-05-05T00:29:00Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-22T01:36:08Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "168c231ec1fbf069233692ba5e09325408badc1e24723b5bfa6bfa4c2710e3ac",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "ReviewBoard and Djblets library are vulnerable to code execution",
+ "type": "ghsa",
+ "updated": "2026-12-22T00:54:27Z",
+ "withdrawn": false
+}

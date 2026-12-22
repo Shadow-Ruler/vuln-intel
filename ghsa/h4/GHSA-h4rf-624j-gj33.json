@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2025-61492",
+ "first_seen": "2026-12-22T01:37:14Z",
+ "id": "GHSA-h4rf-624j-gj33",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "terminal-controller",
+   "patched": "",
+   "range": "<= 0.1.7"
+  }
+ ],
+ "published": "2026-01-07T18:30:26Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-22T01:36:08Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "168c231ec1fbf069233692ba5e09325408badc1e24723b5bfa6bfa4c2710e3ac",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "terminal-controller-mcp vulnerable to Command Injection",
+ "type": "ghsa",
+ "updated": "2026-12-22T01:01:33Z",
+ "withdrawn": false
+}

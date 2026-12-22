@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2025-22146",
+ "first_seen": "2026-12-22T01:37:14Z",
+ "id": "GHSA-7pq6-v88g-wf3w",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "sentry",
+   "patched": "25.1.0",
+   "range": ">= 21.12.0, < 25.1.0"
+  }
+ ],
+ "published": "2025-01-15T21:25:27Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-22T01:36:08Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "168c231ec1fbf069233692ba5e09325408badc1e24723b5bfa6bfa4c2710e3ac",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Sentry's improper authentication on SAML SSO process allows user impersonation",
+ "type": "ghsa",
+ "updated": "2026-12-22T00:52:12Z",
+ "withdrawn": false
+}

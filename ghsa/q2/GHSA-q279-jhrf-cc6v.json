@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2025-62593",
+ "first_seen": "2026-12-22T01:37:14Z",
+ "id": "GHSA-q279-jhrf-cc6v",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "ray",
+   "patched": "2.52.0",
+   "range": "< 2.52.0"
+  }
+ ],
+ "published": "2025-11-26T19:35:23Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-22T01:36:08Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "168c231ec1fbf069233692ba5e09325408badc1e24723b5bfa6bfa4c2710e3ac",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Ray is vulnerable to Critical RCE via Safari & Firefox Browsers through DNS Rebinding Attack",
+ "type": "ghsa",
+ "updated": "2026-12-22T00:52:46Z",
+ "withdrawn": false
+}

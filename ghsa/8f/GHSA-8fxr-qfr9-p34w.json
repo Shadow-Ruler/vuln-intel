@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2023-43654",
+ "first_seen": "2026-12-22T01:37:14Z",
+ "id": "GHSA-8fxr-qfr9-p34w",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "torchserve",
+   "patched": "0.8.2",
+   "range": ">= 0.1.0, < 0.8.2"
+  }
+ ],
+ "published": "2023-10-02T20:39:20Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-22T01:36:08Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "168c231ec1fbf069233692ba5e09325408badc1e24723b5bfa6bfa4c2710e3ac",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "TorchServe Server-Side Request Forgery vulnerability",
+ "type": "ghsa",
+ "updated": "2026-12-22T00:59:19Z",
+ "withdrawn": false
+}

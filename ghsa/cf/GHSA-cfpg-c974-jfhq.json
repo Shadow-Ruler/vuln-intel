@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-31220",
+ "first_seen": "2026-12-22T01:37:14Z",
+ "id": "GHSA-cfpg-c974-jfhq",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "syft",
+   "patched": "",
+   "range": "<= 0.9.5"
+  }
+ ],
+ "published": "2026-05-12T18:30:38Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-22T01:36:08Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "168c231ec1fbf069233692ba5e09325408badc1e24723b5bfa6bfa4c2710e3ac",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "PySyft server-side arbitrary Python execution after code approval",
+ "type": "ghsa",
+ "updated": "2026-12-22T00:59:47Z",
+ "withdrawn": false
+}
