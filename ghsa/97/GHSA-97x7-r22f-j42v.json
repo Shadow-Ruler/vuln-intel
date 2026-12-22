@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-22T23:25:12Z",
+ "id": "GHSA-97x7-r22f-j42v",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "openclaw",
+   "patched": "",
+   "range": "< 2026.8.1"
+  }
+ ],
+ "published": "2026-09-26T03:30:26Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-22T23:24:27Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "7e84a5d1258b4e28906c77543c49d4524ee2b9f6182dc1c760d805c272f637cd",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Duplicate Advisory: OpenClaw trusted-host SSRF protection accepts unspecified DNS results",
+ "type": "ghsa",
+ "updated": "2026-12-22T22:44:02Z",
+ "withdrawn": true
+}

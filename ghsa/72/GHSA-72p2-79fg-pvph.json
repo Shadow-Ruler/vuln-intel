@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-100574",
+ "first_seen": "2026-12-22T23:25:12Z",
+ "id": "GHSA-72p2-79fg-pvph",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "openclaw",
+   "patched": "2026.8.1",
+   "range": "< 2026.8.1"
+  }
+ ],
+ "published": "2026-12-22T22:44:16Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-22T23:24:27Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "7e84a5d1258b4e28906c77543c49d4524ee2b9f6182dc1c760d805c272f637cd",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "OpenClaw: Trusted-host DNS checks could admit unspecified addresses",
+ "type": "ghsa",
+ "updated": "2026-12-22T22:44:21Z",
+ "withdrawn": false
+}

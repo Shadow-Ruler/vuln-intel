@@ -1,0 +1,45 @@
+{
+ "cve": "CVE-2026-59284",
+ "first_seen": "2026-12-22T23:25:12Z",
+ "id": "GHSA-9w5v-hq8q-c6h7",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "org.springframework.cloud:spring-cloud-context",
+   "patched": "5.0.3",
+   "range": ">= 5.0.0, < 5.0.3"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.springframework.cloud:spring-cloud-context",
+   "patched": "",
+   "range": ">= 4.3.0, <= 4.3.3"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.springframework.cloud:spring-cloud-context",
+   "patched": "",
+   "range": ">= 4.0.0, <= 4.2.6"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.springframework.cloud:spring-cloud-context",
+   "patched": "",
+   "range": "<= 3.1.10"
+  }
+ ],
+ "published": "2026-08-27T21:31:42Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-22T23:24:27Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "7e84a5d1258b4e28906c77543c49d4524ee2b9f6182dc1c760d805c272f637cd",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Spring Cloud Commons writable /actuator/env endpoint lacks a property-key allow list",
+ "type": "ghsa",
+ "updated": "2026-12-22T22:51:30Z",
+ "withdrawn": false
+}

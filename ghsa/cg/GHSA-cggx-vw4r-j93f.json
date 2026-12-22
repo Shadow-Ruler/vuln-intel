@@ -1,0 +1,39 @@
+{
+ "cve": "CVE-2026-12860",
+ "first_seen": "2026-12-22T23:25:12Z",
+ "id": "GHSA-cggx-vw4r-j93f",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "org.bouncycastle:bcprov-jdk18on",
+   "patched": "1.85",
+   "range": "< 1.85"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.bouncycastle:bcprov-jdk15to18",
+   "patched": "1.85",
+   "range": "< 1.85"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.bouncycastle:bcprov-jdk14",
+   "patched": "1.85",
+   "range": "< 1.85"
+  }
+ ],
+ "published": "2026-08-03T06:31:44Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-22T23:24:27Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "7e84a5d1258b4e28906c77543c49d4524ee2b9f6182dc1c760d805c272f637cd",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Bouncy Castle Java RSA PKCS#1 verification skips final hash bytes for NULL-omitted DigestInfo",
+ "type": "ghsa",
+ "updated": "2026-12-22T22:47:35Z",
+ "withdrawn": false
+}

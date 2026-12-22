@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-47889",
+ "first_seen": "2026-12-22T23:25:12Z",
+ "id": "GHSA-53cv-4frm-9p27",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "org.springframework:spring-web",
+   "patched": "7.0.9",
+   "range": ">= 7.0.0, <= 7.0.8"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.springframework:spring-web",
+   "patched": "",
+   "range": ">= 6.2.0, <= 6.2.19"
+  }
+ ],
+ "published": "2026-08-27T06:31:34Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-22T23:24:27Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "7e84a5d1258b4e28906c77543c49d4524ee2b9f6182dc1c760d805c272f637cd",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Spring Framework Jetty reactive adapter drops the SameSite response-cookie attribute",
+ "type": "ghsa",
+ "updated": "2026-12-22T22:51:17Z",
+ "withdrawn": false
+}

@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-94134",
+ "first_seen": "2026-12-22T23:25:12Z",
+ "id": "GHSA-p86c-663x-5pxq",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "apache-airflow-providers-ssh",
+   "patched": "7.0.0",
+   "range": "< 7.0.0"
+  },
+  {
+   "ecosystem": "pip",
+   "name": "apache-airflow-providers-sftp",
+   "patched": "7.0.0",
+   "range": "< 7.0.0"
+  }
+ ],
+ "published": "2026-10-16T00:31:59Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-22T23:24:27Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "7e84a5d1258b4e28906c77543c49d4524ee2b9f6182dc1c760d805c272f637cd",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Apache Airflow SSH and SFTP providers disable host-key verification by default",
+ "type": "ghsa",
+ "updated": "2026-12-22T22:52:13Z",
+ "withdrawn": false
+}

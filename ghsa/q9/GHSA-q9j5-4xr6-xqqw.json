@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-100593",
+ "first_seen": "2026-12-22T23:25:12Z",
+ "id": "GHSA-q9j5-4xr6-xqqw",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "openclaw",
+   "patched": "2026.7.1",
+   "range": "< 2026.7.1"
+  }
+ ],
+ "published": "2026-12-22T22:45:48Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-22T23:24:27Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "7e84a5d1258b4e28906c77543c49d4524ee2b9f6182dc1c760d805c272f637cd",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "OpenClaw: Group activation changes could omit owner authorization",
+ "type": "ghsa",
+ "updated": "2026-12-22T22:45:51Z",
+ "withdrawn": false
+}

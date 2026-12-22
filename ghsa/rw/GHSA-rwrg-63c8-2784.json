@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-22T23:25:12Z",
+ "id": "GHSA-rwrg-63c8-2784",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "openclaw",
+   "patched": "",
+   "range": "< 2026.5.28"
+  }
+ ],
+ "published": "2026-07-08T18:31:37Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-22T23:24:27Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "7e84a5d1258b4e28906c77543c49d4524ee2b9f6182dc1c760d805c272f637cd",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Duplicate Advisory: OpenClaw workspace .env loading permits provider credential injection",
+ "type": "ghsa",
+ "updated": "2026-12-22T22:46:37Z",
+ "withdrawn": true
+}
