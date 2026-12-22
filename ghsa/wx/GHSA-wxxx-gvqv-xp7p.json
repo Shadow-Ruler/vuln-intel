@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-40217",
+ "first_seen": "2026-12-22T17:44:18Z",
+ "id": "GHSA-wxxx-gvqv-xp7p",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "litellm",
+   "patched": "1.83.10",
+   "range": ">= 1.81.8, < 1.83.10"
+  }
+ ],
+ "published": "2026-05-11T16:17:23Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-22T17:43:20Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "eb074e341cbfb9f280c9732d2d7f02def089aebeb347c2c0f34da9094f45d2ba",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "LiteLLM has a sandbox escape in custom-code guardrail",
+ "type": "ghsa",
+ "updated": "2026-12-22T16:48:35Z",
+ "withdrawn": false
+}

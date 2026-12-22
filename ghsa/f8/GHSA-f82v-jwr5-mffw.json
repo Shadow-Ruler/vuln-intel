@@ -1,0 +1,45 @@
+{
+ "cve": "CVE-2025-29927",
+ "first_seen": "2026-12-22T17:44:18Z",
+ "id": "GHSA-f82v-jwr5-mffw",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "next",
+   "patched": "13.5.9",
+   "range": ">= 13.0.0, < 13.5.9"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "next",
+   "patched": "14.2.25",
+   "range": ">= 14.0.0, < 14.2.25"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "next",
+   "patched": "15.2.3",
+   "range": ">= 15.0.0, < 15.2.3"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "next",
+   "patched": "12.3.5",
+   "range": ">= 12.0.0, < 12.3.5"
+  }
+ ],
+ "published": "2025-03-21T15:20:12Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-22T17:43:20Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "eb074e341cbfb9f280c9732d2d7f02def089aebeb347c2c0f34da9094f45d2ba",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Authorization Bypass in Next.js Middleware",
+ "type": "ghsa",
+ "updated": "2026-12-22T16:50:18Z",
+ "withdrawn": false
+}
