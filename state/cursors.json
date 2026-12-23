@@ -4,15 +4,15 @@
   "sha256": "6fdeecf1b1eebba19af855b6513a8c9259dbfcc46c523bf149956ea26c67702e"
  },
  "amazon-linux": {
-  "etag": "\"456c13527bfaa94608ae216a98b902eb\"",
-  "sha256": "f487eacd4d25e508cbd4832f73b7db3ed07ac3aa6df7e9de272c79308cdc647e"
+  "etag": "\"967944edf324cef16a715157bb13aed1\"",
+  "sha256": "1655abfec9c46b5eda9cfd6692db754c8f42a4e9295490e8cc0c1d0003c6f6cd"
  },
  "archlinux": {
-  "sha256": "cc5528b327279dee6ede441af27a76388f025e716ab7d2983b23b9f94261ac16"
+  "sha256": "5bbac57be3907a80afe94ed077459dd55f0f440da322fb0283b1031d7517204c"
  },
  "bleepingcomputer": {
-  "etag": "e211da30f0a1112d41b1add7063c1b14",
-  "sha256": "dff503739ade588015441dab227ff556df0d581f6cd116140935eed4eb94be19"
+  "etag": "9d82830d2e5bbaf73559456c69aaa7df",
+  "sha256": "3b4c39aa04c59817125d5037bc2d340fb04220dc2f0b90b53c43ce740ac428e9"
  },
  "cert-fr": {
   "etag": "\"41d7af20348d8b8a8892b56c133b4f80\"",
@@ -31,7 +31,7 @@
   "sha256": "d884e06b0707169aeca22eceeae35ee8360a7fe3564750e153749f7dcf03f3de"
  },
  "cvelist": {
-  "fetch_time": "2026-12-23T22:00:48Z"
+  "fetch_time": "2026-12-23T23:01:12Z"
  },
  "debian": {
   "etag": "\"3ffb-6635214af5554;663526908eb23",
@@ -12991,13 +12991,13 @@
   "sha256": "de94b3ab216937c18c39b793703dde982c95a740e5e03db89d7552e61441499a"
  },
  "hn-cve": {
-  "sha256": "542207ecea3f1e9ba12c6479523c56ff2fe61030334405323a5ef40cc55afd79"
+  "sha256": "41ced805cf02f79f35ba2719a78a2767472f05bf1eda0542b24833d8ae2aa5d9"
  },
  "hn-rce": {
-  "sha256": "6849041a2e4004e1a11d70f6c1dd1337de84b50349280b1a384d34f9238e3da1"
+  "sha256": "2d56820698df6b4a98a5637b034681ad10e6222094201ef591d0983176df1e34"
  },
  "hn-vuln": {
-  "sha256": "e843a2286128988acff4d89dc89ae5f3e38b0544976fc36361987690dbebd844"
+  "sha256": "32c16185bf1b1f6378fcd22dc78162d02907ddbc9d086c6eecae299f561ef3d7"
  },
  "kev": {
   "etag": "W/\"b30b2077ec89e712e4899ca13b4d6cc916d4aba44db3b8d931cba5214e156d9e\"",
@@ -13057,8 +13057,8 @@
   "sha256": "6a37b3f4b03e33faf8e5159ff91be24dcf3777dde15fa507cf5d0a759bc56a62"
  },
  "unit42": {
-  "etag": "\"b70cd9132f38838cd0edce89550d90ba-gzip\"",
-  "sha256": "9b9fe189a2223bb2e726c6a3e9f56a16461109c6044976f6f30ac5d4ec97538f"
+  "etag": "\"33d134cbf8f2cf7037ef7516d240ef4a-gzip\"",
+  "sha256": "aa33516635fe633c98eb4f334cc9ea58c7ed8cfdb21ac20c4f2208904e73378a"
  },
  "watchtowr": {
   "etag": "W/\"80040-ZwFkNlx9pdueR0BKzeVPZCC4R3Y\"",
@@ -13068,6 +13068,6 @@
   "sha256": "c0ccc4b19be58906d618283aaf8d5aa366c94eaf7952328455be9b7cd9751de2"
  },
  "zdi": {
-  "sha256": "337177b25334e3cbf442fe3add687becabab72212e1c295b334fcda32a57eda2"
+  "sha256": "a1db07bab77ab64f25ba1f05ae98f8df50342d221d020a1d8b1e1b1e93caf168"
  }
 }
