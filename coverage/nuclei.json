@@ -4192,6 +4192,7 @@
 "CVE-2026-0829":[["http/cves/2026/CVE-2026-0829.yaml","Frontend File Manager Plugin <= 23.5 - Unauthenticated Arbitrary Email Sending","high"]],
 "CVE-2026-0920":[["http/cves/2026/CVE-2026-0920.yaml","LA-Studio Element Kit for Elementor - Broken Access Control","critical"]],
 "CVE-2026-0926":[["http/cves/2026/CVE-2026-0926.yaml","Prodigy Commerce <= 3.3.0 - Local File Inclusion","critical"]],
+"CVE-2026-100382":[["http/cves/2026/CVE-2026-100382.yaml","Wikimedia Foundation Mediawiki - ExternalData Extension - OS Command Injection","critical"]],
 "CVE-2026-100397":[["http/cves/2026/CVE-2026-100397.yaml","Rucio - Authentication Bypass via SSH Challenge Token","critical"]],
 "CVE-2026-100418":[["http/cves/2026/CVE-2026-100418.yaml","Flame through - Information Disclosure","medium"]],
 "CVE-2026-100519":[["http/cves/2026/CVE-2026-100519.yaml","PDF Generator for WP <= 1.6.5 - Unauthenticated Arbitrary Post PDF Disclosure via genpdf","medium"]],
@@ -5037,6 +5038,7 @@
 "CVE-2026-96662":[["http/cves/2026/CVE-2026-96662.yaml","LatePoint <= 5.7.2 - Unauthenticated SQL Injection","high"]],
 "CVE-2026-97229":[["http/cves/2026/CVE-2026-97229.yaml","GitLab CE/EE 19.2, 19.3, and 19.4 - CI/CD Regex Integer Overflow (Version Detection)","critical"]],
 "CVE-2026-97359":[["http/cves/2026/CVE-2026-97359.yaml","Rejetto HTTP File Server 2.4.x - Template Injection","critical"]],
+"CVE-2026-97875":[["http/cves/2026/CVE-2026-97875.yaml","Rojo < 7.7.0 - DNS Rebinding via Local API","high"]],
 "CVE-2026-9833":[["http/cves/2026/CVE-2026-9833.yaml","WordPress Tag Groups < 2.2.0 - Reflected Cross-Site Scripting","high"]],
 "CVE-2026-9848":[["http/cves/2026/CVE-2026-9848.yaml","WP Ticket <= 6.0.4 - SQL Injection","high"]],
 "CVE-2026-99362":[["network/cves/2026/CVE-2026-99362.yaml","Linux nfsd - NFSv4.1 SEQUENCE Reply Cache Out-of-Bounds Write and Read","critical"]]
