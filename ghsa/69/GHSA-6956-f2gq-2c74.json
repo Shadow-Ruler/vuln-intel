@@ -1,0 +1,39 @@
+{
+ "cve": "CVE-2026-77136",
+ "first_seen": "2026-12-23T20:16:19Z",
+ "id": "GHSA-6956-f2gq-2c74",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "in2code/powermail",
+   "patched": "13.2.1",
+   "range": ">= 13.0.0, < 13.2.1"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "in2code/powermail",
+   "patched": "12.6.1",
+   "range": ">= 11.0.0, < 12.6.1"
+  },
+  {
+   "ecosystem": "composer",
+   "name": "in2code/powermail",
+   "patched": "10.9.3",
+   "range": "< 10.9.3"
+  }
+ ],
+ "published": "2026-08-25T09:30:39Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-23T20:15:21Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "3ec0bff05873346fd09b4f5c8871de4c255b4ae05b07c0eb3e7b03cc14905c40",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Powermail: Unauthenticated server-side template injection in the TYPO3 extension",
+ "type": "ghsa",
+ "updated": "2026-12-23T19:24:46Z",
+ "withdrawn": false
+}

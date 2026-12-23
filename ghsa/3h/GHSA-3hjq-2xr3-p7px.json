@@ -1,0 +1,39 @@
+{
+ "cve": "CVE-2026-84172",
+ "first_seen": "2026-12-23T20:16:19Z",
+ "id": "GHSA-3hjq-2xr3-p7px",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.wicket:wicket-core",
+   "patched": "8.20.0",
+   "range": "< 8.20.0"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.wicket:wicket-core",
+   "patched": "9.25.0",
+   "range": ">= 9.0.0, < 9.25.0"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.wicket:wicket-core",
+   "patched": "10.12.0",
+   "range": ">= 10.0.0, < 10.12.0"
+  }
+ ],
+ "published": "2026-11-02T00:30:27Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-23T20:15:21Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "3ec0bff05873346fd09b4f5c8871de4c255b4ae05b07c0eb3e7b03cc14905c40",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Apache Wicket: Component markup is served as a package resource when wicket-core has its own class loader",
+ "type": "ghsa",
+ "updated": "2026-12-23T19:22:34Z",
+ "withdrawn": false
+}

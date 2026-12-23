@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-108551",
+ "first_seen": "2026-12-23T20:16:19Z",
+ "id": "GHSA-3pr5-x7xf-mg4g",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "openapi-typescript-codegen",
+   "patched": "",
+   "range": "<= 0.32.0"
+  }
+ ],
+ "published": "2026-10-10T15:30:23Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-23T20:15:21Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "3ec0bff05873346fd09b4f5c8871de4c255b4ae05b07c0eb3e7b03cc14905c40",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "openapi-typescript-codegen generates executable JavaScript from unescaped OpenAPI strings",
+ "type": "ghsa",
+ "updated": "2026-12-23T19:21:13Z",
+ "withdrawn": false
+}

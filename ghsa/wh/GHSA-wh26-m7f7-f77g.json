@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-101030",
+ "first_seen": "2026-12-23T20:16:19Z",
+ "id": "GHSA-wh26-m7f7-f77g",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "apache-airflow-core",
+   "patched": "3.4.1",
+   "range": "< 3.4.1"
+  }
+ ],
+ "published": "2026-12-14T15:30:55Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-23T20:15:21Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "3ec0bff05873346fd09b4f5c8871de4c255b4ae05b07c0eb3e7b03cc14905c40",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Apache Airflow incomplete redaction allowlist exposes provider-declared Connection extras through the connections API",
+ "type": "ghsa",
+ "updated": "2026-12-23T19:23:02Z",
+ "withdrawn": false
+}

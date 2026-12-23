@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-82557",
+ "first_seen": "2026-12-23T20:16:19Z",
+ "id": "GHSA-vprr-p32v-2q45",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.wicket:wicket-core",
+   "patched": "10.12.0",
+   "range": ">= 10.3.0, < 10.12.0"
+  }
+ ],
+ "published": "2026-11-02T00:30:25Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-23T20:15:21Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "3ec0bff05873346fd09b4f5c8871de4c255b4ae05b07c0eb3e7b03cc14905c40",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Apache Wicket: A disabled or invisible form submitting component is still invoked on a plain form submission",
+ "type": "ghsa",
+ "updated": "2026-12-23T19:21:20Z",
+ "withdrawn": false
+}

@@ -14705,6 +14705,15 @@
   "ransomware": "Unknown",
   "vendor": "Google"
  },
+ "CVE-2026-125615": {
+  "date_added": "2026-12-23",
+  "due_date": "2026-12-26",
+  "first_seen": "2026-12-23T20:16:19Z",
+  "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+  "product": "Movable Type",
+  "ransomware": "Unknown",
+  "vendor": "Six Apart"
+ },
  "CVE-2026-12569": {
   "date_added": "2026-06-25",
   "due_date": "2026-06-28",
@@ -14957,6 +14966,15 @@
   "ransomware": "Unknown",
   "vendor": "F5"
  },
+ "CVE-2026-144980": {
+  "date_added": "2026-12-23",
+  "due_date": "2026-12-26",
+  "first_seen": "2026-12-23T20:16:19Z",
+  "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+  "product": "Movable Type",
+  "ransomware": "Unknown",
+  "vendor": "Six Apart"
+ },
  "CVE-2026-145459": {
   "date_added": "2026-12-22",
   "due_date": "2026-12-25",
@@ -15127,6 +15145,24 @@
   "product": "MiCollab",
   "ransomware": "Unknown",
   "vendor": "Mitel"
+ },
+ "CVE-2026-156441": {
+  "date_added": "2026-12-23",
+  "due_date": "2026-12-26",
+  "first_seen": "2026-12-23T20:16:19Z",
+  "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+  "product": "CatDV",
+  "ransomware": "Unknown",
+  "vendor": "Quantum"
+ },
+ "CVE-2026-156442": {
+  "date_added": "2026-12-23",
+  "due_date": "2026-12-26",
+  "first_seen": "2026-12-23T20:16:19Z",
+  "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+  "product": "CatDV",
+  "ransomware": "Unknown",
+  "vendor": "Quantum"
  },
  "CVE-2026-1603": {
   "date_added": "2026-03-09",
