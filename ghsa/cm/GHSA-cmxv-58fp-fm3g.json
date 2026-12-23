@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-40490",
+ "first_seen": "2026-12-23T07:57:14Z",
+ "id": "GHSA-cmxv-58fp-fm3g",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "org.asynchttpclient:async-http-client",
+   "patched": "3.0.9",
+   "range": ">= 3.0.0.Beta1, < 3.0.9"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.asynchttpclient:async-http-client",
+   "patched": "2.14.5",
+   "range": ">= 2.0.0, < 2.14.5"
+  }
+ ],
+ "published": "2026-04-14T01:07:42Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-23T07:56:19Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "1e6592252832c04373691e80bc8e01c31f7498d42ce8e7892745789c882026a6",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "AsyncHttpClient leaks authorization credentials to untrusted domains on cross-origin redirects",
+ "type": "ghsa",
+ "updated": "2026-12-23T07:44:28Z",
+ "withdrawn": false
+}

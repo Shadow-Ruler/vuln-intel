@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-47386",
+ "first_seen": "2026-12-23T07:57:14Z",
+ "id": "GHSA-8m7c-hf24-5g47",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "nocodb",
+   "patched": "2026.05.1",
+   "range": "<= 2026.05.0"
+  }
+ ],
+ "published": "2026-06-05T16:20:32Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-23T07:56:19Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "1e6592252832c04373691e80bc8e01c31f7498d42ce8e7892745789c882026a6",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "NocoDB: OAuth Authorization Code Race Condition",
+ "type": "ghsa",
+ "updated": "2026-12-23T07:52:22Z",
+ "withdrawn": false
+}

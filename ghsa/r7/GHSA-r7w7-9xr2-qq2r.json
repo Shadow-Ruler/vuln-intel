@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-41488",
+ "first_seen": "2026-12-23T07:57:14Z",
+ "id": "GHSA-r7w7-9xr2-qq2r",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "langchain-openai",
+   "patched": "1.1.14",
+   "range": "< 1.1.14"
+  }
+ ],
+ "published": "2026-04-16T23:00:12Z",
+ "severity": "low",
+ "src": {
+  "fetched_at": "2026-12-23T07:56:19Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "1e6592252832c04373691e80bc8e01c31f7498d42ce8e7892745789c882026a6",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "langchain-openai: Image token counting SSRF protection can be bypassed via DNS rebinding",
+ "type": "ghsa",
+ "updated": "2026-12-23T07:44:22Z",
+ "withdrawn": false
+}

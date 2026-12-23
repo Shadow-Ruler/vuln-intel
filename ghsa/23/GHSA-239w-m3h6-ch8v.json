@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-54094",
+ "first_seen": "2026-12-23T07:57:14Z",
+ "id": "GHSA-239w-m3h6-ch8v",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/filebrowser/filebrowser/v2",
+   "patched": "2.63.14",
+   "range": "<= 2.63.13"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/filebrowser/filebrowser",
+   "patched": "",
+   "range": "<= 1.11.0"
+  }
+ ],
+ "published": "2026-06-12T21:53:10Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-23T07:56:19Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "1e6592252832c04373691e80bc8e01c31f7498d42ce8e7892745789c882026a6",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "File Browser: Symlink following lets scoped users read, overwrite, and share files outside their filebrowser scope",
+ "type": "ghsa",
+ "updated": "2026-12-23T07:44:25Z",
+ "withdrawn": false
+}

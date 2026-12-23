@@ -1,0 +1,39 @@
+{
+ "cve": "CVE-2026-54693",
+ "first_seen": "2026-12-23T07:57:14Z",
+ "id": "GHSA-jq8w-8q2f-ffm9",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/zitadel/zitadel",
+   "patched": "",
+   "range": ">= 4.0.0, < 4.15.1"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/zitadel/zitadel",
+   "patched": "",
+   "range": ">= 2.43.0, < 3.4.11"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/zitadel/zitadel",
+   "patched": "1.80.0-v2.20.0.20260608144108-ed09b3df7f43",
+   "range": "< 1.80.0-v2.20.0.20260608144108-ed09b3df7f43"
+  }
+ ],
+ "published": "2026-07-29T16:54:49Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-23T07:56:19Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "1e6592252832c04373691e80bc8e01c31f7498d42ce8e7892745789c882026a6",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "ZITADEL Users Can Self-Verify Email/Phone via API",
+ "type": "ghsa",
+ "updated": "2026-12-23T07:51:15Z",
+ "withdrawn": false
+}

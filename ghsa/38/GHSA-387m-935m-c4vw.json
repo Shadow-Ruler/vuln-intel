@@ -25,15 +25,15 @@
  "published": "2026-07-09T13:36:49Z",
  "severity": "high",
  "src": {
-  "fetched_at": "2026-12-11T23:55:42Z",
+  "fetched_at": "2026-12-23T07:56:19Z",
   "origin": "ghsa",
   "role": "ecosystem",
-  "sha256": "f342ef7a16763486d5d43bc4ca437967d05af75c4daa049e745321e6fdedd6c7",
+  "sha256": "1e6592252832c04373691e80bc8e01c31f7498d42ce8e7892745789c882026a6",
   "source": "ghsa",
   "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
  },
  "summary": "Micronaut doesn't set a maximum redirect count for its HTTP Client, enabling infinite loop DoS",
  "type": "ghsa",
- "updated": "2026-12-10T08:35:51Z",
+ "updated": "2026-12-23T07:44:32Z",
  "withdrawn": false
 }
