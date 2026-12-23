@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2025-4123",
+ "first_seen": "2026-12-23T16:28:51Z",
+ "id": "GHSA-q53q-gxq9-mgrj",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/grafana/grafana",
+   "patched": "1.9.2-0.20250521183405-c7a690348df7",
+   "range": "< 1.9.2-0.20250521183405-c7a690348df7"
+  }
+ ],
+ "published": "2025-05-22T09:33:21Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-23T16:27:52Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "1efc800a40ae1020b95a81079592a17388c29cbcc396d6fdb0bd4758b3bb83c7",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Grafana Cross-Site-Scripting (XSS) via custom loaded frontend plugin",
+ "type": "ghsa",
+ "updated": "2026-12-23T16:02:17Z",
+ "withdrawn": false
+}

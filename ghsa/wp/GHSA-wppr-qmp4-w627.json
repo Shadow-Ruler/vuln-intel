@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-112148",
+ "first_seen": "2026-12-23T16:28:51Z",
+ "id": "GHSA-wppr-qmp4-w627",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "@line/liff",
+   "patched": "2.31.1",
+   "range": ">= 2.20.0, < 2.31.1"
+  }
+ ],
+ "published": "2026-12-23T16:07:59Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-23T16:27:52Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "1efc800a40ae1020b95a81079592a17388c29cbcc396d6fdb0bd4758b3bb83c7",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "line/liff: DOM-based cross-site scripting",
+ "type": "ghsa",
+ "updated": "2026-12-23T16:08:03Z",
+ "withdrawn": false
+}

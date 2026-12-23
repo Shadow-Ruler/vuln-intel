@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2023-28434",
+ "first_seen": "2026-12-23T16:28:51Z",
+ "id": "GHSA-2pxw-r47w-4p8c",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/minio/minio",
+   "patched": "0.0.0-20230320041520-67f4ba154a27",
+   "range": "< 0.0.0-20230320041520-67f4ba154a27"
+  }
+ ],
+ "published": "2023-09-05T15:45:10Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-23T16:27:52Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "1efc800a40ae1020b95a81079592a17388c29cbcc396d6fdb0bd4758b3bb83c7",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "MinIO: Privilege Escalation on Linux/MacOS",
+ "type": "ghsa",
+ "updated": "2026-12-23T16:05:14Z",
+ "withdrawn": false
+}

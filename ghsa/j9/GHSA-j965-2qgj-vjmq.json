@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-23T16:28:51Z",
+ "id": "GHSA-j965-2qgj-vjmq",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "aws-sdk",
+   "patched": "",
+   "range": ">= 2.0.0, <= 3.0.0"
+  }
+ ],
+ "published": "2026-01-08T22:04:26Z",
+ "severity": "low",
+ "src": {
+  "fetched_at": "2026-12-23T16:27:52Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "1efc800a40ae1020b95a81079592a17388c29cbcc396d6fdb0bd4758b3bb83c7",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "AWS SDK for JavaScript v2 users should add validation to the region parameter value in or migrate to v3",
+ "type": "ghsa",
+ "updated": "2026-12-23T16:18:11Z",
+ "withdrawn": false
+}

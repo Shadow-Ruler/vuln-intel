@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-60004",
+ "first_seen": "2026-12-23T16:28:51Z",
+ "id": "GHSA-rcr6-4jqh-j84m",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "gitea.dev",
+   "patched": "1.27.1",
+   "range": ">= 1.17.0, < 1.27.1"
+  },
+  {
+   "ecosystem": "go",
+   "name": "code.gitea.io/gitea",
+   "patched": "1.27.1",
+   "range": ">= 1.17.0, < 1.27.1"
+  }
+ ],
+ "published": "2026-09-08T17:56:30Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-23T16:27:52Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "1efc800a40ae1020b95a81079592a17388c29cbcc396d6fdb0bd4758b3bb83c7",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Gitea: Remote Code Execution via diffpatch Git Hook Installation",
+ "type": "ghsa",
+ "updated": "2026-12-23T16:09:34Z",
+ "withdrawn": false
+}

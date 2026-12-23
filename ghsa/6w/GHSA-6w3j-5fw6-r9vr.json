@@ -1,0 +1,39 @@
+{
+ "cve": "CVE-2026-84368",
+ "first_seen": "2026-12-23T16:28:51Z",
+ "id": "GHSA-6w3j-5fw6-r9vr",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "@hapi/joi",
+   "patched": "",
+   "range": ">= 16.0.0, <= 17.1.1"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "joi",
+   "patched": "18.2.5",
+   "range": ">= 18.0.0, < 18.2.5"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "joi",
+   "patched": "17.13.6",
+   "range": ">= 17.1.1, < 17.13.6"
+  }
+ ],
+ "published": "2026-09-08T20:55:58Z",
+ "severity": "low",
+ "src": {
+  "fetched_at": "2026-12-23T16:27:52Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "1efc800a40ae1020b95a81079592a17388c29cbcc396d6fdb0bd4758b3bb83c7",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "joi: Prototype pollution via a `__proto__` language key in custom messages",
+ "type": "ghsa",
+ "updated": "2026-12-23T15:43:58Z",
+ "withdrawn": false
+}

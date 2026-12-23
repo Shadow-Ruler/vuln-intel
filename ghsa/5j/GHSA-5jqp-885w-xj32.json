@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2022-42964",
+ "first_seen": "2026-12-23T16:28:51Z",
+ "id": "GHSA-5jqp-885w-xj32",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "pymatgen",
+   "patched": "2025.10.7",
+   "range": "< 2025.10.7"
+  }
+ ],
+ "published": "2022-11-10T12:01:17Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-23T16:27:52Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "1efc800a40ae1020b95a81079592a17388c29cbcc396d6fdb0bd4758b3bb83c7",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "pymatgen is vulnerable to Regular Expression Denial of Service (ReDoS)",
+ "type": "ghsa",
+ "updated": "2026-12-23T16:13:42Z",
+ "withdrawn": false
+}

@@ -7,21 +7,21 @@
    "ecosystem": "npm",
    "name": "plist",
    "patched": "5.0.1",
-   "range": "< 5.0.1"
+   "range": ">= 5.0.0, < 5.0.1"
   }
  ],
  "published": "2026-11-06T21:31:32Z",
  "severity": "high",
  "src": {
-  "fetched_at": "2026-12-22T17:43:20Z",
+  "fetched_at": "2026-12-23T16:27:52Z",
   "origin": "ghsa",
   "role": "ecosystem",
-  "sha256": "eb074e341cbfb9f280c9732d2d7f02def089aebeb347c2c0f34da9094f45d2ba",
+  "sha256": "1efc800a40ae1020b95a81079592a17388c29cbcc396d6fdb0bd4758b3bb83c7",
   "source": "ghsa",
   "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
  },
  "summary": "plist has uncontrolled recursion in its binary property-list parser",
  "type": "ghsa",
- "updated": "2026-12-21T19:18:11Z",
+ "updated": "2026-12-23T15:33:47Z",
  "withdrawn": false
 }

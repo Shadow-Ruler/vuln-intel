@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-30877",
+ "first_seen": "2026-12-23T16:28:51Z",
+ "id": "GHSA-m9g7-rgfc-jcm7",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "baserproject/basercms",
+   "patched": "5.2.3",
+   "range": "<= 5.2.2"
+  }
+ ],
+ "published": "2026-03-31T22:35:47Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-23T16:27:52Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "1efc800a40ae1020b95a81079592a17388c29cbcc396d6fdb0bd4758b3bb83c7",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "baserCMS Update Functionality Vulnerable to OS Command Injection",
+ "type": "ghsa",
+ "updated": "2026-12-23T15:56:56Z",
+ "withdrawn": false
+}

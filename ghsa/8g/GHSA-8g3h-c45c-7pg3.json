@@ -5,7 +5,7 @@
  "packages": [
   {
    "ecosystem": "pip",
-   "name": "ultrajson",
+   "name": "ujson",
    "patched": "6.0.0",
    "range": ">= 4.2.0, < 6.0.0"
   }
@@ -13,15 +13,15 @@
  "published": "2026-12-21T22:56:07Z",
  "severity": "low",
  "src": {
-  "fetched_at": "2026-12-22T18:40:08Z",
+  "fetched_at": "2026-12-23T16:27:52Z",
   "origin": "ghsa",
   "role": "ecosystem",
-  "sha256": "0c430ba300eecc56cbab766a7a2207048502aaa7ed9d12e92ab8f237bb85205c",
+  "sha256": "1efc800a40ae1020b95a81079592a17388c29cbcc396d6fdb0bd4758b3bb83c7",
   "source": "ghsa",
   "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
  },
- "summary": "ultrajson leaks objects returned by a recursive `default` handler",
+ "summary": "ujson leaks objects returned by a recursive `default` handler",
  "type": "ghsa",
- "updated": "2026-12-21T22:56:58Z",
+ "updated": "2026-12-23T15:41:48Z",
  "withdrawn": false
 }
