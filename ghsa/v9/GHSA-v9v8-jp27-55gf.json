@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-67618",
+ "first_seen": "2026-12-23T19:19:15Z",
+ "id": "GHSA-v9v8-jp27-55gf",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "marimo",
+   "patched": "0.23.15",
+   "range": "< 0.23.15"
+  }
+ ],
+ "published": "2026-08-04T15:32:24Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-23T19:18:27Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "d020dd98c57aa951a373bb7bcb587e3935723ec988d711bb2a868c9facc07113",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "marimo configuration injection can exfiltrate operator API keys",
+ "type": "ghsa",
+ "updated": "2026-12-23T19:17:24Z",
+ "withdrawn": false
+}

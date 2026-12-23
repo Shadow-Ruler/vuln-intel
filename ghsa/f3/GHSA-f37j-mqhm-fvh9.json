@@ -1,0 +1,27 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-23T19:19:15Z",
+ "id": "GHSA-f37j-mqhm-fvh9",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "@novu/application-generic",
+   "patched": "",
+   "range": "<= 0.24.2"
+  }
+ ],
+ "published": "2026-12-23T19:16:05Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-23T19:18:27Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "d020dd98c57aa951a373bb7bcb587e3935723ec988d711bb2a868c9facc07113",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Novu: Environment-scoped API keys can read sibling-environment workflows",
+ "type": "ghsa",
+ "updated": "2026-12-23T19:16:07Z",
+ "withdrawn": false
+}

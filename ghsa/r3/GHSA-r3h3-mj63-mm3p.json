@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-66391",
+ "first_seen": "2026-12-23T19:19:15Z",
+ "id": "GHSA-r3h3-mj63-mm3p",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.wicket:wicket-core",
+   "patched": "9.24.0",
+   "range": ">= 9.0.0, < 9.24.0"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.wicket:wicket-core",
+   "patched": "10.10.0",
+   "range": ">= 10.0.0, < 10.10.0"
+  }
+ ],
+ "published": "2026-07-27T18:31:49Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-23T19:18:27Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "d020dd98c57aa951a373bb7bcb587e3935723ec988d711bb2a868c9facc07113",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Apache Wicket can leak or omit Content Security Policy headers",
+ "type": "ghsa",
+ "updated": "2026-12-23T19:17:15Z",
+ "withdrawn": false
+}

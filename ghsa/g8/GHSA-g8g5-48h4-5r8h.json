@@ -1,0 +1,33 @@
+{
+ "cve": "",
+ "first_seen": "2026-12-23T19:19:15Z",
+ "id": "GHSA-g8g5-48h4-5r8h",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "flowise",
+   "patched": "3.1.0",
+   "range": "< 3.1.0"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "flowise-components",
+   "patched": "3.1.0",
+   "range": "< 3.1.0"
+  }
+ ],
+ "published": "2026-07-08T15:32:00Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-23T19:18:27Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "d020dd98c57aa951a373bb7bcb587e3935723ec988d711bb2a868c9facc07113",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Duplicate Advisory: Flowise has path traversal in vector store `basePath'",
+ "type": "ghsa",
+ "updated": "2026-12-23T19:12:14Z",
+ "withdrawn": true
+}

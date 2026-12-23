@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-58467",
+ "first_seen": "2026-12-23T19:19:15Z",
+ "id": "GHSA-f6g9-3r3j-32rg",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "cockpit-hq/cockpit",
+   "patched": "2.14.1",
+   "range": "< 2.14.1"
+  }
+ ],
+ "published": "2026-07-02T21:32:12Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-23T19:18:27Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "d020dd98c57aa951a373bb7bcb587e3935723ec988d711bb2a868c9facc07113",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "cockpit-hq/cockpit: Path traversal and local file inclusion",
+ "type": "ghsa",
+ "updated": "2026-12-23T19:11:18Z",
+ "withdrawn": false
+}

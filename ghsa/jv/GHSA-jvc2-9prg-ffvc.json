@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-77651",
+ "first_seen": "2026-12-23T19:19:15Z",
+ "id": "GHSA-jvc2-9prg-ffvc",
+ "packages": [
+  {
+   "ecosystem": "rust",
+   "name": "arrayref",
+   "patched": "",
+   "range": "= 0.3.10"
+  }
+ ],
+ "published": "2026-08-21T03:31:22Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-23T19:18:27Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "d020dd98c57aa951a373bb7bcb587e3935723ec988d711bb2a868c9facc07113",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "arrayref 0.3.10 includes a malicious build-time dependency",
+ "type": "ghsa",
+ "updated": "2026-12-23T19:17:41Z",
+ "withdrawn": false
+}

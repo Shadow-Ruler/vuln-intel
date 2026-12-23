@@ -1,0 +1,39 @@
+{
+ "cve": "CVE-2026-47857",
+ "first_seen": "2026-12-23T19:19:15Z",
+ "id": "GHSA-p9xf-3946-vr35",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "io.projectreactor:reactor-core",
+   "patched": "3.8.7",
+   "range": ">= 3.8.0, <= 3.8.6"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "io.projectreactor:reactor-core",
+   "patched": "",
+   "range": ">= 3.5.0, <= 3.7.19"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "io.projectreactor:reactor-core",
+   "patched": "",
+   "range": "<= 3.4.41"
+  }
+ ],
+ "published": "2026-08-27T03:32:58Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-23T19:18:27Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "d020dd98c57aa951a373bb7bcb587e3935723ec988d711bb2a868c9facc07113",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Reactor Core Flux.windowTimeout fair-backpressure index wraparound can permanently hang streams",
+ "type": "ghsa",
+ "updated": "2026-12-23T19:17:54Z",
+ "withdrawn": false
+}

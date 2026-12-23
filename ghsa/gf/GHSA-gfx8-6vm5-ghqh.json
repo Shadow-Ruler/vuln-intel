@@ -1,0 +1,39 @@
+{
+ "cve": "CVE-2026-70449",
+ "first_seen": "2026-12-23T19:19:15Z",
+ "id": "GHSA-gfx8-6vm5-ghqh",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.wicket:wicket-core",
+   "patched": "8.20.0",
+   "range": "< 8.20.0"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.wicket:wicket-core",
+   "patched": "9.25.0",
+   "range": ">= 9.0.0, < 9.25.0"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.wicket:wicket-core",
+   "patched": "10.12.0",
+   "range": ">= 10.0.0, < 10.12.0"
+  }
+ ],
+ "published": "2026-08-31T12:30:24Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-23T19:18:27Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "d020dd98c57aa951a373bb7bcb587e3935723ec988d711bb2a868c9facc07113",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Apache Wicket: Path traversal in resource style/variation/locale",
+ "type": "ghsa",
+ "updated": "2026-12-23T19:18:27Z",
+ "withdrawn": false
+}
