@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-142242",
+ "first_seen": "2026-12-23T22:10:04Z",
+ "id": "GHSA-j78m-9g88-c867",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "io.jsonwebtoken:jjwt-impl",
+   "patched": "",
+   "range": "<= 0.13.0"
+  }
+ ],
+ "published": "2026-12-02T18:31:48Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-23T22:09:14Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "de94b3ab216937c18c39b793703dde982c95a740e5e03db89d7552e61441499a",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "JWT vulnerable to memory exhaustion through unbounded JWE decompression",
+ "type": "ghsa",
+ "updated": "2026-12-23T21:34:33Z",
+ "withdrawn": false
+}

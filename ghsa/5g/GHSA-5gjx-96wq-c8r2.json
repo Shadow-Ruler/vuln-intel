@@ -1,0 +1,33 @@
+{
+ "cve": "CVE-2026-63308",
+ "first_seen": "2026-12-23T22:10:04Z",
+ "id": "GHSA-5gjx-96wq-c8r2",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "helm.sh/helm/v3",
+   "patched": "3.21.4",
+   "range": ">= 3.13.0-rc.1, < 3.21.4"
+  },
+  {
+   "ecosystem": "go",
+   "name": "helm.sh/helm/v4",
+   "patched": "4.3.0",
+   "range": ">= 4.0.0-alpha.1, < 4.3.0-rc.1"
+  }
+ ],
+ "published": "2026-07-17T18:31:27Z",
+ "severity": "medium",
+ "src": {
+  "fetched_at": "2026-12-23T22:09:14Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "de94b3ab216937c18c39b793703dde982c95a740e5e03db89d7552e61441499a",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Helm Files.Lines can fail chart rendering when a chart file is empty",
+ "type": "ghsa",
+ "updated": "2026-12-23T21:32:54Z",
+ "withdrawn": false
+}

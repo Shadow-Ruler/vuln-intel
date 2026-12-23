@@ -1,0 +1,39 @@
+{
+ "cve": "CVE-2026-15561",
+ "first_seen": "2026-12-23T22:10:04Z",
+ "id": "GHSA-fhmg-q5fc-2m8v",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "io.undertow:undertow-core",
+   "patched": "2.2.41.Final",
+   "range": "< 2.2.41.Final"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "io.undertow:undertow-core",
+   "patched": "2.3.27.Final",
+   "range": ">= 2.3.0.Alpha1, < 2.3.27.Final"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "io.undertow:undertow-core",
+   "patched": "2.4.3.Final",
+   "range": ">= 2.4.0.Alpha1, < 2.4.3.Final"
+  }
+ ],
+ "published": "2026-08-11T09:32:35Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-23T22:09:14Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "de94b3ab216937c18c39b793703dde982c95a740e5e03db89d7552e61441499a",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Undertow denial of service via unbounded HTTP/1.1 chunked-transfer decoding",
+ "type": "ghsa",
+ "updated": "2026-12-23T21:33:27Z",
+ "withdrawn": false
+}

@@ -1,0 +1,51 @@
+{
+ "cve": "CVE-2026-111115",
+ "first_seen": "2026-12-23T22:10:04Z",
+ "id": "GHSA-7xcv-9qfj-9q57",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.kafka:kafka-clients",
+   "patched": "4.2.2",
+   "range": ">= 2.4.0, < 4.2.2"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.kafka:kafka-clients",
+   "patched": "4.3.2",
+   "range": ">= 4.3.0, < 4.3.2"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.kafka:kafka_2.13",
+   "patched": "4.2.2",
+   "range": ">= 2.4.0, < 4.2.2"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.kafka:kafka_2.13",
+   "patched": "4.3.2",
+   "range": ">= 4.3.0, < 4.3.2"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "org.apache.kafka:kafka_2.12",
+   "patched": "4.2.2",
+   "range": ">= 2.4.0, <= 3.9.2"
+  }
+ ],
+ "published": "2026-10-28T18:32:03Z",
+ "severity": "critical",
+ "src": {
+  "fetched_at": "2026-12-23T22:09:14Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "de94b3ab216937c18c39b793703dde982c95a740e5e03db89d7552e61441499a",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Apache Kafka: Broker OutOfMemoryError via tagged-field allocation amplification in flexible protocol request parsing",
+ "type": "ghsa",
+ "updated": "2026-12-23T21:57:02Z",
+ "withdrawn": false
+}

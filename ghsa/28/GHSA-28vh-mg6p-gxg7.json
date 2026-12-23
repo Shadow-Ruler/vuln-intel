@@ -1,0 +1,39 @@
+{
+ "cve": "CVE-2026-5680",
+ "first_seen": "2026-12-23T22:10:04Z",
+ "id": "GHSA-28vh-mg6p-gxg7",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "io.undertow:undertow-core",
+   "patched": "2.2.41.Final",
+   "range": "< 2.2.41.Final"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "io.undertow:undertow-core",
+   "patched": "2.3.27.Final",
+   "range": ">= 2.3.0.Alpha1, < 2.3.27.Final"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "io.undertow:undertow-core",
+   "patched": "2.4.3.Final",
+   "range": ">= 2.4.0.Alpha1, < 2.4.3.Final"
+  }
+ ],
+ "published": "2026-08-27T18:32:23Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-23T22:09:14Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "de94b3ab216937c18c39b793703dde982c95a740e5e03db89d7552e61441499a",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "Undertow denial of service via WebSocket permessage-deflate buffer growth",
+ "type": "ghsa",
+ "updated": "2026-12-23T21:33:35Z",
+ "withdrawn": false
+}

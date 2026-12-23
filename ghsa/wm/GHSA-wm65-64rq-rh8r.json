@@ -1,0 +1,27 @@
+{
+ "cve": "CVE-2026-55560",
+ "first_seen": "2026-12-23T22:10:04Z",
+ "id": "GHSA-wm65-64rq-rh8r",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "wsgidav",
+   "patched": "4.3.5",
+   "range": "< 4.3.5"
+  }
+ ],
+ "published": "2026-12-23T22:00:01Z",
+ "severity": "high",
+ "src": {
+  "fetched_at": "2026-12-23T22:09:14Z",
+  "origin": "ghsa",
+  "role": "ecosystem",
+  "sha256": "de94b3ab216937c18c39b793703dde982c95a740e5e03db89d7552e61441499a",
+  "source": "ghsa",
+  "url": "https://api.github.com/advisories?per_page=100&type=reviewed&sort=updated&direction=desc"
+ },
+ "summary": "WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment",
+ "type": "ghsa",
+ "updated": "2026-12-23T22:00:03Z",
+ "withdrawn": false
+}
