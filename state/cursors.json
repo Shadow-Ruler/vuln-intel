@@ -4,15 +4,15 @@
   "sha256": "6fdeecf1b1eebba19af855b6513a8c9259dbfcc46c523bf149956ea26c67702e"
  },
  "amazon-linux": {
-  "etag": "\"bdf429ca9298427a1247c9318cb7ff8c\"",
-  "sha256": "6f0d1ea8f713f51a38648d0dd202d1d8703f1b7bafea98c58095a22c0484131b"
+  "etag": "\"ccdf59ee14f0d52380514259472da619\"",
+  "sha256": "ecb077c3aaa6acf4eb98132bcf340d21f1891e152c2e70d3a268e234fdb3a833"
  },
  "archlinux": {
-  "sha256": "3de3848b9fd8777c11b1b04ccb5a466d174725df005b9603c9b6536e252549c3"
+  "sha256": "3ff018923a80ae99699ddf3a817f6d36a30e54ca172a23269f132b3353413f42"
  },
  "bleepingcomputer": {
-  "etag": "b46beda8c05e8d60672c5e8cd8bfea87",
-  "sha256": "e0ed758a550e01797b5b0ad8260ef351eb541e5267403522244857ab69f3e41c"
+  "etag": "8bf79610862bd9b1d0a062cf0619e1be",
+  "sha256": "be4f7f95e63551d484c71b9063dadcc19bb850ba177036d695f9b5ae96edebe6"
  },
  "cert-fr": {
   "etag": "\"1136f28426c013e4a3d37973a4d33363\"",
@@ -31,7 +31,7 @@
   "sha256": "d884e06b0707169aeca22eceeae35ee8360a7fe3564750e153749f7dcf03f3de"
  },
  "cvelist": {
-  "fetch_time": "2026-12-24T14:55:36Z"
+  "fetch_time": "2026-12-24T16:02:25Z"
  },
  "debian": {
   "etag": "\"3ff4-6635f7dbe48ec;6635fca7f5ee9",
@@ -13052,13 +13052,13 @@
   "sha256": "af9f7ac15f933a8b02c1000cce19f2b2ddb43fa2e83f13ed0fcbd357539bdb5c"
  },
  "hn-cve": {
-  "sha256": "dd34c2158c45ab7e523543158b239fe3ebc88d5af8f0f8ad9723d15bb668fbbe"
+  "sha256": "bf1032f026394c83fe0fe12bd157bbadde087cf895b8b39cdb8fda32584e3813"
  },
  "hn-rce": {
-  "sha256": "f35d014bcfeef061ba83e12c78ede69440189cec1c00b850cefac08299eec17d"
+  "sha256": "6a9e7b908a7b9feb06fece767486116526128b0cc258671a4424ab4cb1eec1bf"
  },
  "hn-vuln": {
-  "sha256": "0cafeeec0227a9838d08caadf4b324cc8b19991ecd978bfbc0426e0f3d4f27e0"
+  "sha256": "32d70ab2202808f3575415262a5369537465d4abfc94d502629a4cab408d3575"
  },
  "kev": {
   "etag": "W/\"b30b2077ec89e712e4899ca13b4d6cc916d4aba44db3b8d931cba5214e156d9e\"",
@@ -13097,7 +13097,7 @@
   "sha256": "d995744202ac01333d32a09e20b16267a6233a68b4e2b77da023ede19fb2c44f"
  },
  "rapid7": {
-  "sha256": "272a97ce01df618f515b7356c3e4c209825fad4ff11fa69828e0fdadd66d943e"
+  "sha256": "ca1608893702e4190045d41b9d84f30c9bcb74cee18c1900f39655e5f5dd69cf"
  },
  "redhat": {
   "etag": "W/\"05f91a2faa778baafc9fbfd9b622c39b\"",
@@ -13129,6 +13129,6 @@
   "sha256": "cd744619d196512936f20d94ae816a0abf611fc4c3b81beaea1be4a6b0d8aed0"
  },
  "zdi": {
-  "sha256": "4504b7321b2fe14d8d85f506ab40111ff578bd511781f67075550676d7262a7a"
+  "sha256": "e566ea3e1b718ba44ad356b5b8575e926ee398d88d3bf7ed21658302837d2b52"
  }
 }
