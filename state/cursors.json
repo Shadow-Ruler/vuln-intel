@@ -8,11 +8,11 @@
   "sha256": "ce363acaa15e4a1731019e1aee908c06022181d6003815ddda9e33113cf7bc02"
  },
  "archlinux": {
-  "sha256": "9c9a468629127faf9c17ae04afd7d56cfd68e53d5515fdf1d3566306c99a31ea"
+  "sha256": "fa89bfb7f346e93add1a5e280766ccc28e19eb2cd110c4dddc31dfa9f9c9ca21"
  },
  "bleepingcomputer": {
-  "etag": "a93c70768900703ea1742644a1ac2ebb",
-  "sha256": "99c7ce73165ce48e1222770bfd0731ed022c080aeee23a18f5b957101e13c290"
+  "etag": "3ebf02eb6e52df781bbeece040835117",
+  "sha256": "cb7db3758beec53eeb8e9dd42bca2e32720278bd95a6916dce66d20d391ea9ca"
  },
  "cert-fr": {
   "etag": "\"41d7af20348d8b8a8892b56c133b4f80\"",
@@ -31,7 +31,7 @@
   "sha256": "d884e06b0707169aeca22eceeae35ee8360a7fe3564750e153749f7dcf03f3de"
  },
  "cvelist": {
-  "fetch_time": "2026-12-24T12:17:41Z"
+  "fetch_time": "2026-12-24T13:13:31Z"
  },
  "debian": {
   "etag": "\"3ff4-6635f7dbe48ec;6635fca7f5ee9",
@@ -13052,13 +13052,13 @@
   "sha256": "af9f7ac15f933a8b02c1000cce19f2b2ddb43fa2e83f13ed0fcbd357539bdb5c"
  },
  "hn-cve": {
-  "sha256": "795a5d75d6cd4007023c0ace682470ae27e85691b0858b878758b13a5d05d385"
+  "sha256": "7baa9965438ab9498429164caa404c415cf3e6f85569e1f9e1cfd645315598d3"
  },
  "hn-rce": {
-  "sha256": "eef2ad3e0d1e6e2e77ce2fea5fa5c52afe4ca7519590a504e219a9d70c08ab2a"
+  "sha256": "2613d032a5322b0c5336ff801a1efc8466b1650428a4d26ca9b6686d7f446f4c"
  },
  "hn-vuln": {
-  "sha256": "4a9d69bb6bfe14e3587c4bd3bd40569396355bd48325a91e4aa1e5c4c52ba08e"
+  "sha256": "3d82048961a40dd61ba1e6c8b46f210456af9810b9db93ffb58c22cda7c150e4"
  },
  "kev": {
   "etag": "W/\"b30b2077ec89e712e4899ca13b4d6cc916d4aba44db3b8d931cba5214e156d9e\"",
@@ -13097,7 +13097,7 @@
   "sha256": "d995744202ac01333d32a09e20b16267a6233a68b4e2b77da023ede19fb2c44f"
  },
  "rapid7": {
-  "sha256": "9fed25d71a329ec6e629ef00851c1ddff4bb2753db885d0dbcb8d9aa35e4d09d"
+  "sha256": "76b0d4d1023baf854d139acfcc7f1558b13a4c29d287ab8ce834fd9f6f966084"
  },
  "redhat": {
   "etag": "W/\"1a047cadea7cdaf828725f4262d457b3\"",
@@ -13129,6 +13129,6 @@
   "sha256": "612f9d1144609f46a40d540c88507c2529e689939fa47a98cbe8d56cbdcb36b7"
  },
  "zdi": {
-  "sha256": "80fcbb05632109bf47cd91d01e9f87fef10dba135d244a06b04fc5930d7ffff3"
+  "sha256": "6c824d75f2705f1fca3e9e886d0fef15d8cab6b0604934d3ad17b6b01e77cf3f"
  }
 }
