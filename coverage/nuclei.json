@@ -4393,6 +4393,7 @@
 "CVE-2026-140098":[["http/cves/2026/CVE-2026-140098.yaml","Vite 8.4.0 Beta - File Serving Allow List Bypass","medium"]],
 "CVE-2026-140348":[["http/cves/2026/CVE-2026-140348.yaml","PraisonAIUI <= 0.3.154 - Unprefixed Route Authentication Bypass","critical"]],
 "CVE-2026-1405":[["http/cves/2026/CVE-2026-1405.yaml","WordPress Slider Future <= 1.0.5 - Unauthenticated Arbitrary File Upload","critical"]],
+"CVE-2026-141275":[["http/cves/2026/CVE-2026-141275.yaml","Ivanti Virtual Traffic Manager - Authentication Bypass","critical"]],
 "CVE-2026-142119":[["http/cves/2026/CVE-2026-142119.yaml","ONLYOFFICE Workspace - Command Injection","critical"]],
 "CVE-2026-142383":[["http/cves/2026/CVE-2026-142383.yaml","Fortinet FortiWeb - Unauthenticated Administrator API Access","critical"]],
 "CVE-2026-142640":[["http/cves/2026/CVE-2026-142640.yaml","FireBox WordPress Plugin <= 3.1.17 - Unauthenticated Privilege Escalation","critical"]],
