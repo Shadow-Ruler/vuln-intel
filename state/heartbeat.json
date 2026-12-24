@@ -134,9 +134,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 720,
-   "last_attempt": "2026-12-24T11:38:53Z",
+   "last_attempt": "2026-12-24T23:37:32Z",
    "last_change": "2026-12-23T23:34:29Z",
-   "last_ok": "2026-12-24T11:38:53Z",
+   "last_ok": "2026-12-24T23:37:32Z",
    "role": "coverage",
    "status": "unchanged"
   },
@@ -144,9 +144,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 720,
-   "last_attempt": "2026-12-24T11:38:53Z",
-   "last_change": "2026-12-24T11:38:53Z",
-   "last_ok": "2026-12-24T11:38:53Z",
+   "last_attempt": "2026-12-24T23:37:32Z",
+   "last_change": "2026-12-24T23:37:32Z",
+   "last_ok": "2026-12-24T23:37:32Z",
    "role": "coverage",
    "status": "ok"
   },
@@ -284,11 +284,11 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 720,
-   "last_attempt": "2026-12-24T11:38:53Z",
+   "last_attempt": "2026-12-24T23:37:32Z",
    "last_change": "2026-12-24T11:38:53Z",
-   "last_ok": "2026-12-24T11:38:53Z",
+   "last_ok": "2026-12-24T23:37:32Z",
    "role": "coverage",
-   "status": "ok"
+   "status": "unchanged"
   },
   "msrc": {
    "consecutive_errors": 0,
@@ -374,9 +374,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 720,
-   "last_attempt": "2026-12-24T11:38:53Z",
+   "last_attempt": "2026-12-24T23:37:32Z",
    "last_change": "2026-12-22T23:24:27Z",
-   "last_ok": "2026-12-24T11:38:53Z",
+   "last_ok": "2026-12-24T23:37:32Z",
    "role": "coverage",
    "status": "unchanged"
   },
@@ -451,5 +451,5 @@
    "status": "ok"
   }
  },
- "updated": "2026-12-24T23:29:53Z"
+ "updated": "2026-12-24T23:38:07Z"
 }
