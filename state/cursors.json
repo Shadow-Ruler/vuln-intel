@@ -11,8 +11,8 @@
   "sha256": "0468a93d747ee34c3cca5766a1fa34da0ba3e6170d5effa5daf64f7d321fa92d"
  },
  "bleepingcomputer": {
-  "etag": "1c014fff7845477211a79eca17bdb554",
-  "sha256": "b4fd80fa0c1ed6791a1c5149a676e00033a910d2beb8db82993911a53b72a318"
+  "etag": "186583fd286dc7426f6afa19cb84fb31",
+  "sha256": "c890af52bb48e805dfcee455bb8748edbc232b7ae82badfb67f669b06799be28"
  },
  "cert-fr": {
   "etag": "\"1136f28426c013e4a3d37973a4d33363\"",
@@ -31,7 +31,7 @@
   "sha256": "d884e06b0707169aeca22eceeae35ee8360a7fe3564750e153749f7dcf03f3de"
  },
  "cvelist": {
-  "fetch_time": "2026-12-25T17:54:14Z"
+  "fetch_time": "2026-12-25T20:18:45Z"
  },
  "debian": {
   "etag": "\"3ff4-66362d896f859;66363acc9e617",
@@ -13073,13 +13073,13 @@
   "sha256": "ed6783bfb2c2aca153d5e41d2286fbbf06ee768b2c2eafed9873bbb1d02a7195"
  },
  "hn-cve": {
-  "sha256": "013ff323dfa1332f7530cf763badb0baa0a4ae9289182a8b443405d6cf732492"
+  "sha256": "641f8a3b7eb84226db75ff956bea709b24ce2b332eaf6babda3ee9bfbca3d98c"
  },
  "hn-rce": {
-  "sha256": "76608d91c68e0b37b4c014eec317f9ce01c902c172a58bceb5ade9da72b845df"
+  "sha256": "c2afb3086a0d7a0413f05e9c82180e574890825c948af8a294d58527372cc2c6"
  },
  "hn-vuln": {
-  "sha256": "3c3e1b880aad32c35ed3be13ac23cdb424f16580fad819773b0cb89ce1a27bc4"
+  "sha256": "5623980d3633a15dcf6795019b4d2df678fcee5f961e2ab3d06eeb21403fb606"
  },
  "kev": {
   "etag": "W/\"b30b2077ec89e712e4899ca13b4d6cc916d4aba44db3b8d931cba5214e156d9e\"",
@@ -13118,7 +13118,7 @@
   "sha256": "d995744202ac01333d32a09e20b16267a6233a68b4e2b77da023ede19fb2c44f"
  },
  "rapid7": {
-  "sha256": "ea55e7ae28f38597bddc9c29840c981b77e56b3083ea179a5a21f8bd24cbc543"
+  "sha256": "3cfcf64dc40975fc1b8343428e30f1f31066ba847bcf3acb9b9e652a5591cc7c"
  },
  "redhat": {
   "etag": "W/\"1a50fa74bd53e5c7a0144533c42c9552\"",
@@ -13143,13 +13143,13 @@
   "sha256": "aa33516635fe633c98eb4f334cc9ea58c7ed8cfdb21ac20c4f2208904e73378a"
  },
  "watchtowr": {
-  "etag": "W/\"80040-ZwFkNlx9pdueR0BKzeVPZCC4R3Y\"",
-  "sha256": "7a57dace4a6a59db8b70adc954b92eaeb5527505517833a871a89242dd6e319a"
+  "etag": "W/\"80040-ntuOh8EWL02mx8cGrF3kGf6/vXc\"",
+  "sha256": "ead57600351a02cb7784eea3528050e227ee9e25e167926fda6032b580298e3b"
  },
  "wiz": {
   "sha256": "c2d13db0b6286bc2df213a003c962c08715bd091e0f1ecd317490df6087845da"
  },
  "zdi": {
-  "sha256": "bd44d85d993638a7e9da7b538820841d722e309c571d65995aafdbf7907f0fc7"
+  "sha256": "d0199ef03300ed5ff14c59ca14db2ca180f47f625443c7f821581c81a72cd3b8"
  }
 }
