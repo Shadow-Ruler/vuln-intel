@@ -11,8 +11,8 @@
   "sha256": "181b21014d5337983a0e409a3707bfe05d014c168e279a508e3df25671339b23"
  },
  "bleepingcomputer": {
-  "etag": "c61a3d407d693dd002aa1fde72f1359a",
-  "sha256": "17835582356d8382f32428f759a2fbc5dec4ffd4c1bd9a5cb9a0e25256d3204c"
+  "etag": "2bf06b1d0ff9cfcd57f1c02106cb538f",
+  "sha256": "49ef02ac98b29da312cd2d9cd70e1c9c4f3046f290fe5942d5bdcd1c154d08e3"
  },
  "cert-fr": {
   "etag": "\"1136f28426c013e4a3d37973a4d33363\"",
@@ -12530,8 +12530,8 @@
   }
  },
  "fortinet": {
-  "etag": "\"6b2e68db-c46d\"",
-  "sha256": "9746c06d1f516cb894440714c0fcd0afe8b3fdf7c6403365375c26717d93045d"
+  "etag": "\"6b2e6fe2-c46d\"",
+  "sha256": "6d67dbabeea2e16f822ca59854d8aa67b4c176a8559080bd37adfebb40ef6f34"
  },
  "gh-advisory": {
   "fetched": {
@@ -13073,13 +13073,13 @@
   "sha256": "ed6783bfb2c2aca153d5e41d2286fbbf06ee768b2c2eafed9873bbb1d02a7195"
  },
  "hn-cve": {
-  "sha256": "c9ea54cb6257918be5fc9f48e7437228aa158371faaf4d6196816d7146945df9"
+  "sha256": "33e00168d916211f9d35e1b564067c374e170212e83a85fcaa88e52caae4e1e3"
  },
  "hn-rce": {
-  "sha256": "a4f77350616d78512f2e505c038deb2f0cc5a6fa1aea73991c58b5b5c449f033"
+  "sha256": "0b31c8a2d0e64640d45f9af2b1a6be99a38b49920bc21df5d9daca2f1d3812b0"
  },
  "hn-vuln": {
-  "sha256": "d45835e9e3016dd7457349334940453a09481f430a9b317e426b0c088eb642b0"
+  "sha256": "5525c8491674859e4f4c4a61153f769ae7f8dc97ee36fb0fe2daea09dcb115af"
  },
  "kev": {
   "etag": "W/\"b30b2077ec89e712e4899ca13b4d6cc916d4aba44db3b8d931cba5214e156d9e\"",
@@ -13133,10 +13133,10 @@
   "sha256": "f96afd39ccbadd33a977615781a96ca0b6666b49dc4b8ad30bf246c3d22b4f6e"
  },
  "thehackernews": {
-  "sha256": "ef952256cc04199544c93a638e4bf7b269c7b6154d963bd944362f3744cc4860"
+  "sha256": "a0ba84c162e270b79ba7fa07448115e36c3d8b3c1065e50eabc7be0b06613761"
  },
  "ubuntu": {
-  "sha256": "bddc2e06ffb7c7890b436d776efe0d0fa41871ac6e6935b04c5dc4628ac9277d"
+  "sha256": "373725221d869d85ba1c2e081d30448f8e087c50314144a2bd6ff76704edcd45"
  },
  "unit42": {
   "etag": "\"33d134cbf8f2cf7037ef7516d240ef4a-gzip\"",
