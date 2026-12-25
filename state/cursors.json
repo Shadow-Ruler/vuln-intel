@@ -4,15 +4,15 @@
   "sha256": "6fdeecf1b1eebba19af855b6513a8c9259dbfcc46c523bf149956ea26c67702e"
  },
  "amazon-linux": {
-  "etag": "\"e6b3c6c9f11717d8845cdbba64347a06\"",
-  "sha256": "4b8aec089ea9b74d972915621a9dbd2a1ddccad3ccd2ff15375d9fa1f4b3983f"
+  "etag": "\"5aa129b4a6b036546d06468ea0809bba\"",
+  "sha256": "5d5ab55ad83fc788cf361171ba5826c07733ec60a63540dbbade1687a994a979"
  },
  "archlinux": {
-  "sha256": "8ecb3d102354d788aa8cdceef6a4dffbd10d8c53c89b10fd57065ceb1b9a272c"
+  "sha256": "0468a93d747ee34c3cca5766a1fa34da0ba3e6170d5effa5daf64f7d321fa92d"
  },
  "bleepingcomputer": {
-  "etag": "cffdd197111092a66d68cd74da0533c4",
-  "sha256": "4ff29b370f5ea2dec2aba5253b177312eb3b1c985e24fd9280e7e8fa592f0401"
+  "etag": "ce5dc852583fb5ed1131739cf75cd473",
+  "sha256": "8249eb65144e147ee29c0c19752794b52df88a6ff7e102c0671c2f594413287f"
  },
  "cert-fr": {
   "etag": "\"1136f28426c013e4a3d37973a4d33363\"",
@@ -31,7 +31,7 @@
   "sha256": "d884e06b0707169aeca22eceeae35ee8360a7fe3564750e153749f7dcf03f3de"
  },
  "cvelist": {
-  "fetch_time": "2026-12-25T16:44:21Z"
+  "fetch_time": "2026-12-25T17:54:14Z"
  },
  "debian": {
   "etag": "\"3ff4-66362d896f859;66363acc9e617",
@@ -13073,13 +13073,13 @@
   "sha256": "ed6783bfb2c2aca153d5e41d2286fbbf06ee768b2c2eafed9873bbb1d02a7195"
  },
  "hn-cve": {
-  "sha256": "2da001c89c52f226be0d98fa1ea393ec47f182db804fcf4e9cfa605422c308e0"
+  "sha256": "8b731560a9b08c7694964e34da2062bd6a7bb6ab3ac626be4fd171e608951d5c"
  },
  "hn-rce": {
-  "sha256": "8e772d00560b3bbf6de5ba0aaf4ae4726a48b46a047a21abca2ec213009d6ee7"
+  "sha256": "6b08e28159de4517e12729b2b1467c971bcbd845648abf6de2fab9cdc6e06cd8"
  },
  "hn-vuln": {
-  "sha256": "a1da5067d03be424accaf988cd17cae79d9e6a68f55fa2efd1cd0cd6c237c80f"
+  "sha256": "7e2411fdcd3df0a525c775522309d6bc75b982d4304540b5b537d01f1d265f70"
  },
  "kev": {
   "etag": "W/\"b30b2077ec89e712e4899ca13b4d6cc916d4aba44db3b8d931cba5214e156d9e\"",
@@ -13133,7 +13133,7 @@
   "sha256": "f96afd39ccbadd33a977615781a96ca0b6666b49dc4b8ad30bf246c3d22b4f6e"
  },
  "thehackernews": {
-  "sha256": "6092bd07f3832b9a923480e573844cd3c2c123157cd195b13b8713b0ccbe642b"
+  "sha256": "2e9edf13d013b40be0e1b0ba30f9b24054069ef7c4222389dfd2e33a22efa9a3"
  },
  "ubuntu": {
   "sha256": "b1cec66a69175682dc12e1cdf7f58451e64f491e7c0d9766aff52d9829595e5b"
@@ -13150,6 +13150,6 @@
   "sha256": "011a8255a53ed2f8a58456bd9492656cab198a47bcd93ddfc140da8990dd53ca"
  },
  "zdi": {
-  "sha256": "206b351b9de442ecb516d0543b27563de99b0322c169fc0fcea8a0809c015dc7"
+  "sha256": "80ae1d8ab2dcb3c59ed62fd6020186b056dc91eae2644cbc53607ccbf1bc1156"
  }
 }
