@@ -24,9 +24,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 60,
-   "last_attempt": "2026-12-26T12:09:56Z",
-   "last_change": "2026-12-26T12:09:56Z",
-   "last_ok": "2026-12-26T12:09:56Z",
+   "last_attempt": "2026-12-26T13:06:47Z",
+   "last_change": "2026-12-26T13:06:47Z",
+   "last_ok": "2026-12-26T13:06:47Z",
    "role": "vendor",
    "status": "ok"
   },
@@ -34,9 +34,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-26T12:52:29Z",
-   "last_change": "2026-12-26T12:52:29Z",
-   "last_ok": "2026-12-26T12:52:29Z",
+   "last_attempt": "2026-12-26T13:06:47Z",
+   "last_change": "2026-12-26T13:06:47Z",
+   "last_ok": "2026-12-26T13:06:47Z",
    "role": "trend",
    "status": "ok"
   },
@@ -234,9 +234,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-26T12:52:29Z",
-   "last_change": "2026-12-26T12:52:29Z",
-   "last_ok": "2026-12-26T12:52:29Z",
+   "last_attempt": "2026-12-26T13:06:47Z",
+   "last_change": "2026-12-26T13:06:47Z",
+   "last_ok": "2026-12-26T13:06:47Z",
    "role": "trend",
    "status": "ok"
   },
@@ -244,9 +244,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-26T12:52:29Z",
-   "last_change": "2026-12-26T12:52:29Z",
-   "last_ok": "2026-12-26T12:52:29Z",
+   "last_attempt": "2026-12-26T13:06:47Z",
+   "last_change": "2026-12-26T13:06:47Z",
+   "last_ok": "2026-12-26T13:06:47Z",
    "role": "trend",
    "status": "ok"
   },
@@ -254,9 +254,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-26T12:52:29Z",
-   "last_change": "2026-12-26T12:52:29Z",
-   "last_ok": "2026-12-26T12:52:29Z",
+   "last_attempt": "2026-12-26T13:06:47Z",
+   "last_change": "2026-12-26T13:06:47Z",
+   "last_ok": "2026-12-26T13:06:47Z",
    "role": "trend",
    "status": "ok"
   },
@@ -324,9 +324,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-26T12:52:29Z",
+   "last_attempt": "2026-12-26T13:06:47Z",
    "last_change": "2026-12-25T23:23:15Z",
-   "last_ok": "2026-12-26T12:52:29Z",
+   "last_ok": "2026-12-26T13:06:47Z",
    "role": "trend",
    "status": "unchanged"
   },
@@ -354,11 +354,11 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-26T12:52:29Z",
+   "last_attempt": "2026-12-26T13:06:47Z",
    "last_change": "2026-12-26T12:52:29Z",
-   "last_ok": "2026-12-26T12:52:29Z",
+   "last_ok": "2026-12-26T13:06:47Z",
    "role": "trend",
-   "status": "ok"
+   "status": "unchanged"
   },
   "redhat": {
    "consecutive_errors": 0,
@@ -384,19 +384,19 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-26T12:52:29Z",
+   "last_attempt": "2026-12-26T13:06:47Z",
    "last_change": "2026-12-26T12:52:29Z",
-   "last_ok": "2026-12-26T12:52:29Z",
+   "last_ok": "2026-12-26T13:06:47Z",
    "role": "trend",
-   "status": "ok"
+   "status": "unchanged"
   },
   "thehackernews": {
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-26T12:52:29Z",
+   "last_attempt": "2026-12-26T13:06:47Z",
    "last_change": "2026-12-26T12:38:19Z",
-   "last_ok": "2026-12-26T12:52:29Z",
+   "last_ok": "2026-12-26T13:06:47Z",
    "role": "trend",
    "status": "unchanged"
   },
@@ -414,9 +414,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-26T12:52:29Z",
+   "last_attempt": "2026-12-26T13:06:47Z",
    "last_change": "2026-12-23T23:06:18Z",
-   "last_ok": "2026-12-26T12:52:29Z",
+   "last_ok": "2026-12-26T13:06:47Z",
    "role": "trend",
    "status": "unchanged"
   },
@@ -424,9 +424,9 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-26T12:52:29Z",
+   "last_attempt": "2026-12-26T13:06:47Z",
    "last_change": "2026-12-25T22:26:30Z",
-   "last_ok": "2026-12-26T12:52:29Z",
+   "last_ok": "2026-12-26T13:06:47Z",
    "role": "trend",
    "status": "unchanged"
   },
@@ -434,11 +434,11 @@
    "consecutive_errors": 0,
    "detail": "",
    "every_minutes": 15,
-   "last_attempt": "2026-12-26T12:52:29Z",
+   "last_attempt": "2026-12-26T13:06:47Z",
    "last_change": "2026-12-26T12:52:29Z",
-   "last_ok": "2026-12-26T12:52:29Z",
+   "last_ok": "2026-12-26T13:06:47Z",
    "role": "trend",
-   "status": "ok"
+   "status": "unchanged"
   },
   "zdi": {
    "consecutive_errors": 0,
@@ -451,5 +451,5 @@
    "status": "ok"
   }
  },
- "updated": "2026-12-26T12:53:11Z"
+ "updated": "2026-12-26T13:07:26Z"
 }
