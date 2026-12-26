@@ -21,10 +21,10 @@
    "status": "ok"
   },
   "archlinux": {
-   "consecutive_errors": 26,
+   "consecutive_errors": 27,
    "detail": "HTTP 500",
    "every_minutes": 60,
-   "last_attempt": "2026-12-26T01:16:55Z",
+   "last_attempt": "2026-12-26T01:24:10Z",
    "last_change": "2026-12-25T18:39:29Z",
    "last_ok": "2026-12-25T18:39:29Z",
    "role": "vendor",
@@ -451,5 +451,5 @@
    "status": "ok"
   }
  },
- "updated": "2026-12-26T01:17:55Z"
+ "updated": "2026-12-26T01:24:56Z"
 }
